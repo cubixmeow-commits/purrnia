@@ -8,7 +8,7 @@ The world guide (`purrnia.php`, drafted earlier with Claude) is not yet represen
 
 ## First fix, done today
 
-Agent Mow's label on the landing page changed from "keeper of the vault" to **"keeper of the sunny spot"** (Noa's correction, same day: not "story paths," something adorably Meori): the vault is workshop language, not Purrnia language, and the new label pairs with Peanut Mow's "keeper of the hearth," which already fit and stays.
+The landing page's two Muse labels dropped the "keeper of" titles entirely (Noa's direction, same day: the project is moving away from those types of titles). Agent Mow went from "keeper of the vault" to **"Noa's Muse, happiest in the sunny spot"** and Peanut Mow from "keeper of the hearth" to **"Brut's Muse, happiest by the hearth"**: no titles, just the two cats in their favorite warm places, which is the Meori way to say it.
 
 ## Scope when the pass runs
 
