@@ -18,6 +18,10 @@ The role titles in the cast, Seeker, Keeper, Hearthkeeper, Cultivator, Mender, H
 
 The cast descriptions Claude wrote leaned on personality traits and little lesson-arcs (a blessing and a knot, a hardest act, a lesson in progress), and they read as forced (Noa, 2026-12-03). Noa and Brut will build the characters out one at a time themselves, and most of the existing character material will be redone. Done today: the eight landing page summaries were rewritten to say what each character is, what they look like, where they live, and what they do, with the trait framing removed. Those summaries are placeholders until the authors build each character properly.
 
+## Audit ready, rulings deferred
+
+A first-pass audit of the full world guide is filed at `07 QA/2026-12-03 - World Guide Wholesomeness Audit - First Pass.md`: nineteen flags and eleven numbered rulings. Noa's decision (2026-12-03): the rulings wait for the planning session with the authors, not handled piecemeal in chat.
+
 ## Scope when the pass runs
 
 - The full text of `purrnia.php` (the world guide), read against the brief, the World note, and the rules revision.
