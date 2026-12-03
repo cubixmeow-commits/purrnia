@@ -12,4 +12,6 @@ The live site (iainreid.dev/purrnia) is published from this repository. Its file
 
 Publishing runs through the key-gated deployer on the host (deploy-purrnia.php), which fetches exactly the files on its allowlist from this repo's `main` branch into the site directory. The allowlist currently holds the eight files named above. Keep those filenames at the root, unchanged, or publishing breaks; to publish a new file, add it to the deployer's allowlist first.
 
+Image cache-busting: the landing page references its images with a version query (`cactus.jpg?v=2`). Whenever you replace an image file, bump its `?v=` number in index.html in the same commit, so phones and browsers always fetch the new image instead of a cached copy.
+
 History: the vault was scaffolded in the Purrnia-Mow repository on 2026-12-02 and merged into this repo the same night, at the authors' direction, so the world-building and the website live in one place.
