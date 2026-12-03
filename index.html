@@ -57,6 +57,10 @@
     .map-figure { text-align:center; margin:38px auto 0; max-width:820px; }
     .map-figure img { width:100%; border-radius:22px; border:1px solid var(--border-soft); box-shadow:0 12px 34px rgba(139, 111, 78, 0.12); }
     .map-figure figcaption { font-family:'Caveat',cursive; font-size:1.25rem; color:var(--text-muted); margin-top:10px; }
+    .group-scene { max-width:880px; margin:40px auto 0; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:28px; padding:14px; box-shadow:0 14px 34px rgba(139, 111, 78, 0.14); transform:rotate(-0.4deg); position:relative; }
+    .group-scene img { width:100%; height:auto; display:block; border-radius:20px; filter:sepia(0.16) saturate(1.06) brightness(1.02); }
+    .group-scene::after { content:""; position:absolute; inset:9px; border:2px dashed rgba(232, 148, 74, 0.5); border-radius:23px; pointer-events:none; }
+    .group-scene figcaption { font-family:'Caveat',cursive; font-size:1.35rem; color:var(--ink-soft); text-align:center; padding:12px 6px 4px; }
     footer { text-align:center; padding:58px 24px 46px; color:var(--text-muted); font-size:.92rem; font-weight:300; line-height:1.8; }
     footer .paw { color:var(--warm-orange); }
     footer a { color:var(--earth-brown); }
@@ -74,6 +78,11 @@
   </header>
 
   <div class="wrap">
+    <figure class="group-scene">
+      <img src="group-scene.jpg?v=1" alt="All nine plush characters of Purrnia gathered around a rustic table with bread and tea in a forest clearing at golden hour">
+      <figcaption>the whole household, gathered for tea</figcaption>
+    </figure>
+
     <section>
       <h2>The Caretakers of Purrnia</h2>
       <div class="section-sub">every world needs someone to tend the grounds</div>
