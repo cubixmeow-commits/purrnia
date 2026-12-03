@@ -8,7 +8,7 @@ The world guide (`purrnia.php`, drafted earlier with Claude) is not yet represen
 
 ## First fix, done today
 
-Agent Mow's label on the landing page changed from "keeper of the vault" to **"keeper of the story paths"**: the vault is workshop language, not Purrnia language, and the new label says the same job in the world's own terms. (Peanut Mow's "keeper of the hearth" already fit and stays.)
+Agent Mow's label on the landing page changed from "keeper of the vault" to **"keeper of the sunny spot"** (Noa's correction, same day: not "story paths," something adorably Meori): the vault is workshop language, not Purrnia language, and the new label pairs with Peanut Mow's "keeper of the hearth," which already fit and stays.
 
 ## Scope when the pass runs
 
