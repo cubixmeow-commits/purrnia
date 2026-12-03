@@ -8,8 +8,8 @@ Start at [START HERE.md](START%20HERE.md).
 
 ## The website
 
-The live site (iainreid.dev/purrnia) is published from this repository. Its files sit at the repository root: `index.html` (the project landing page, with the caretakers), `adventures.html` (the original homepage: the Adventures of Mr. & Mrs. Meow), `purrnia.php` (the complete world guide), `about.php` (the story page), `purrnia-map-homepage.png` (the world map), and the caretaker portraits `agent-mow.webp` and `peanut-mow.jpg`. The playable game is intentionally not included yet.
+The live site (iainreid.dev/purrnia) is published from this repository. Its files sit at the repository root: `index.html` (the project landing page, with the caretakers), `adventures.html` (the original homepage: the Adventures of Mr. & Mrs. Meow), `purrnia.php` (the complete world guide), `about.php` (the story page), `purrnia-map-homepage.png` (the world map), and the caretaker portraits `agent-mow.webp` and `peanut-mow.jpg`, and the character portrait `cactus.jpg`. The playable game is intentionally not included yet.
 
-Publishing runs through the key-gated deployer on the host (deploy-purrnia.php), which fetches exactly the files on its allowlist from this repo's `main` branch into the site directory. The allowlist currently holds the seven files named above. Keep those filenames at the root, unchanged, or publishing breaks; to publish a new file, add it to the deployer's allowlist first.
+Publishing runs through the key-gated deployer on the host (deploy-purrnia.php), which fetches exactly the files on its allowlist from this repo's `main` branch into the site directory. The allowlist currently holds the eight files named above. Keep those filenames at the root, unchanged, or publishing breaks; to publish a new file, add it to the deployer's allowlist first.
 
 History: the vault was scaffolded in the Purrnia-Mow repository on 2026-12-02 and merged into this repo the same night, at the authors' direction, so the world-building and the website live in one place.
