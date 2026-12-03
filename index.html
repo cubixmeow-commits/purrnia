@@ -40,6 +40,12 @@
     .caretaker h3 { font-family:'Playfair Display',serif; font-size:1.55rem; font-weight:600; margin-top:18px; }
     .caretaker .role { font-family:'Caveat',cursive; font-size:1.25rem; color:var(--warm-orange); margin-top:2px; }
     .character-card { max-width:400px; margin:34px auto 0; }
+    .cast { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:20px; margin:34px auto 0; }
+    .member { background:var(--card-bg); border:1px solid var(--border-soft); border-radius:20px; padding:24px 20px 20px; text-align:center; box-shadow:0 8px 24px rgba(139, 111, 78, 0.07); }
+    .member img { width:132px; height:132px; border-radius:50%; object-fit:cover; border:3px solid var(--cream-deep); box-shadow:0 5px 14px rgba(139, 111, 78, 0.16); background:#fff; }
+    .member h3 { font-family:'Playfair Display',serif; font-size:1.25rem; font-weight:600; margin-top:12px; }
+    .member .role { font-family:'Caveat',cursive; font-size:1.12rem; color:var(--warm-orange); }
+    .member p { font-size:.9rem; font-weight:300; line-height:1.6; margin-top:8px; }
     .caretaker p { font-size:.98rem; font-weight:300; line-height:1.7; margin-top:10px; }
     .doors { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:22px; margin:34px auto 0; }
     a.door { display:block; text-decoration:none; color:var(--text-warm); background:var(--card-bg); border:1px solid var(--border-soft); border-radius:20px; padding:28px 26px 24px; transition:transform .25s ease, background .25s ease, box-shadow .25s ease; }
@@ -93,7 +99,7 @@
       <h2>A New Face in Purrnia</h2>
       <div class="section-sub">the world is still growing</div>
       <div class="caretaker character-card">
-        <img src="cactus.jpg?v=2" alt="Cactus, a round green plush cactus wizard in a starry midnight-blue hat">
+        <img src="cactus.jpg?v=3" alt="Cactus, a round green plush cactus wizard in a starry midnight-blue hat">
         <h3>Cactus</h3>
         <div class="role">wizard of the far seeing</div>
         <p>Cactus is a wizard Meori, round and green, prickly only on the outside. His gift is the far
@@ -101,6 +107,61 @@
           his Glow slips out of his sleeping body and travels, visiting friends in their dreams, always by
           invitation, and home again by morning with the news. He is the first in Purrnia learning to use
           the gift on purpose, and he is learning it carefully.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>The Characters of Purrnia</h2>
+      <div class="section-sub">the wanderers and the keepers</div>
+      <div class="cast">
+        <div class="member">
+          <img src="mr-meow.jpg?v=1" alt="Mr. Meow, a chubby orange and white tabby plush cat with a small leather backpack">
+          <h3>Mr. Meow</h3>
+          <div class="role">First Wanderer</div>
+          <p>A restless tabby with a leather backpack and no home region. He arrives like weather, curious about everything, already halfway to the next place.</p>
+        </div>
+        <div class="member">
+          <img src="mrs-meow.jpg?v=1" alt="Mrs. Meow, a calico plush cat with a pink flower behind her ear">
+          <h3>Mrs. Meow</h3>
+          <div class="role">First Wanderer</div>
+          <p>A calico with a flower behind her ear, rooted by nature and traveling by choice. She visits like a season, and everywhere she stays a while grows calmer.</p>
+        </div>
+        <div class="member">
+          <img src="angus.jpg?v=1" alt="Angus, a shaggy Highland woolly plush in a baker apron">
+          <h3>Angus</h3>
+          <div class="role">Hearthkeeper, Emberwood Thicket</div>
+          <p>A shaggy Highland Woolly who bakes the Hearthbread in Purren Grove. Perfectly content, which is his blessing and his knot: contentment can settle into never moving at all.</p>
+        </div>
+        <div class="member">
+          <img src="templeton.jpg?v=1" alt="Templeton, a golden hound plush in a straw hat holding a sprout">
+          <h3>Templeton</h3>
+          <div class="role">Cultivator, Sun-Draped Terraces</div>
+          <p>A golden hound who grows things and gives everything away. His lesson, still in progress, is learning to receive.</p>
+        </div>
+        <div class="member">
+          <img src="maya.jpg?v=1" alt="Maya, a snow leopard plush with a teal scarf">
+          <h3>Maya</h3>
+          <div class="role">Seeker, Chiming Canyons</div>
+          <p>A snow pard who cannot stand to miss a thing. Her hardest act in the world is asking for help.</p>
+        </div>
+        <div class="member">
+          <img src="garro.jpg?v=1" alt="Garro, a moss-green sloth plush with a small bandage patch">
+          <h3>Garro</h3>
+          <div class="role">Mender, the Tundra-Grove border</div>
+          <p>A moss sloth who takes other people's pain into himself and helps it heal. Someday someone will have to mend him, and he will have to let them.</p>
+        </div>
+        <div class="member">
+          <img src="tony.jpg?v=1" alt="Tony, a lion-like mane-cat plush sitting very still">
+          <h3>Tony</h3>
+          <div class="role">Keeper, Glimmering Archives</div>
+          <p>A mane-cat of perfect stillness, who fears his stillness is just avoidance. It is not. Stillness is his action.</p>
+        </div>
+        <div class="member">
+          <img src="brappie.jpg?v=1" alt="Brappie, a capybara plush in a striped market scarf">
+          <h3>Brappie</h3>
+          <div class="role">Harmonist, Bramble-Patch Bazaars</div>
+          <p>A river bara for whom connection is effortless, which is exactly her struggle: the hard to reach are the ones she most needs to learn.</p>
+        </div>
       </div>
     </section>
 
