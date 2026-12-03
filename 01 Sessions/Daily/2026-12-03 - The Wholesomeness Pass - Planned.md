@@ -10,6 +10,10 @@ The world guide (`purrnia.php`, drafted earlier with Claude) is not yet represen
 
 The landing page's two Muse labels dropped titles altogether (Noa's direction, same day, settled after two tries: no "keeper of" titles, and no possessive role lines either). The cards now carry just the names, **Agent Mow** and **Peanut Mow**, with the short paragraphs doing the introducing.
 
+## Also flagged today: the cast titles
+
+The role titles in the cast, Seeker, Keeper, Hearthkeeper, Cultivator, Mender, Harmonist, First Wanderer, were Claude's coinages, not Purrnia's (Noa, 2026-12-03). They are not themed to the world and the project is moving away from that type of title. Done today: the landing page cast cards dropped their role lines (names and summaries only) and the section subheading changed from "the wanderers and the keepers" to "the whole household." Still to settle in the pass: what happens to those titles in the world guide and in `02 Story/Cast.md`, whether roles get Meori-flavored language of their own or none at all. That ruling belongs to Noa and Brut. Cactus's "wizard of the far seeing" stays: that one is Noa's own, coined today.
+
 ## Scope when the pass runs
 
 - The full text of `purrnia.php` (the world guide), read against the brief, the World note, and the rules revision.
