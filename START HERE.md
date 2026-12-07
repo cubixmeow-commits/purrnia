@@ -14,6 +14,7 @@ This vault is persistent working memory for developing Purrnia. It preserves the
 2. Read whichever of [[03 Context/CAST]], [[03 Context/WORLD]], or [[03 Context/STORY]] applies.
 3. Check [[03 Context/OPEN-QUESTIONS]].
 4. Record new work in `01 Sessions/Daily/` before updating compiled story notes.
+5. Before drafting any Purrnia copy (site pages, stories, captions, reels), read [[taste]] at the repo root.
 
 ## Shared methods
 
