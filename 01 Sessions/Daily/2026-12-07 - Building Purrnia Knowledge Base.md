@@ -25,6 +25,18 @@ Author direction (Noa, 2026-12-07): December is peak season at USPS and a light 
 - The skills set for building Purrnia currently lives as the vault `skills/` catalog plus the storytellers' shelf summary on the page. As loop approvals accumulate in December, the set gets its own compiled note.
 - Whether Brut's picks through Peanut Mow should enter the same loop shortlist is unasked; the loop currently reports to Noa in the main chat only.
 
-## Author confirmation (Noa, 2026-12-07, later the same day)
+## Storage and implementation design (researched and adopted, Noa, 2026-12-07)
+
+Noa asked for a search and analysis of the most effective way to store and implement the loop, sized for two authors, and adopted the recommended design the same day. Sources: Ahrens, How to Take Smart Notes (fleeting, literature, and permanent notes); Matuschak's evergreen notes (atomic, concept-oriented, densely linked, accreting); Tietze on the collector's fallacy (2014); Dunlosky et al. 2013 (distributed practice and practice testing are the two high-utility techniques; rereading and highlighting rate low); the PARA critiques (categorization friction, resource junkyards, aggressive archiving).
+
+The design, now written into the daily loop's instructions:
+
+- **Four shelves, organized by maturity, not topic.** Catch (seen log, 00 Inbox), Read (04 Research literature notes, one per source, own words, dated), Keep (02 Story and skills/, one idea per note, status labeled), Show (the Building Purrnia page, distilled from Keep in batches; the vault is the single source of truth and the page never leads it).
+- **The own-words test at every border.** An item counts as processed only when a sentence of our own about it exists. Shelved material is rewritten, never pasted.
+- **Friday resurface.** Each Friday's run brings back two or three older Kept items for a still-true, still-useful check; stale items are proposed for archiving, never archived silently.
+- **The 30-day flag.** Read-layer items that sit 30 days without reaching Keep are flagged for archiving in the Friday report.
+- **Two-person protocol.** Either author can propose, either can veto; one author's pick shelves research or a technique; canon follows the vault's author rules and is never settled by the loop.
+
+Labeled uncertainty, recorded with the analysis: the spacing evidence comes from student learning of factual material, and its transfer to a creative knowledge base is an inference. Watch for shortlist fatigue in the first weeks of daily runs.
 
 Noa confirmed the format: the Building Purrnia page is the standing format for development from here on. Its job is to be a super easy to understand overview of Purrnia and of the development behind it. As the loop feeds it and January's building proceeds, new material gets shelved in the same format: plain, sectioned, readable at a glance, with the world itself and the work behind it side by side. If a section needs expert knowledge to read, it is written wrong.
