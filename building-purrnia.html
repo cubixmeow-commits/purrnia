@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building Purrnia - The Storytellers' Knowledge Base</title>
+  <meta name="description" content="Building Purrnia: the storytellers' knowledge base. What is known about the Meori, the Purr, the Glow, and the nine regions, the crafts being gathered for the telling, and the field notes that inspire it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --cream: #faf5ec; --cream-deep: #f3ead8; --warm-orange: #e8944a; --warm-orange-soft: #f0b87a;
+      --moss-green: #7a9b6d; --moss-light: #a8c99b; --sky-soft: #9bbcd4; --sky-light: #c8dde9;
+      --rose-soft: #e4a0a0; --rose-light: #f0c8c8; --earth-brown: #8b6f4e; --text-warm: #5a4332;
+      --text-muted: #9a8574; --card-bg: rgba(255, 252, 245, 0.75); --card-hover: rgba(248, 235, 210, 0.9);
+      --border-soft: rgba(180, 150, 110, 0.15); --wash-accent: rgba(232, 148, 74, 0.12);
+      --ember-amber: #d4883a; --lullaby-indigo: #7b8fb8; --terrace-gold: #c9a832;
+      --canyon-rose: #c48a8a; --tundra-lilac: #a68ab8; --archive-emerald: #6a8a6a;
+      --canopy-pink: #c49ab0; --bazaar-berry: #9a5a6a;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; }
+    body { background:var(--cream); font-family:'DM Sans',sans-serif; color:var(--text-warm); overflow-x:hidden; -webkit-font-smoothing:antialiased; position:relative; width:100%; }
+    @keyframes floatBlob { 0%{transform:translate(0,0) scale(1)} 33%{transform:translate(15px,-20px) scale(1.05)} 66%{transform:translate(-10px,10px) scale(.97)} 100%{transform:translate(5px,-5px) scale(1.02)} }
+    @keyframes fadeSlideUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes gentleBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    @keyframes pawDrift { 0%{opacity:0;transform:scale(.5) rotate(-20deg)} 50%{opacity:.12;transform:scale(1) rotate(0)} 100%{opacity:0;transform:scale(.8) rotate(10deg)} }
+    @keyframes glowPulse { 0%,100%{opacity:.4;transform:scale(1)} 50%{opacity:.7;transform:scale(1.05)} }
+    @keyframes shimmer { 0%{background-position:-200% center} 100%{background-position:200% center} }
+    .reveal { opacity:0; transform:translateY(30px); transition:opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .blob { position:absolute; border-radius:50% 40% 60% 50%/40% 50% 50% 60%; filter:blur(40px); pointer-events:none; z-index:0; }
+    .nav { position:fixed; top:0; left:0; right:0; z-index:100; padding:16px 32px; display:flex; justify-content:space-between; align-items:center; transition:all .4s ease; }
+    .nav.scrolled { background:rgba(250,245,236,.92); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid var(--border-soft); }
+    .nav-logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .nav-logo-icon { font-size:24px; }
+    .nav-logo-text { font-family:'Caveat',cursive; font-size:26px; font-weight:700; color:var(--text-warm); letter-spacing:-.5px; }
+    .nav-links { display:flex; gap:32px; align-items:center; }
+    .nav-links a { font-size:14px; color:var(--text-muted); text-decoration:none; letter-spacing:.5px; font-weight:500; transition:color .3s; }
+    .nav-links a:hover { color:var(--warm-orange); }
+    .nav-mobile-toggle { display:none; background:none; border:none; cursor:pointer; width:32px; height:32px; position:relative; }
+    .nav-mobile-toggle span { display:block; width:22px; height:2px; background:var(--text-warm); border-radius:2px; position:absolute; left:5px; transition:all .3s ease; }
+    .nav-mobile-toggle span:nth-child(1){top:9px} .nav-mobile-toggle span:nth-child(2){top:15px} .nav-mobile-toggle span:nth-child(3){top:21px}
+    .hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:120px 24px 80px; position:relative; z-index:1; }
+    .hero-badge { display:inline-block; padding:6px 20px; background:rgba(232,148,74,.1); border-radius:24px; margin-bottom:24px; border:1px solid rgba(232,148,74,.15); animation:fadeSlideUp 1s ease-out both; }
+    .hero-badge span { font-size:13px; color:var(--warm-orange); letter-spacing:2px; text-transform:uppercase; font-weight:500; }
+    .hero h1 { font-family:'Caveat',cursive; font-size:clamp(52px,8vw,96px); font-weight:700; line-height:1.05; color:var(--text-warm); margin-bottom:8px; animation:fadeSlideUp 1s ease-out .15s both; }
+    .hero-subtitle { font-family:'Playfair Display',serif; font-size:clamp(18px,2.5vw,24px); color:var(--text-muted); font-style:italic; font-weight:400; margin-bottom:48px; animation:fadeSlideUp 1s ease-out .3s both; }
+    .hero-caption-wrap { min-height:56px; display:flex; align-items:center; justify-content:center; position:relative; width:100%; animation:fadeSlideUp 1s ease-out .45s both; }
+    .hero-caption { font-family:'Caveat',cursive; font-size:22px; color:var(--warm-orange); position:absolute; width:100%; padding:0 16px; text-align:center; opacity:0; transform:translateY(12px); transition:opacity .5s ease, transform .5s ease; pointer-events:none; }
+    .hero-caption.active { opacity:1; transform:translateY(0); pointer-events:auto; }
+    .hero-caption.exit { opacity:0; transform:translateY(-12px); }
+    .hero-cta { animation:fadeSlideUp 1s ease-out .6s both; position:relative; z-index:2; margin-top:12px; }
+    .hero-cta-btn { display:inline-flex; align-items:center; gap:10px; padding:16px 44px; background:linear-gradient(135deg,var(--warm-orange) 0%,#d4782a 100%); color:white; border-radius:32px; text-decoration:none; font-family:'Caveat',cursive; font-size:24px; font-weight:600; letter-spacing:.3px; transition:all .3s ease; box-shadow:0 6px 28px rgba(232,148,74,.35); border:none; cursor:pointer; }
+    .hero-cta-btn:hover { transform:translateY(-3px) scale(1.02); box-shadow:0 12px 40px rgba(232,148,74,.45); }
+    .scroll-indicator { position:absolute; bottom:40px; animation:gentleBounce 2.5s ease-in-out infinite; opacity:.4; }
+    .hero-glow { position:absolute; width:min(500px,90vw); height:min(500px,90vw); border-radius:50%; background:radial-gradient(circle,rgba(232,148,74,.08) 0%,rgba(122,155,109,.05) 40%,transparent 70%); top:50%; left:50%; transform:translate(-50%,-55%); pointer-events:none; }
+    .section { padding:80px 24px 100px; position:relative; z-index:1; }
+    .section-label { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted); margin-bottom:12px; text-align:center; }
+    .section-title { font-family:'Caveat',cursive; font-size:clamp(36px,5vw,52px); color:var(--text-warm); font-weight:600; text-align:center; }
+    .section-divider { height:3px; max-width:120px; margin:20px auto 0; background:linear-gradient(90deg,transparent,var(--warm-orange-soft),transparent); border-radius:2px; }
+    .section-desc { font-size:15px; color:var(--text-muted); max-width:540px; margin:24px auto 0; line-height:1.7; text-align:center; }
+    .cats-row { display:flex; justify-content:center; gap:80px; flex-wrap:wrap; max-width:700px; margin:0 auto; }
+    .cat-card { display:flex; flex-direction:column; align-items:center; gap:16px; }
+    .cat-face { width:180px; height:180px; border-radius:50% 50% 45% 45%; position:relative; overflow:visible; }
+    .cat-name { font-family:'Caveat',cursive; font-size:28px; color:var(--text-warm); margin:0 0 4px; text-align:center; }
+    .cat-desc { font-size:13px; color:var(--text-muted); font-style:italic; margin:0; text-align:center; max-width:200px; }
+    .cats-blurb { text-align:center; max-width:520px; margin:48px auto 0; font-family:'Playfair Display',serif; font-size:17px; line-height:1.8; color:var(--text-muted); font-style:italic; }
+    .backstory-teaser { max-width:600px; margin:48px auto 0; text-align:center; }
+    .backstory-text { font-size:15px; line-height:1.8; color:var(--text-muted); margin-bottom:28px; }
+    .backstory-link { display:inline-flex; align-items:center; gap:8px; padding:12px 28px; background:rgba(232,148,74,.1); color:var(--warm-orange); border-radius:24px; text-decoration:none; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:600; letter-spacing:.3px; transition:all .3s ease; border:1px solid rgba(232,148,74,.2); }
+    .backstory-link:hover { background:rgba(232,148,74,.18); transform:translateY(-2px); box-shadow:0 4px 16px rgba(232,148,74,.15); }
+    .ear{position:absolute;top:-12px;width:0;height:0;border-left:18px solid transparent;border-right:18px solid transparent;border-radius:4px}
+    .ear-left{left:28px;transform:rotate(-10deg)} .ear-right{right:28px;transform:rotate(10deg)}
+    .ear-inner{position:absolute;width:0;height:0;border-left:10px solid transparent;border-right:10px solid transparent;border-bottom:20px solid #f4b8b8;border-radius:3px}
+    .ear-inner-left{top:-2px;left:36px;transform:rotate(-10deg)} .ear-inner-right{top:-2px;right:36px;transform:rotate(10deg)}
+    .eye{position:absolute;top:55px;width:28px;height:30px;background:white;border-radius:50%;box-shadow:inset 0 2px 4px rgba(0,0,0,.1)}
+    .eye-left{left:48px} .eye-right{right:48px}
+    .pupil{position:absolute;top:6px;width:16px;height:18px;border-radius:50%}
+    .eye-left .pupil{left:7px} .eye-right .pupil{left:5px}
+    .pupil-highlight{position:absolute;top:3px;left:3px;width:6px;height:6px;background:white;border-radius:50%}
+    .nose{position:absolute;top:88px;left:50%;transform:translateX(-50%);width:12px;height:8px;background:#e8918a;border-radius:50% 50% 40% 40%}
+    .mouth{position:absolute;top:95px;left:50%;transform:translateX(-50%)}
+    .whisker{position:absolute;top:88px;width:40px;height:1.5px;background:#c4a882;border-radius:1px}
+    .backpack{position:absolute;bottom:15px;right:-8px;width:28px;height:32px;background:linear-gradient(135deg,#8B6914,#6B4F12);border-radius:4px 4px 6px 6px;box-shadow:0 2px 6px rgba(0,0,0,.2);border:1.5px solid #5a4010}
+    .backpack-clasp{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:10px;height:6px;border:1.5px solid #d4a540;border-radius:2px}
+    .backpack-strap{position:absolute;top:-6px;left:5px;width:18px;height:8px;border:2px solid #8B6914;border-bottom:none;border-radius:8px 8px 0 0}
+    .flower{position:absolute;top:4px;right:16px}
+    .petal{position:absolute;width:12px;height:12px;border-radius:50%}
+    .flower-center{position:absolute;top:-3px;left:-3px;width:6px;height:6px;background:#ffd866;border-radius:50%;z-index:1}
+    .world-intro-text { max-width:640px; margin:36px auto 0; font-family:'Playfair Display',serif; font-size:16px; line-height:1.9; color:var(--text-muted); text-align:center; font-style:italic; }
+    .world-quote { max-width:500px; margin:40px auto 0; padding:28px 32px; background:rgba(232,148,74,.04); border-left:3px solid var(--warm-orange-soft); border-radius:0 16px 16px 0; font-family:'Caveat',cursive; font-size:22px; color:var(--warm-orange); line-height:1.5; }
+    .regions-grid { max-width:960px; margin:48px auto 0; display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; }
+    .region-card { background:var(--card-bg); border-radius:20px; padding:28px 20px 24px; text-align:center; border:1px solid var(--border-soft); position:relative; overflow:hidden; transition:all .4s ease; cursor:default; }
+    .region-card:hover { transform:translateY(-6px); box-shadow:0 12px 40px rgba(180,130,80,.12); }
+    .region-card .region-glow { position:absolute; top:-20px; left:50%; transform:translateX(-50%); width:80px; height:80px; border-radius:50%; filter:blur(25px); opacity:.25; pointer-events:none; transition:opacity .4s ease; }
+    .region-card:hover .region-glow { opacity:.45; }
+    .region-card .region-icon { font-size:32px; margin-bottom:10px; position:relative; }
+    .region-card h4 { font-family:'Caveat',cursive; font-size:19px; color:var(--text-warm); margin:0 0 6px; position:relative; line-height:1.2; }
+    .region-card .region-framework { font-size:11px; letter-spacing:1px; text-transform:uppercase; position:relative; margin-bottom:8px; font-weight:500; }
+    .region-card p { font-size:12.5px; color:var(--text-muted); line-height:1.6; position:relative; }
+    .magic-intro { max-width:600px; margin:36px auto 0; text-align:center; font-size:15px; line-height:1.8; color:var(--text-muted); }
+    .frameworks-grid { max-width:900px; margin:40px auto 0; display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; }
+    .framework-pill { padding:20px 16px; border-radius:16px; background:var(--card-bg); border:1px solid var(--border-soft); text-align:center; transition:all .3s ease; cursor:default; }
+    .framework-pill:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(180,130,80,.1); }
+    .framework-pill .fw-icon { font-size:24px; margin-bottom:8px; }
+    .framework-pill h5 { font-family:'Caveat',cursive; font-size:17px; color:var(--text-warm); margin:0 0 4px; }
+    .framework-pill .fw-theme { font-size:11px; color:var(--text-muted); letter-spacing:.5px; }
+    .characters-grid { max-width:960px; margin:48px auto 0; display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:16px; }
+    .char-card { background:var(--card-bg); border-radius:20px; padding:28px 20px 24px; text-align:center; border:1px solid var(--border-soft); position:relative; overflow:hidden; transition:all .4s ease; }
+    .char-card:hover { transform:translateY(-5px); box-shadow:0 10px 32px rgba(180,130,80,.12); }
+    .char-glow { position:absolute; top:-10px; left:50%; transform:translateX(-50%); width:60px; height:60px; border-radius:50%; filter:blur(20px); opacity:.3; pointer-events:none; }
+    .char-card .char-emoji { font-size:36px; margin-bottom:10px; position:relative; }
+    .char-card h4 { font-family:'Caveat',cursive; font-size:22px; color:var(--text-warm); margin:0 0 2px; position:relative; }
+    .char-card .char-species { font-size:11px; color:var(--text-muted); letter-spacing:1px; text-transform:uppercase; margin-bottom:6px; position:relative; }
+    .char-card .char-role { font-size:12px; font-weight:600; margin-bottom:8px; position:relative; }
+    .char-card p.char-desc-text { font-size:12.5px; color:var(--text-muted); line-height:1.6; position:relative; }
+    .art-card { max-width:720px; margin:0 auto 60px; background:var(--card-bg); border-radius:24px; padding:40px; border:1px solid var(--border-soft); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); position:relative; overflow:hidden; }
+    .art-card-glow { position:absolute; top:0; left:0; right:0; bottom:0; background:radial-gradient(circle at 20% 30%,rgba(232,148,74,.06) 0%,transparent 50%),radial-gradient(circle at 80% 70%,rgba(122,155,109,.06) 0%,transparent 50%); pointer-events:none; }
+    .art-card-header { display:flex; align-items:center; gap:8px; margin-bottom:20px; position:relative; }
+    .art-card-header h3 { font-family:'Caveat',cursive; font-size:26px; color:var(--text-warm); }
+    .tags { display:flex; flex-wrap:wrap; gap:10px; position:relative; }
+    .tag { padding:8px 16px; border-radius:20px; font-size:13px; font-weight:500; }
+    .locations-grid { max-width:900px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:16px; }
+    .location-card { background:var(--card-bg); border-radius:16px; padding:24px 20px; text-align:center; transition:all .4s ease; border:1px solid var(--border-soft); position:relative; overflow:hidden; cursor:default; }
+    .location-card:hover { transform:translateY(-6px) scale(1.02); box-shadow:0 12px 40px rgba(180,130,80,.15); background:linear-gradient(135deg,var(--card-hover) 0%,var(--card-bg) 100%); }
+    .location-card .emoji { font-size:32px; margin-bottom:10px; position:relative; }
+    .location-card h4 { font-family:'Caveat',cursive; font-size:20px; color:var(--text-warm); margin:0 0 4px; position:relative; }
+    .location-card p { font-size:12px; color:var(--text-muted); margin:0; position:relative; letter-spacing:1px; text-transform:uppercase; }
+    .location-card .wash { position:absolute; top:0; left:0; right:0; bottom:0; opacity:.2; transition:opacity .4s ease; pointer-events:none; }
+    .location-card:hover .wash { opacity:.5; }
+    .locations-more { text-align:center; font-family:'Caveat',cursive; font-size:20px; color:var(--text-muted); margin-top:32px; }
+    .themes-list { max-width:640px; margin:40px auto 0; display:flex; flex-direction:column; gap:12px; }
+    .theme-item { display:flex; align-items:flex-start; gap:14px; padding:16px 20px; background:var(--card-bg); border-radius:14px; border:1px solid var(--border-soft); }
+    .theme-icon { font-size:20px; flex-shrink:0; margin-top:2px; }
+    .theme-text { font-family:'Caveat',cursive; font-size:20px; color:var(--text-warm); line-height:1.3; }
+    .cta-card { max-width:560px; margin:0 auto; padding:48px 40px; border-radius:28px; background:linear-gradient(135deg,rgba(232,148,74,.08) 0%,rgba(122,155,109,.06) 50%,rgba(155,188,212,.06) 100%); border:1px solid var(--border-soft); position:relative; overflow:hidden; text-align:center; }
+    .cta-paw { position:absolute; top:-20px; right:-20px; font-size:80px; opacity:.08; transform:rotate(15deg); }
+    .cta-card h2 { font-family:'Caveat',cursive; font-size:38px; color:var(--text-warm); margin-bottom:12px; }
+    .cta-card > p { font-size:15px; color:var(--text-muted); line-height:1.7; margin-bottom:32px; }
+    .cta-btn { display:inline-flex; align-items:center; gap:10px; padding:14px 36px; background:linear-gradient(135deg,var(--warm-orange) 0%,#d4782a 100%); color:white; border-radius:28px; text-decoration:none; font-family:'DM Sans',sans-serif; font-size:15px; font-weight:600; letter-spacing:.5px; transition:all .3s ease; box-shadow:0 4px 20px rgba(232,148,74,.3); border:none; cursor:pointer; }
+    .cta-btn:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(232,148,74,.4); }
+    .footer { padding:40px 24px 32px; text-align:center; position:relative; z-index:1; }
+    .footer-logo { display:flex; justify-content:center; align-items:center; gap:8px; margin-bottom:12px; }
+    .footer-logo span:last-child { font-family:'Caveat',cursive; font-size:20px; color:var(--text-warm); font-weight:600; }
+    .footer p { font-size:12px; color:var(--text-muted); letter-spacing:1px; }
+    .footer .copyright { font-size:11px; margin-top:16px; opacity:.6; }
+    .paw-print { position:absolute; pointer-events:none; z-index:0; }
+    @media (max-width:768px) {
+      .nav{padding:12px 16px} .nav-links{display:none} .nav-mobile-toggle{display:block}
+      .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(250,245,236,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:24px;gap:20px;border-bottom:1px solid var(--border-soft)}
+      .hero{padding:100px 20px 60px;min-height:90vh} .hero h1{font-size:clamp(44px,12vw,72px)}
+      .hero-subtitle{font-size:18px;margin-bottom:36px} .hero-badge span{font-size:11px;letter-spacing:1.5px}
+      .hero-caption{font-size:19px;padding:0 12px} .hero-caption-wrap{min-height:64px}
+      .hero-cta-btn{font-size:20px;padding:14px 32px}
+      .scroll-indicator{bottom:24px}
+      .section{padding:60px 16px 72px} .section-title{font-size:clamp(32px,8vw,44px)} .section-desc{font-size:14px;padding:0 8px}
+      .cats-row{gap:40px} .cat-face{width:150px;height:150px}
+      .ear{top:-10px;border-left-width:15px;border-right-width:15px} .ear-left{left:22px} .ear-right{right:22px}
+      .ear-inner{border-left-width:8px;border-right-width:8px;border-bottom-width:16px} .ear-inner-left{left:30px} .ear-inner-right{right:30px}
+      .eye{top:44px;width:24px;height:26px} .eye-left{left:38px} .eye-right{right:38px}
+      .pupil{width:14px;height:16px;top:5px} .eye-left .pupil{left:5px} .eye-right .pupil{left:4px} .pupil-highlight{width:5px;height:5px}
+      .nose{top:72px;width:10px;height:7px} .mouth{top:78px} .whisker{width:32px}
+      .whisker[style*="left:120px"]{left:100px!important} .whisker[style*="right:120px"]{right:100px!important}
+      .whisker[style*="top:84px"]{top:68px!important} .whisker[style*="top:92px"]{top:76px!important}
+      .backpack{bottom:10px;right:-6px;width:24px;height:28px} .backpack-strap{width:15px;top:-5px;left:4px} .backpack-clasp{width:8px;height:5px}
+      .flower{top:2px;right:12px} .cat-name{font-size:24px}
+      .cats-blurb{font-size:15px;padding:0 8px;margin-top:36px} .backstory-teaser{padding:0 8px} .backstory-text{font-size:14px}
+      .regions-grid{grid-template-columns:repeat(2,1fr);gap:12px} .region-card{padding:22px 16px 20px} .region-card h4{font-size:17px} .region-card p{font-size:11.5px}
+      .frameworks-grid{grid-template-columns:repeat(2,1fr);gap:10px} .framework-pill{padding:16px 12px} .framework-pill h5{font-size:15px}
+      .characters-grid{grid-template-columns:repeat(2,1fr);gap:12px} .char-card{padding:22px 16px 20px}
+      .art-card{margin:0 0 48px;padding:24px 16px;border-radius:20px} .art-card-header h3{font-size:22px} .tags{gap:8px} .tag{padding:6px 12px;font-size:12px}
+      .locations-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+      .location-card{padding:18px 14px;border-radius:14px} .location-card .emoji{font-size:28px;margin-bottom:8px} .location-card h4{font-size:17px} .location-card p{font-size:11px}
+      .locations-more{font-size:18px} .themes-list{gap:10px} .theme-text{font-size:18px}
+      .cta-card{padding:32px 20px;margin:0;border-radius:22px} .cta-card h2{font-size:32px} .cta-card > p{font-size:14px;margin-bottom:24px} .cta-btn{padding:12px 28px;font-size:14px}
+      .blob{display:none} .paw-print{display:none}
+      .world-intro-text{font-size:15px;padding:0 8px} .world-quote{font-size:19px;padding:22px 24px;margin-left:16px;margin-right:16px}
+    }
+    @media (max-width:380px) {
+      .hero h1{font-size:40px} .hero-caption{font-size:17px} .nav-logo-text{font-size:22px} .cat-face{width:130px;height:130px}
+      .eye{top:38px;width:20px;height:22px} .eye-left{left:32px} .eye-right{right:32px} .pupil{width:12px;height:14px} .nose{top:62px} .mouth{top:68px}
+      .regions-grid{grid-template-columns:1fr} .frameworks-grid{grid-template-columns:1fr 1fr} .characters-grid{grid-template-columns:1fr} .locations-grid{grid-template-columns:repeat(2,1fr)}
+    }
+  </style>
+<style>
+  .footer a { color: var(--warm-orange); text-decoration: none; font-weight: 600; }
+  .footer a:hover { text-decoration: underline; }
+  .kb-note { max-width: 620px; margin: 28px auto 0; text-align: center; font-size: 14.5px; line-height: 1.8; color: var(--text-muted); }
+  .kb-note strong { color: var(--text-warm); }
+  .satchel-list { max-width: 640px; margin: 40px auto 0; display: flex; flex-direction: column; gap: 14px; }
+  .satchel-item { display: flex; gap: 16px; align-items: flex-start; background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 16px; padding: 20px 22px; text-align: left; transition: all .3s ease; }
+  .satchel-item:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(180,130,80,.1); }
+  .satchel-item .s-icon { font-size: 26px; line-height: 1.2; }
+  .satchel-item h4 { font-family: 'Caveat', cursive; font-size: 21px; color: var(--text-warm); margin: 0 0 4px; }
+  .satchel-item p { font-size: 13.5px; color: var(--text-muted); line-height: 1.65; margin: 0; }
+  .stitch { max-width: 520px; margin: 34px auto 0; border-top: 2px dashed rgba(180,150,110,.4); }
+</style>
+</head>
+<body>
+<nav class="nav" id="mainNav">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-icon">🐾</span><span class="nav-logo-text">Cubix Meow</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="adventures.html">Adventures</a>
+    <a href="purrnia.php">World Guide</a>
+    <a href="about.php">Our Story</a>
+    <a href="https://www.facebook.com/cubix.meow.rules" target="_blank" rel="noopener">Follow Us</a>
+  </div>
+  <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="hero" style="min-height:auto; padding:150px 24px 30px;">
+  <div class="hero-glow"></div>
+  <div class="hero-badge"><span>The Storytellers' Knowledge Base</span></div>
+  <h1>Building Purrnia</h1>
+  <p class="hero-subtitle">Everything the storytellers are gathering about a real and magical world, shelved in one cozy place.</p>
+  <p class="kb-note">Purrnia is real, and its storytellers, Noa and Brut, are still learning its ways. This is their knowledge base: what is known about the world so far, the crafts they are picking up to tell it well, and the notes from far-off places that inspire them. It grows a little at a time, one approved discovery at a time.</p>
+</header>
+
+<section class="section" id="nutshell" style="padding-top:30px;">
+  <div class="reveal"><p class="section-label">Start Here</p><h2 class="section-title">The World in a Nutshell</h2><div class="section-divider"></div></div>
+  <div class="regions-grid" style="grid-template-columns:repeat(2,1fr); max-width:760px;">
+    <div class="region-card reveal"><div class="region-icon">🐾</div><h4>The Meori</h4><p>The people of Purrnia. Cats, hounds, pards, sloths, baras and more, all of them neighbors, all of them somebody's friend.</p></div>
+    <div class="region-card reveal"><div class="region-icon">💛</div><h4>The Purr</h4><p>The magic that runs under everything, the reason the world hums. It is felt more than seen, and it is strongest where kindness is being done.</p></div>
+    <div class="region-card reveal"><div class="region-icon">✨</div><h4>The Glow</h4><p>The light each Meori carries, in a color of their own. The Glow is a compass, never a rank: it points the way, it does not grade the traveler.</p></div>
+    <div class="region-card reveal"><div class="region-icon">🌙</div><h4>Purren</h4><p>Not a people, but a moment: the shared stillness when everyone present feels the Purr at the same time, and nobody wants to be the first to move.</p></div>
+  </div>
+</section>
+
+<section class="section" id="regions">
+  <div class="reveal"><p class="section-label">The Map</p><h2 class="section-title">The Nine Regions</h2><div class="section-divider"></div><p class="section-desc">Eight regions, each with its own beloved work, and one green at the heart of them all where every road eventually arrives.</p></div>
+  <div class="regions-grid">
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--ember-amber)"></div><div class="region-icon">🔥</div><h4>Emberwood Thicket</h4><div class="region-framework" style="color:var(--ember-amber)">Hearth Tending</div><p>Deep trees and lit hearths. The town of Purren Grove sits here, and somebody's bread is always in the oven.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--lullaby-indigo)"></div><div class="region-icon">🌊</div><h4>Lullaby Lochs</h4><div class="region-framework" style="color:var(--lullaby-indigo)">Path Finding</div><p>Quiet waters and soft shores, where travelers find their way by listening as much as by looking.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--terrace-gold)"></div><div class="region-icon">🌻</div><h4>Sun-Draped Terraces</h4><div class="region-framework" style="color:var(--terrace-gold)">Green Tending</div><p>Stepped gardens in the sun, where everything is grown on purpose and every sprout has a name.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--canyon-rose)"></div><div class="region-icon">🔔</div><h4>Chiming Canyons</h4><div class="region-framework" style="color:var(--canyon-rose)">Wonder Seeking</div><p>Stone walls that ring softly when the wind asks a question, and echo back more questions.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--tundra-lilac)"></div><div class="region-icon">❄️</div><h4>Velvet Tundra</h4><div class="region-framework" style="color:var(--tundra-lilac)">Heart Mending</div><p>The soft white edge of the world, where mending is done slowly, warmly, and well.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--archive-emerald)"></div><div class="region-icon">📚</div><h4>Glimmering Archives</h4><div class="region-framework" style="color:var(--archive-emerald)">Memory Keeping</div><p>Shelves of kept things, letters, songs, and stories, where nothing remembered is ever thrown away.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--canopy-pink)"></div><div class="region-icon">☁️</div><h4>Cloud-Spun Canopy</h4><div class="region-framework" style="color:var(--canopy-pink)">Joy Weaving</div><p>High woven walkways in the treetops, strung with lights, made for celebration.</p></div>
+    <div class="region-card reveal"><div class="region-glow" style="background:var(--bazaar-berry)"></div><div class="region-icon">🧺</div><h4>Bramble-Patch Bazaars</h4><div class="region-framework" style="color:var(--bazaar-berry)">Friend Making</div><p>Markets under the brambles, where every stall comes with an introduction and nobody leaves a stranger.</p></div>
+  </div>
+  <div class="regions-grid" style="grid-template-columns:1fr; max-width:300px; margin-top:16px;">
+    <div class="region-card reveal"><div class="region-icon">🌳</div><h4>Hearthstone Commons</h4><div class="region-framework" style="color:var(--moss-green)">The Meeting Place</div><p>The shared green at the heart of the regions, where the Threadways meet and everyone eventually passes through.</p></div>
+  </div>
+</section>
+
+<section class="section" id="household">
+  <div class="reveal"><p class="section-label">Who Lives Here</p><h2 class="section-title">The Whole Household</h2><div class="section-divider"></div></div>
+  <div class="locations-grid">
+    <div class="location-card reveal"><div class="emoji">🐱</div><h4>Mr. Meow</h4><p>First Wanderer</p></div>
+    <div class="location-card reveal"><div class="emoji">🐈</div><h4>Mrs. Meow</h4><p>First Wanderer</p></div>
+    <div class="location-card reveal"><div class="emoji">🍞</div><h4>Angus</h4><p>Emberwood Thicket</p></div>
+    <div class="location-card reveal"><div class="emoji">🐶</div><h4>Templeton</h4><p>Sun-Draped Terraces</p></div>
+    <div class="location-card reveal"><div class="emoji">🐆</div><h4>Maya</h4><p>Chiming Canyons</p></div>
+    <div class="location-card reveal"><div class="emoji">🦥</div><h4>Garro</h4><p>Tundra-Grove Border</p></div>
+    <div class="location-card reveal"><div class="emoji">🦁</div><h4>Tony</h4><p>Glimmering Archives</p></div>
+    <div class="location-card reveal"><div class="emoji">🦫</div><h4>Brappie</h4><p>Bramble-Patch Bazaars</p></div>
+    <div class="location-card reveal"><div class="emoji">🌵</div><h4>Cactus</h4><p>Wizard of the Far Seeing</p></div>
+  </div>
+  <p class="kb-note">Mr. Meow is an orange and white tabby who wears a small brown leather backpack. Mrs. Meow is a calico who wears a pink flower behind her ear. Angus is a Highland woolly who bakes Hearthbread in Purren Grove, Templeton is a golden hound who carries a sprout in a small pot, Maya is a snow pard in a teal scarf, Garro is a moss sloth with a cream bandage patch, Tony is a golden mane-cat who tends the Archives' shelves, and Brappie is a river bara in a striped woven market scarf. Cactus is a wizard Meori, round and green, prickly only on the outside: he can close his eyes and see distant places as they are, and on quiet nights his Glow slips out of his sleeping body and travels, visiting friends in their dreams, always by invitation, home by morning with the news.</p>
+</section>
+
+<section class="section" id="satchel">
+  <div class="reveal"><p class="section-label">The Telling</p><h2 class="section-title">The Storytellers' Shelf</h2><div class="section-divider"></div><p class="section-desc">Purrnia's stories are told by Noa and Brut, with two very helpful cats, Watermelon Mow and Peanut Mow, keeping the shelves. These are the crafts being gathered for the telling.</p></div>
+  <div class="satchel-list">
+    <div class="satchel-item reveal"><div class="s-icon">🎤</div><div><h4>Captions that follow the voice</h4><p>Word-by-word captions timed from the real spoken words, so the highlighted word lands at the exact moment it is said, and sits high enough on the screen to never hide behind the app's own text.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🎬</div><div><h4>Moving pictures, built scene by scene</h4><p>Short films assembled one scene at a time, so every story can be checked, fixed, and polished before it is shared.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">📜</div><div><h4>One taste file, read before writing</h4><p>A single page of how Purrnia sounds: the people are Meori, the magic is the Purr, descriptions say what someone is rather than what they are like, and no line ever promises more than the storytellers have planned.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🔎</div><div><h4>The daily learning loop</h4><p>Each morning, the helpers search new writing and research for anything that could make the telling better. Most of it is politely declined. Only what Noa and Brut choose gets shelved here.</p></div></div>
+  </div>
+  <div class="stitch"></div>
+  <p class="kb-note"><strong>The rule of the shelf:</strong> a discovery earns its place by being useful to Purrnia, not by being new. The satchel grows one approved craft at a time.</p>
+</section>
+
+<section class="section" id="field-notes">
+  <div class="reveal"><p class="section-label">Inspirations</p><h2 class="section-title">Field Notes from Far Away</h2><div class="section-divider"></div><p class="section-desc">Reading the storytellers keep nearby. These are inspirations from our world, gathered for the light they shed on Purrnia. They are the reading, not the world itself.</p></div>
+  <div class="regions-grid" style="grid-template-columns:repeat(2,1fr); max-width:760px;">
+    <div class="region-card reveal"><div class="region-icon">🏺</div><h4>Egypt</h4><p>Pyramids, river gods, and stories written to last forever. The oldest shelf in the library, and still the most borrowed.</p></div>
+    <div class="region-card reveal"><div class="region-icon">⚔️</div><h4>The North</h4><p>Norse and Viking tales: brave, strange, and sung out loud. Proof that a wholesome telling can still carry real weather.</p></div>
+    <div class="region-card reveal"><div class="region-icon">🔭</div><h4>The Far Seeing</h4><p>The true record of people who described distant places they had never visited, and were sometimes right in ways nobody could explain. Cactus's shelf.</p></div>
+    <div class="region-card reveal"><div class="region-icon">🌌</div><h4>Dreams</h4><p>What travelers bring back from sleep: messages, meetings, and whole journeys, home by morning with the news.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta-card reveal"><div class="cta-paw">🐾</div><h2>Follow the Paws</h2><p>Join Mr. Meow and Mrs. Meow on their adventures, and watch this shelf grow as the storytellers learn.</p><a href="https://www.facebook.com/cubix.meow.rules" target="_blank" rel="noopener noreferrer" class="cta-btn">🐾 Follow on Facebook</a></div>
+</section>
+
+<footer class="footer">
+  <div class="footer-logo"><span>🐾</span><span>Cubix Meow</span></div>
+  <p>Two cats. One world. Endless wonder.</p>
+  <p class="copyright">The world of Purrnia.<br>Made with love for cats and travel.</br> <a href="building-purrnia.html">Knowledge Base</a> - copyright 2026 Cubix Meow</p>
+</footer>
+
+<script>
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 50); }, { passive: true });
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => { navLinks.classList.toggle('open'); });
+const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
