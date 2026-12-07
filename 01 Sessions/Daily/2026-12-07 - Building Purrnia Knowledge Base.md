@@ -24,3 +24,7 @@ Author direction (Noa, 2026-12-07): December is peak season at USPS and a light 
 
 - The skills set for building Purrnia currently lives as the vault `skills/` catalog plus the storytellers' shelf summary on the page. As loop approvals accumulate in December, the set gets its own compiled note.
 - Whether Brut's picks through Peanut Mow should enter the same loop shortlist is unasked; the loop currently reports to Noa in the main chat only.
+
+## Author confirmation (Noa, 2026-12-07, later the same day)
+
+Noa confirmed the format: the Building Purrnia page is the standing format for development from here on. Its job is to be a super easy to understand overview of Purrnia and of the development behind it. As the loop feeds it and January's building proceeds, new material gets shelved in the same format: plain, sectioned, readable at a glance, with the world itself and the work behind it side by side. If a section needs expert knowledge to read, it is written wrong.
