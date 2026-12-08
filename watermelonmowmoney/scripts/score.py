@@ -33,6 +33,12 @@ decision, a second settlement for the same decision, a malformed line)
 is quarantined and counted in the open, never silently dropped. A
 decision with no settlement yet is pending and unscored.
 
+Blocked records (action "blocked", written by the session gate when a
+bet was refused before it was placed) are counted separately as gate
+saves. They are not decisions: they never enter pending, settled,
+edge, Brier, or P&L. The gate's saves stay on the record, and they
+never inflate the score.
+
 The verdict is gated by rules.json: below edge_claim_min_settled
 forward settled probability bets, the verdict line reads NO VERDICT
 YET with the count. The scorekeeper is built so it cannot flatter a
@@ -111,6 +117,7 @@ def score_journal(path):
     decisions = {}
     settlements = []
     quarantine = []
+    gate_saves = 0
     with open(path, "r", encoding="utf-8") as handle:
         for lineno, line in enumerate(handle, start=1):
             line = line.strip()
@@ -123,6 +130,9 @@ def score_journal(path):
                 continue
             if not isinstance(record, dict) or "type" not in record:
                 quarantine.append(f"line {lineno}: not a journal record")
+                continue
+            if record.get("action") == "blocked" or record["type"] == "blocked":
+                gate_saves += 1
                 continue
             if record["type"] == "decision":
                 did = record.get("id")
@@ -181,6 +191,7 @@ def score_journal(path):
         "decisions_total": len(decisions),
         "settled_total": len(counted),
         "pending": len(pending),
+        "gate_saves": gate_saves,
         "quarantine": quarantine,
         "prob_bets": len(prob_bets),
         "total_pnl": round(sum(float(st["pnl_usd"]) for _, st in counted), 2),
@@ -259,6 +270,10 @@ def render_report(result, min_settled, journal_path):
         f"(probability bets: {result['prob_bets']}, other: {result['settled_total'] - result['prob_bets']})"
     )
     lines.append(f"Pending, not scored yet: {result['pending']}")
+    lines.append(
+        f"Gate saves (bets the gates blocked before placing, counted only here): "
+        f"{result['gate_saves']}"
+    )
     lines.append(
         f"Quarantined, not counted: {len(result['quarantine'])} "
         "(listed at the end, so nothing vanishes quietly)"
@@ -443,6 +458,25 @@ def _selftest():
                 "benchmark": None,
             }
         )
+        # One blocked record: a bet the gate refused. It must be counted
+        # as a gate save and excluded from every scoring number.
+        records.append(
+            {
+                "type": "blocked",
+                "action": "blocked",
+                "id": "b-test-1",
+                "ts": "2026-12-03T11:00:00Z",
+                "market": "KXBTC15M",
+                "side": "yes",
+                "price": 0.45,
+                "est_prob": 0.60,
+                "size_usd": 4.0,
+                "rationale": "synthetic",
+                "category": "btc-15min",
+                "reasons": ["PRICE_IN_FORBIDDEN_BAND"],
+                "benchmark": None,
+            }
+        )
         _write_jsonl(journal_path, records)
 
         result = score_journal(journal_path)
@@ -457,6 +491,25 @@ def _selftest():
         check("Brier is 0.24", abs(result["brier"] - 0.24) < 1e-9)
         check("total P&L is 20 + 1 = 21", result["total_pnl"] == 21.0)
         check("benchmark beaten in 1 of 1", result["benchmark_beat"] == 1 and result["benchmark_comparable"] == 1)
+        check(
+            "blocked record counted as exactly one gate save",
+            result["gate_saves"] == 1,
+        )
+        check(
+            "blocked record excluded from decisions, pending, settled, edge, Brier and P&L",
+            result["decisions_total"] == 13
+            and result["pending"] == 2
+            and result["settled_total"] == 11
+            and result["prob_bets"] == 10
+            and abs(result["edge"] - 0.2) < 1e-9
+            and abs(result["brier"] - 0.24) < 1e-9
+            and result["total_pnl"] == 21.0,
+        )
+        check(
+            "report prints the gate saves line",
+            "Gate saves (bets the gates blocked before placing, counted only here): 1"
+            in render_report(result, 10, journal_path),
+        )
         bucket = [b for b in result["calibration"] if b["n"] == 10]
         check(
             "calibration bucket holds all ten bets, stated 0.6 actual 0.6",

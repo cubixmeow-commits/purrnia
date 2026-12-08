@@ -11,6 +11,12 @@ Two record types exist:
   settlement  Written later, keyed to a decision id. Carries the outcome
               (win or loss), the realized P&L, and the source of the
               outcome. A settlement never edits the decision it settles.
+  blocked     Written by the session gate when a bet is refused before
+              it is placed. Carries the same fields as a decision plus
+              action "blocked" and the list of block reasons. A blocked
+              record is not a decision: it was never placed, it can
+              never be settled, and the scorekeeper counts it only as
+              a gate save.
 
 The file is append-only. This script opens it in append mode and adds
 exactly one line per call. Existing lines are never read back for
@@ -31,6 +37,9 @@ Usage:
         --benchmark-symbol VOO --benchmark-price 665.83
     python3 journal.py settle --decision-id d-20261208T101500Z-ab12cd \
         --outcome win --pnl 6.00 --source "robinhood settlement"
+    python3 journal.py blocked --market KXBTC15M --side yes \
+        --price 0.45 --est-prob 0.60 --size 4 --category btc-15min \
+        --rationale "wanted the momentum" --reason PRICE_IN_FORBIDDEN_BAND
     python3 journal.py --selftest
 """
 
@@ -196,6 +205,61 @@ def add_settlement(path, fields):
     return record
 
 
+def add_blocked(path, fields):
+    """Append one blocked record: a bet the gates refused before it was
+    placed. It carries action "blocked" and the block reasons. It is not
+    a decision, so it can never be settled or scored as one."""
+    market = fields.get("market")
+    side = fields.get("side")
+    rationale = fields.get("rationale")
+    category = fields.get("category")
+    for name, val in (
+        ("market", market),
+        ("side", side),
+        ("rationale", rationale),
+        ("category", category),
+    ):
+        if not isinstance(val, str) or not val.strip():
+            raise BadInput(f"--{name} is required and must be non-empty text")
+    price = _number("price", fields.get("price"))
+    if price <= 0:
+        raise BadInput("price must be positive")
+    size = _number("size", fields.get("size"))
+    if size <= 0:
+        raise BadInput("size must be positive")
+    est_prob = fields.get("est_prob")
+    if est_prob is not None:
+        est_prob = _number("est_prob", est_prob)
+        if not (0 <= est_prob <= 1):
+            raise BadInput("est_prob must be in [0, 1]")
+    reasons = fields.get("reasons")
+    if (
+        not isinstance(reasons, list)
+        or not reasons
+        or any(not isinstance(r, str) or not r.strip() for r in reasons)
+    ):
+        raise BadInput("a blocked record needs at least one non-empty block reason")
+
+    stamp = _now_iso()
+    record = {
+        "type": "blocked",
+        "action": "blocked",
+        "id": "b-" + stamp.replace(":", "").replace("-", "")[:15] + "-" + uuid.uuid4().hex[:6],
+        "ts": stamp,
+        "market": market,
+        "side": side,
+        "price": price,
+        "est_prob": est_prob,
+        "size_usd": size,
+        "rationale": rationale,
+        "category": category,
+        "reasons": list(reasons),
+        "benchmark": None,
+    }
+    _append_line(path, record)
+    return record
+
+
 def _selftest():
     failures = []
 
@@ -274,6 +338,63 @@ def _selftest():
             records[2]["decision_id"] == d1["id"] and records[0].get("outcome") is None,
         )
 
+        before_blocked = path.read_bytes()
+        b1 = add_blocked(
+            path,
+            {
+                "market": "KXBTC15M",
+                "side": "yes",
+                "price": 0.45,
+                "est_prob": 0.60,
+                "size": 4.0,
+                "rationale": "wanted the momentum",
+                "category": "btc-15min",
+                "reasons": ["PRICE_IN_FORBIDDEN_BAND"],
+            },
+        )
+        after_blocked = path.read_bytes()
+        check("blocked record appends exactly one line", after_blocked.count(b"\n") == 4)
+        check(
+            "blocked append leaves existing lines byte-identical",
+            after_blocked[: len(before_blocked)] == before_blocked,
+        )
+        check(
+            "blocked record carries action blocked and its reasons",
+            b1["type"] == "blocked"
+            and b1["action"] == "blocked"
+            and b1["reasons"] == ["PRICE_IN_FORBIDDEN_BAND"],
+        )
+        expect_bad(
+            "settlement keyed to a blocked record refused (it is not a decision)",
+            lambda: add_settlement(
+                path,
+                {
+                    "decision_id": b1["id"],
+                    "outcome": "win",
+                    "pnl": 1.0,
+                    "source": "test",
+                    "exit_price": None,
+                    "benchmark_exit_price": None,
+                },
+            ),
+        )
+        expect_bad(
+            "blocked record without reasons refused",
+            lambda: add_blocked(
+                path,
+                {
+                    "market": "X",
+                    "side": "yes",
+                    "price": 0.30,
+                    "est_prob": 0.5,
+                    "size": 4.0,
+                    "rationale": "bad",
+                    "category": "test",
+                    "reasons": [],
+                },
+            ),
+        )
+
         expect_bad(
             "settlement for an unknown decision id refused",
             lambda: add_settlement(
@@ -341,7 +462,7 @@ def _selftest():
         )
         check(
             "refused operations appended nothing",
-            path.read_bytes().count(b"\n") == 3,
+            path.read_bytes().count(b"\n") == 4,
         )
 
     if failures:
@@ -380,6 +501,21 @@ def main(argv=None):
     p_settle.add_argument("--exit-price", help="exit price, for stock picks")
     p_settle.add_argument("--benchmark-exit-price", help="benchmark price at exit")
 
+    p_blocked = sub.add_parser("blocked", help="append one blocked record (a bet the gates refused)")
+    p_blocked.add_argument("--market", required=True, help="market or symbol")
+    p_blocked.add_argument("--side", required=True, help="side that was refused, e.g. yes, no, long")
+    p_blocked.add_argument("--price", required=True, help="price that was refused")
+    p_blocked.add_argument("--est-prob", help="your estimated probability, 0 to 1")
+    p_blocked.add_argument("--size", required=True, help="size in USD that was refused")
+    p_blocked.add_argument("--rationale", required=True, help="one line: why the bet was wanted")
+    p_blocked.add_argument("--category", required=True, help="e.g. btc-15min, fed-watch")
+    p_blocked.add_argument(
+        "--reason",
+        action="append",
+        required=True,
+        help="one block reason code; repeat for several reasons",
+    )
+
     args = parser.parse_args(argv)
 
     if args.selftest:
@@ -411,6 +547,24 @@ def main(argv=None):
                         if args.benchmark_price is None
                         else _cli_number("benchmark-price", args.benchmark_price)
                     ),
+                },
+            )
+        elif args.command == "blocked":
+            record = add_blocked(
+                path,
+                {
+                    "market": args.market,
+                    "side": args.side,
+                    "price": _cli_number("price", args.price),
+                    "est_prob": (
+                        None
+                        if args.est_prob is None
+                        else _cli_number("est-prob", args.est_prob)
+                    ),
+                    "size": _cli_number("size", args.size),
+                    "rationale": args.rationale,
+                    "category": args.category,
+                    "reasons": args.reason,
                 },
             )
         else:
