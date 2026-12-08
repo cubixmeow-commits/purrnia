@@ -44,6 +44,18 @@ The claim: stocks that beat earnings expectations and raise or reaffirm guidance
 
 The rules: a fixed watchlist of large, liquid names (the Fed watch trio plus the major index heavyweights). When a watchlist company reports an earnings per share and revenue beat with guidance raised or reaffirmed, record a paper buy of a fixed $10 notional at the first regular-session price observable the next morning, with the reported figures journaled at entry. Exit exactly 20 trading days later at the observed price. No discretion at either end. Every trade is benchmarked against the index over the same window. Twenty completed trades minimum before any read. Graduation follows the same bar as Test 3: a paper edge at least twice realistic costs, and Noa's decision.
 
+### Test 6: The earnings gap rule, paper only (Noa's design)
+
+The claim, in Noa's words: buy the stock the day before the earnings call, sell immediately if it drops slightly after the call, and if it goes up, let it run and then sell. The known objection is mechanical: earnings moves are gaps, not slides, so a stop set a few percent below the close will usually be jumped over and filled at the first existing price, far below the stop. This test exists to measure that objection in our own numbers rather than settle it by argument.
+
+The rules: same watchlist as Test 5. Paper buy a fixed $10 notional at the close on the day before a scheduled report. Downside exit: a stop at 3 percent below the entry; the recorded fill is the first observable price after the report, whatever it is, and the gap between the stop price and the recorded fill is journaled on every trial, win or lose. Upside exit: sell at 8 percent above the entry, or after 5 trading days, whichever comes first. Twenty trials minimum. The headline measurement is the average realized downside exit versus the 3 percent the stop promised. Graduation follows the house bar: a paper edge at least twice realistic costs, and Noa's decision.
+
+## Combinations
+
+Two kinds, kept separate. A portfolio combination splits the stake across independent tests at fixed shares, each with its own journal and verdict; the current season shape is the index control plus the favourite-side sleeve, with all paper tests running free alongside. That combination buys information and caps damage; it does not manufacture edge, and no test's losses may be hidden inside another test's gains.
+
+A rule combination, where one strategy filters another, is not a blend but a new hypothesis, and it gets its own number and its own pre-registration before it runs. First candidate, not yet active: Test 5b, earnings drift entries taken only when the stock is also above its trend line, scored against plain Test 5 to see whether the filter earns its complexity.
+
 ## What the season can and cannot decide
 
 Thirty days can measure our true costs to the cent, prove whether the gates hold under real temptation, and falsify a bad process. It cannot certify an edge; the statistics in the evidence report are plain about the sample sizes that takes. The season's product is a trustworthy record. Scale, if it ever comes, is argued from that record.
