@@ -1,0 +1,43 @@
+# Strategy Test Plan
+
+Status: working plan, written 2026-12-08, before the first funded bet. Every test here is pre-registered: the rules, the sample, and the kill criterion are written down before any results exist, and they do not change mid-test. Changing a rule starts a new test with a new name.
+
+The evidence base is the two research reports filed beside this plan (ai-trading-what-works-report.md and robinhood-no-debt-catalogue-report.md). Where a test rests on a finding, the finding is named. Where a test rests on a hope, it is labeled a hope.
+
+## A note on combinations
+
+Combining strategies does not create profit. A combination of negative-expectancy bets is a negative-expectancy portfolio with smoother losses. Combinations earn their keep two ways only: by holding one position whose job is to be the yardstick (the index control), and by running independent tests in parallel so the season produces more than one answer. If anything on this slate makes money, it will be because one specific slice of the market is mispriced by more than the fees, not because several mediocre bets were stacked.
+
+## The slate
+
+### Control: the index position
+
+Not a test. A broad-market index position (VOO or equivalent) held in the cash account, against which every active test is measured, the same design as the Fed watch. If an active test cannot beat simply owning the market over the season, the test's answer is in.
+
+### Test 1: Favourite side, held to settlement
+
+The claim: prediction contracts priced as favourites win more often than their price implies. The favourite-longshot bias is one of the best-documented effects in this market (the Kalshi record: contracts at 5 cents won 4.18 percent of the time; the only profitable slice in 46,282 contracts was buyers at 50 cents and up, about +2.6 percent gross). Fees also shrink as prices move away from 50 cents, because the fee follows price times one minus price. This is the strongest evidence-backed hypothesis available inside Rule 1.
+
+The rules: buy only contracts priced 0.60 to 0.92 (outside the constitution's forbidden band, clear of longshot territory). Limit orders only, at the ask or better. Hold to settlement; no early exits. Every bet passes the session gate (bankroll check plus EV worksheet) and is journaled with an honest estimated probability before settlement. Size follows the constitution.
+
+The sample and the verdict: the score report's verdict governs, and the research report's statistics govern expectations. Fifty settled bets is a first read, not a proof; distinguishing a small real edge from luck takes hundreds. The kill criterion: if after 50 settled bets the win rate is below the mean price paid plus the measured fee drag, the test stops and the finding is filed.
+
+### Test 2: Limit orders against market orders
+
+The claim: the profitable Kalshi slice was makers, not takers. Posting limit bids one to two cents under the ask on contracts at 50 cents and up may capture part of the spread that takers pay. This tests execution, not prediction, so it can be measured on fewer samples: fill rate, average price improvement, and missed fills, logged per order.
+
+The rules: same markets and price floor as Test 1. Alternate limit and market entries in matched pairs where practical, and journal the order type on every record. Caveat, labeled unverified: how Robinhood routes event-contract limit orders to its partner exchanges is not fully documented in public sources, so this test measures what actually happens to our orders rather than assuming maker economics.
+
+### Test 3: Fifteen-minute bitcoin momentum, paper only
+
+The claim: price movement in the settlement index near the end of a 15-minute window predicts the settlement. This is AstroTick's hypothesis, and the evidence report is against it: market makers reprice off the settlement index within seconds, and no retail edge after fees has been demonstrated. It is on the slate because it is cheap to falsify and Noa's own bets live in this market.
+
+The rules: paper only, in a separate paper journal, never the live one. At three minutes before each chosen window closes, record the signal, the contract price at that moment, and the side the rule would take. Settle against the actual outcome. One hundred paper samples minimum. Graduation criterion: the paper record must show an edge at least twice the measured fee drag before a single real dollar is risked, and graduation is Noa's decision, not the plan's.
+
+### Test 4: A simple trend rule on stocks, paper only
+
+The claim: a pre-registered monthly trend or momentum rule on a small set of large stocks beats buy-and-hold on a risk-adjusted basis. The evidence is real but slow (trend following has been positive across many decades in diversified form) and a 30-day window cannot prove it. This test exists to build the habit of following a written rule exactly, on the Fed watch names plus the index, with decisions journaled monthly in the paper journal.
+
+## What the season can and cannot decide
+
+Thirty days can measure our true costs to the cent, prove whether the gates hold under real temptation, and falsify a bad process. It cannot certify an edge; the statistics in the evidence report are plain about the sample sizes that takes. The season's product is a trustworthy record. Scale, if it ever comes, is argued from that record.
