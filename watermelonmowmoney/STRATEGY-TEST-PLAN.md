@@ -38,6 +38,12 @@ The rules: paper only, in a separate paper journal, never the live one. At three
 
 The claim: a pre-registered monthly trend or momentum rule on a small set of large stocks beats buy-and-hold on a risk-adjusted basis. The evidence is real but slow (trend following has been positive across many decades in diversified form) and a 30-day window cannot prove it. This test exists to build the habit of following a written rule exactly, on the Fed watch names plus the index, with decisions journaled monthly in the paper journal.
 
+### Test 5: Earnings drift, paper only
+
+The claim: stocks that beat earnings expectations and raise or reaffirm guidance keep drifting upward for weeks after the report (post-earnings announcement drift, documented since Bernard and Thomas). The published returns come from diversified portfolios, so at single-name scale the gaps will be noisy; that is what the paper journal is for. Trading the announcement itself is not part of this test: no entries before the print, no entries in the first reaction, and no options, whose premiums inflate before the report and collapse after it.
+
+The rules: a fixed watchlist of large, liquid names (the Fed watch trio plus the major index heavyweights). When a watchlist company reports an earnings per share and revenue beat with guidance raised or reaffirmed, record a paper buy of a fixed $10 notional at the first regular-session price observable the next morning, with the reported figures journaled at entry. Exit exactly 20 trading days later at the observed price. No discretion at either end. Every trade is benchmarked against the index over the same window. Twenty completed trades minimum before any read. Graduation follows the same bar as Test 3: a paper edge at least twice realistic costs, and Noa's decision.
+
 ## What the season can and cannot decide
 
 Thirty days can measure our true costs to the cent, prove whether the gates hold under real temptation, and falsify a bad process. It cannot certify an edge; the statistics in the evidence report are plain about the sample sizes that takes. The season's product is a trustworthy record. Scale, if it ever comes, is argued from that record.
