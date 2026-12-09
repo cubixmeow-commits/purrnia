@@ -62,6 +62,24 @@ Two kinds, kept separate. A portfolio combination splits the stake across indepe
 
 A rule combination, where one strategy filters another, is not a blend but a new hypothesis, and it gets its own number and its own pre-registration before it runs. First candidate, not yet active: Test 5b, earnings drift entries taken only when the stock is also above its trend line, scored against plain Test 5 to see whether the filter earns its complexity.
 
+### Test 7: Leveraged ETF tactical, the automatable high-risk sleeve
+
+The claim: a simple mechanical trend rule on a leveraged index ETF, executed without discretion, can beat holding the unleveraged index over the same days, even after the leveraged fund's decay. This is the high-risk sleeve's instrument because it is the aggressive play the agent can actually run: an ordinary stock order, loss capped at the position, no options approval needed, no prediction market.
+
+The rules: the instrument is TQQQ (the 3x Nasdaq-100 fund). One decision a day, after the close, from public prices: be in TQQQ while QQQ sits above its 20-day average, be in cash while it sits below. Entries and exits happen at the next morning's first regular-session price. One position at a time, sized by the high-risk sleeve's allocation, whatever percentage the author sets. The benchmark is simply holding QQQ over the same days; a timing rule on a 3x fund that cannot beat the plain index it tracks has its answer. Paper phase first, in the paper journal, until the executor runs it through the gated flow; 10 completed round trips or 60 trading days before the first read, whichever comes later. Kill criterion: behind the QQQ benchmark at the first read, net of the fund's decay as it actually showed up in the fills.
+
+## The automation path (Noa, 2026-12-08)
+
+The direction, in Noa's words: do things that can be automated, test them, and once a strategy shows signs of promise, remove the need for his approval. Only strategies the agent can actually execute qualify for this path. Today that means equities and ETFs through the Robinhood connector, including leveraged ETFs. Prediction contracts are excluded: no agent tools exist for them, so they can never leave the author's thumb. Options are excluded until the account has an options level and the author enables the option tools.
+
+Three stages:
+
+**Stage 1, proposal testing (where everything starts).** Trade approvals are on in Robinhood. Every order runs the gates (bankroll check, journal record, order review) and lands in the author's app as a proposal; he places it or lets it expire. The strategy's pre-registered rules decide everything except the final tap.
+
+**Stage 2, graduation.** A strategy graduates when its own pre-registered bar is met: its minimum sample completed, its measured result ahead of its benchmark, and zero rule violations in its journal. Graduation is judged from the journal and the score report, never from a feeling, and the author makes the call.
+
+**Stage 3, approvals off.** The author turns trade approvals off in the app, and graduated strategies execute through the same gates with no tap. Two honest constraints. First, Robinhood's toggle is account-wide, not per-strategy, so the software carries the distinction instead: with approvals off, the executor trades only graduated strategies, and anything ungraduated still comes to the author in chat before a single order is placed. Second, the constitution never graduates: the floor, the daily loss cap, the position caps, and the journal bind automated trading exactly as they bind manual trading, and a halt from bankroll.py stops the machine the same way it stops a thumb.
+
 ## What the season can and cannot decide
 
 Thirty days can measure our true costs to the cent, prove whether the gates hold under real temptation, and falsify a bad process. It cannot certify an edge; the statistics in the evidence report are plain about the sample sizes that takes. The season's product is a trustworthy record. Scale, if it ever comes, is argued from that record.
