@@ -116,6 +116,7 @@ def score_journal(path):
         raise BadInput(f"journal not found: {path}")
     decisions = {}
     settlements = []
+    loss_tags = []
     quarantine = []
     gate_saves = 0
     with open(path, "r", encoding="utf-8") as handle:
@@ -142,6 +143,8 @@ def score_journal(path):
                 decisions[did] = record
             elif record["type"] == "settlement":
                 settlements.append((lineno, record))
+            elif record["type"] == "loss_tag":
+                loss_tags.append((lineno, record))
             else:
                 quarantine.append(f"line {lineno}: unknown record type {record['type']!r}")
 
@@ -174,6 +177,41 @@ def score_journal(path):
 
     pending = [d for did, d in decisions.items() if did not in settled_ids]
 
+    # Loss causes: one tag per settled loss, grouped so the review shows
+    # which mistake costs the money. Tags that point anywhere else (a
+    # win, an unknown or unsettled decision, a second tag) are
+    # quarantined, never silently dropped.
+    loss_pnl = {
+        decision["id"]: float(st["pnl_usd"])
+        for decision, st in counted
+        if st["outcome"] == "loss"
+    }
+    tagged = {}
+    for lineno, tag in loss_tags:
+        did = tag.get("decision_id")
+        cause = tag.get("cause")
+        if did not in loss_pnl or not isinstance(cause, str) or not cause:
+            quarantine.append(
+                f"line {lineno}: loss tag for {did!r} does not match a settled loss"
+            )
+            continue
+        if did in tagged:
+            quarantine.append(
+                f"line {lineno}: second loss tag for decision {did}; the first one stands"
+            )
+            continue
+        tagged[did] = cause
+    by_cause = {}
+    for did, cause in tagged.items():
+        bucket = by_cause.setdefault(cause, {"n": 0, "pnl": 0.0})
+        bucket["n"] += 1
+        bucket["pnl"] = round(bucket["pnl"] + loss_pnl[did], 2)
+    result_loss_causes = [
+        {"cause": cause, "n": b["n"], "pnl": b["pnl"]}
+        for cause, b in sorted(by_cause.items(), key=lambda kv: kv[1]["pnl"])
+    ]
+    losses_untagged = len(loss_pnl) - len(tagged)
+
     prob_bets = []
     for decision, st in counted:
         price = decision.get("price")
@@ -195,6 +233,9 @@ def score_journal(path):
         "quarantine": quarantine,
         "prob_bets": len(prob_bets),
         "total_pnl": round(sum(float(st["pnl_usd"]) for _, st in counted), 2),
+        "loss_causes": result_loss_causes,
+        "losses_total": len(loss_pnl),
+        "losses_untagged": losses_untagged,
     }
 
     if prob_bets:
@@ -329,6 +370,21 @@ def render_report(result, min_settled, journal_path):
         )
     else:
         lines.append("  no comparable decisions yet")
+    lines.append("")
+
+    lines.append("Loss causes (one tag per settled loss, first cause in time):")
+    if result["losses_total"] == 0:
+        lines.append("  no settled losses yet")
+    else:
+        for entry in result["loss_causes"]:
+            lines.append(
+                f"  {entry['cause']}: n={entry['n']}, P&L ${entry['pnl']:+.2f}"
+            )
+        if result["losses_untagged"]:
+            lines.append(
+                f"  untagged losses: {result['losses_untagged']} "
+                "(every settled loss owes the journal one cause tag)"
+            )
     lines.append("")
 
     if result["quarantine"]:

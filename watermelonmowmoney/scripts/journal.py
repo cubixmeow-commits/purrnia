@@ -17,6 +17,19 @@ Two record types exist:
               record is not a decision: it was never placed, it can
               never be settled, and the scorekeeper counts it only as
               a gate save.
+  loss_tag    Written after a settlement that came out a loss. Carries
+              exactly one cause from the fixed LOSS_CAUSES list: the
+              first cause that showed up in time, never a blend. The
+              evidence field names what shows the cause; when the
+              evidence is not recorded it is written as the literal
+              string "missing", never guessed. A loss gets one tag and
+              only one: tagging a win, an unsettled decision, or an
+              already-tagged loss is refused. The scorekeeper reports
+              losses grouped by cause, so the season review shows which
+              mistake actually costs money. (Added 2026-12-08 at Noa's
+              direction, grafted from the loss-memory idea in the
+              0xGull trading-desk article; see
+              research/x-gull-trading-desk.md.)
 
 The file is append-only. This script opens it in append mode and adds
 exactly one line per call. Existing lines are never read back for
@@ -40,6 +53,8 @@ Usage:
     python3 journal.py blocked --market KXBTC15M --side yes \
         --price 0.45 --est-prob 0.60 --size 4 --category btc-15min \
         --rationale "wanted the momentum" --reason PRICE_IN_FORBIDDEN_BAND
+    python3 journal.py tag-loss --decision-id d-20261208T101500Z-ab12cd \
+        --cause GAP_THROUGH_STOP --evidence "opened 5 percent below the stop"
     python3 journal.py --selftest
 """
 
@@ -55,6 +70,24 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_JOURNAL = ROOT / "journal" / "decisions.jsonl"
+
+# The fixed list of loss causes. A settled loss gets exactly one, chosen
+# as the first cause that showed up in time. The list changes only by a
+# human decision recorded in the toolkit, never mid-season on a whim:
+# a cause invented after the fact can explain anything and teaches
+# nothing.
+LOSS_CAUSES = (
+    "THESIS_BROKE",          # the reason for buying stopped being true
+    "MARKET_WIDE",           # the whole market fell and took it along
+    "GAP_THROUGH_STOP",      # price gapped past the planned exit
+    "CHASED_ENTRY",          # entered after the move had already run
+    "OVERSIZED",             # position too big for the sleeve or rules
+    "RULE_VIOLATION",        # a house rule was broken, entry or exit
+    "REVENGE_REENTRY",       # re-entered to win back a loss
+    "AVERAGED_DOWN",         # added to a loser instead of exiting
+    "FEES_ATE_IT",           # costs consumed the gross result
+    "WITHIN_RULES",          # rules followed, setup valid, it just lost
+)
 
 
 class BadInput(Exception):
@@ -200,6 +233,62 @@ def add_settlement(path, fields):
         "source": source,
         "exit_price": exit_price,
         "benchmark_exit_price": bench_exit,
+    }
+    _append_line(path, record)
+    return record
+
+
+def add_loss_tag(path, fields):
+    """Append one loss_tag record: the single cause of a settled loss.
+
+    The decision must exist, must be settled, and the settlement must
+    be a loss. The cause must come from LOSS_CAUSES. Evidence defaults
+    to the literal string "missing": an unrecorded fact is written as
+    missing, never reconstructed from memory. One tag per loss; a
+    second tag for the same decision is refused."""
+    decision_id = fields.get("decision_id")
+    if not isinstance(decision_id, str) or not decision_id.strip():
+        raise BadInput("--decision-id is required")
+    cause = fields.get("cause")
+    if cause not in LOSS_CAUSES:
+        raise BadInput(
+            f"--cause must be one of {', '.join(LOSS_CAUSES)}; got {cause!r}"
+        )
+    evidence = fields.get("evidence")
+    if evidence is None or (isinstance(evidence, str) and not evidence.strip()):
+        evidence = "missing"
+    if not isinstance(evidence, str):
+        raise BadInput("--evidence must be text")
+
+    records = _read_records(path)
+    known = {rec.get("id") for rec in records if rec.get("type") == "decision"}
+    if decision_id not in known:
+        raise BadInput(f"no decision with id {decision_id!r} exists in the journal")
+    settlement = next(
+        (
+            rec
+            for rec in records
+            if rec.get("type") == "settlement"
+            and rec.get("decision_id") == decision_id
+        ),
+        None,
+    )
+    if settlement is None:
+        raise BadInput(f"decision {decision_id!r} has no settlement yet; tag the loss after it settles")
+    if settlement.get("outcome") != "loss":
+        raise BadInput(f"decision {decision_id!r} settled as a win; only losses get a cause tag")
+    if any(
+        rec.get("type") == "loss_tag" and rec.get("decision_id") == decision_id
+        for rec in records
+    ):
+        raise BadInput(f"decision {decision_id!r} already has a loss tag; one cause per loss")
+
+    record = {
+        "type": "loss_tag",
+        "decision_id": decision_id,
+        "ts": _now_iso(),
+        "cause": cause,
+        "evidence": evidence,
     }
     _append_line(path, record)
     return record
@@ -465,6 +554,57 @@ def _selftest():
             path.read_bytes().count(b"\n") == 4,
         )
 
+        add_settlement(
+            path,
+            {
+                "decision_id": d2["id"],
+                "outcome": "loss",
+                "pnl": -3.5,
+                "source": "test settlement feed",
+                "exit_price": None,
+                "benchmark_exit_price": None,
+            },
+        )
+        tag = add_loss_tag(
+            path,
+            {"decision_id": d2["id"], "cause": "CHASED_ENTRY", "evidence": None},
+        )
+        check("loss tag appends exactly one line", path.read_bytes().count(b"\n") == 6)
+        check(
+            "loss tag carries the one cause, evidence written as missing not guessed",
+            tag["type"] == "loss_tag"
+            and tag["cause"] == "CHASED_ENTRY"
+            and tag["evidence"] == "missing",
+        )
+        expect_bad(
+            "tagging a win refused",
+            lambda: add_loss_tag(
+                path, {"decision_id": d1["id"], "cause": "WITHIN_RULES", "evidence": "x"}
+            ),
+        )
+        expect_bad(
+            "tagging the same loss twice refused",
+            lambda: add_loss_tag(
+                path, {"decision_id": d2["id"], "cause": "MARKET_WIDE", "evidence": "x"}
+            ),
+        )
+        expect_bad(
+            "cause outside the fixed list refused",
+            lambda: add_loss_tag(
+                path, {"decision_id": d2["id"], "cause": "BAD_VIBES", "evidence": "x"}
+            ),
+        )
+        expect_bad(
+            "tagging an unknown decision refused",
+            lambda: add_loss_tag(
+                path, {"decision_id": "d-nope", "cause": "WITHIN_RULES", "evidence": "x"}
+            ),
+        )
+        check(
+            "refused tags appended nothing",
+            path.read_bytes().count(b"\n") == 6,
+        )
+
     if failures:
         print(f"SELFTEST FAIL: {len(failures)} check(s) failed")
         return 1
@@ -516,6 +656,14 @@ def main(argv=None):
         help="one block reason code; repeat for several reasons",
     )
 
+    p_tag = sub.add_parser("tag-loss", help="append the single cause tag for a settled loss")
+    p_tag.add_argument("--decision-id", required=True)
+    p_tag.add_argument("--cause", required=True, help="one code from the fixed LOSS_CAUSES list")
+    p_tag.add_argument(
+        "--evidence",
+        help="what shows this was the cause; omit it and the record writes 'missing'",
+    )
+
     args = parser.parse_args(argv)
 
     if args.selftest:
@@ -565,6 +713,15 @@ def main(argv=None):
                     "rationale": args.rationale,
                     "category": args.category,
                     "reasons": args.reason,
+                },
+            )
+        elif args.command == "tag-loss":
+            record = add_loss_tag(
+                path,
+                {
+                    "decision_id": args.decision_id,
+                    "cause": args.cause,
+                    "evidence": args.evidence,
                 },
             )
         else:
