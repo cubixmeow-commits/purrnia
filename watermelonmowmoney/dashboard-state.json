@@ -1,1 +1,81 @@
-{"connection":"down","connection_note":"The Robinhood agent connection stopped answering on the evening of Dec 8. Nothing can trade until it is paired again. The run starts when it heals.","journal":[],"layers":[{"amount":30.98,"name":"Core","pct":50,"what":"The index position. Bought first, held. The yardstick and the ballast."},{"amount":18.59,"name":"Picks","pct":30,"what":"Quality companies bought on dips and held, the Motley Fool style Noa has made money with before. A dip means down at least 5 percent from a recent high, or 3 percent on the day, with no thesis-breaking news. Nvidia heads the list. Earnings drift qualifiers can also land here."},{"amount":12.39,"name":"High-risk","pct":20,"what":"The Test 7 sleeve: TQQQ only while QQQ holds above its 20-day average, cash below it. Small long option tickets when a written test calls for one, now that Level 2 options are live."}],"positions":[],"run":{"name":"The December Run","pass_line":"A written balanced strategy, a complete journal, costs known to the cent, and both readers able to explain every position.","stake":61.96,"stretch_goal":"+$20 to $40 (a stretch, honestly labeled: 32 to 65 percent in three weeks)","window":"Dec 9 to Dec 30, 2026"},"signals":[{"label":"Test 7 (TQQQ trend)","note":"QQQ closed at $649.73 on Dec 8, below its 20-day average of $659.17. The rule says the sleeve starts in cash.","value":"CASH"},{"label":"VOO (core yardstick)","note":"Dec 8 close.","value":"$665.88"},{"label":"NVDA (first pick candidate)","note":"Dec 8 close. Watched for a dip entry under the picks rule.","value":"$129.86"},{"label":"TQQQ","note":"Dec 8 close. Not held while the signal says cash.","value":"$48.19"}],"snapshots":[{"date":"2026-12-08","note":"Starting balance, confirmed by Noa from his Robinhood portfolio overview: $20 in the MCP agent account and $41.96 in the main account. The main-account share moves over when it settles.","value":61.96}],"updated":"2026-12-08 18:40 PT","watch":[{"what":"Federal Reserve decision. The Public teaching trio (JPM, MSFT, COIN, $10 each) rides it, with the why-they-moved lesson after the close.","when":"Wed Dec 9, 11:00am PT"},{"what":"Broadcom and Adobe report earnings. The drift rule needs all three: earnings beat, revenue beat, guidance raised or reaffirmed. A qualifier can be entered the next morning. Adobe carries Noa's thesis: AI tools pressure its seat-based model, and the 2027 outlook is where that gets graded.","when":"Wed Dec 9, after the close"}]}
+{
+ "connection": "down",
+ "connection_note": "The Robinhood agent connection stopped answering on the evening of Dec 8. Nothing can trade until it is paired again. The run starts when it heals.",
+ "journal": [],
+ "layers": [
+  {
+   "amount": 30.98,
+   "name": "Core",
+   "pct": 50,
+   "what": "The index position. Bought first, held. The yardstick and the ballast."
+  },
+  {
+   "amount": 18.59,
+   "name": "Picks",
+   "pct": 30,
+   "what": "Quality companies bought on dips and held, the Motley Fool style Noa has made money with before. A dip means down at least 5 percent from a recent high, or 3 percent on the day, with no thesis-breaking news. Nvidia heads the list. Earnings drift qualifiers can also land here."
+  },
+  {
+   "amount": 12.39,
+   "name": "High-risk",
+   "pct": 20,
+   "what": "The Test 7 sleeve: TQQQ only while QQQ holds above its 20-day average, cash below it. Small long option tickets when a written test calls for one, now that Level 2 options are live."
+  }
+ ],
+ "plain": "This page tracks a $61.96 investing lesson that Noa and Brut are running together through December. The money is split three ways: half in a plain index fund, some in good companies bought when their prices dip, and a small slice in riskier trades with strict rules. The goal is not really the money. It is learning how investing works by doing it carefully, writing everything down, and ending the month with a strategy they understand and trust.",
+ "positions": [],
+ "run": {
+  "name": "The December Run",
+  "pass_line": "A written balanced strategy, a complete journal, costs known to the cent, and both readers able to explain every position.",
+  "stake": 61.96,
+  "stretch_goal": "+$20 to $40 (a stretch, honestly labeled: 32 to 65 percent in three weeks)",
+  "window": "Dec 9 to Dec 30, 2026"
+ },
+ "signals": [
+  {
+   "label": "Test 7 (TQQQ trend)",
+   "note": "QQQ closed at $649.73 on Dec 8, below its 20-day average of $659.17. The rule says the sleeve starts in cash.",
+   "value": "CASH"
+  },
+  {
+   "label": "VOO (core yardstick)",
+   "note": "Dec 8 close.",
+   "value": "$665.88"
+  },
+  {
+   "label": "NVDA (first pick candidate)",
+   "note": "Dec 8 close. Watched for a dip entry under the picks rule.",
+   "value": "$129.86"
+  },
+  {
+   "label": "TQQQ",
+   "note": "Dec 8 close. Not held while the signal says cash.",
+   "value": "$48.19"
+  }
+ ],
+ "snapshots": [
+  {
+   "date": "2026-12-08",
+   "note": "Starting balance, confirmed by Noa from his Robinhood portfolio overview: $20 in the MCP agent account and $41.96 in the main account. The main-account share moves over when it settles.",
+   "value": 61.96
+  }
+ ],
+ "update": {
+  "date": "Tue, Dec 8, 2026",
+  "headline": "Day one: everything is ready except the link",
+  "hold": "All cash. $61.96 across two Robinhood accounts: $20 in the MCP agent account and $41.96 in the main account, which moves over when it settles. No positions yet.",
+  "lesson": "A strategy you can write down in one page beats a feeling you cannot. Everything in this run has a rule, a size, and a journal entry before it has an order.",
+  "rules": "Test 7 says cash: QQQ closed below its 20-day average. The drift rule waits for the Broadcom and Adobe prints on Dec 9. The core index buy goes first once the connection is back."
+ },
+ "updated": "2026-12-08 18:45 PT",
+ "watch": [
+  {
+   "what": "Federal Reserve decision. The Public teaching trio (JPM, MSFT, COIN, $10 each) rides it, with the why-they-moved lesson after the close.",
+   "when": "Wed Dec 9, 11:00am PT"
+  },
+  {
+   "what": "Broadcom and Adobe report earnings. The drift rule needs all three: earnings beat, revenue beat, guidance raised or reaffirmed. A qualifier can be entered the next morning. Adobe carries Noa's thesis: AI tools pressure its seat-based model, and the 2027 outlook is where that gets graded.",
+   "when": "Wed Dec 9, after the close"
+  }
+ ]
+}
