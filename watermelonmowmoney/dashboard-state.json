@@ -3,6 +3,10 @@
  "connection_note": "Robinhood verified up on the Dec 9 pre-trading check: MCP agent account active, $20 cash, Level 2 options, trade approvals off. The core buy went in that morning. The run still waits for the main-account $41.96 to sweep into brokerage buying power and move over.",
  "journal": [
   {
+   "title": "Dec 9, evening: earnings verdicts",
+   "body": "Broadcom beat on earnings and revenue and raised guidance, so it qualifies under the drift rule; its entry window is Thursday morning. Adobe beat the quarter but guided fiscal 2027 about $1B below the street, so it fails the guidance leg and is passed, which is also where Noa's pre-print thesis landed. Both cards are filled in the earnings folder as the paper record."
+  },
+  {
    "title": "Dec 9: the run's first trade",
    "body": "Market buy, $20 of VOO in the MCP account, filled at an average $667.21, zero fees, 07:19 PT. Journal decision written before the order, as always. The core layer is open; the remaining $10.98 of it waits for the $41.96 to land in the account."
   }
@@ -81,17 +85,17 @@
   "headline": "The run is live: the core position is open",
   "hold": "VOO, 0.029975 shares at an average cost of $667.21, $20 in, zero fees. The MCP account's cash is fully invested. The other $41.96 is still in the main account waiting on the sweep; when it lands and moves over, the core tops up toward $30.98 and the other two layers fund.",
   "lesson": "The plan traded, not the mood. VOO was up on the morning and the rule bought anyway, because the core is bought first and held, never timed. First position of the run, and it is the boring one on purpose.",
-  "rules": "Core: bought, now held. Test 7 still says cash until QQQ closes back above its 20-day average. The drift rule waits for tonight's Broadcom and Adobe prints: all three legs (earnings beat, revenue beat, guidance raised or reaffirmed) or it is a pass, recorded either way."
+  "rules": "Core: bought, now held. Test 7 still says cash until QQQ closes back above its 20-day average. Earnings verdicts, Wed night: Broadcom QUALIFIES (EPS $3.91 vs $3.83 expected, revenue $35.44B vs about $34.9B, guidance raised, fiscal 2027 AI target lifted to $125B). Adobe DOES NOT QUALIFY: the quarter beat, but the fiscal 2027 outlook came in about $1B light, which is the leg the rule grades. No Adobe entry. Broadcom's entry window is Thursday morning's first regular-session price, $10, if the account cash is there; otherwise it is recorded as a paper entry at the same price."
  },
- "updated": "2026-12-09 07:22 PT",
+ "updated": "2026-12-09 15:30 PT",
  "watch": [
+  {
+   "what": "Broadcom drift entry window: first regular-session price, $10, one live position. Live only if the $41.96 has landed in the MCP account; otherwise a paper entry at the same price.",
+   "when": "Thu Dec 10, morning"
+  },
   {
    "what": "Federal Reserve decision. The Public teaching trio (JPM, MSFT, COIN, $10 each) rides it, with the why-they-moved lesson after the close.",
    "when": "Wed Dec 9, 11:00am PT"
-  },
-  {
-   "what": "Broadcom and Adobe report earnings. The drift rule needs all three: earnings beat, revenue beat, guidance raised or reaffirmed. A qualifier can be entered the next morning. Adobe carries Noa's thesis: AI tools pressure its seat-based model, and the 2027 outlook is where that gets graded.",
-   "when": "Wed Dec 9, after the close"
   }
  ]
 }
