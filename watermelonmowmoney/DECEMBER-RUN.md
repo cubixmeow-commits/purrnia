@@ -1,0 +1,37 @@
+# The December Run (Noa, 2026-12-08)
+
+A defined build, in Noa's words: "I'll put in the 60 and you just build it until Dec 30, with the goal of making 20-40 dollars, but mostly building a balanced investing strategy." Daily discussion so he learns as it goes. After three or four months of this, a solid strategy.
+
+## Terms
+
+- **Stake:** $60 in the MCP account (Noa to confirm whether that is $60 total or $60 on top of the $20 already there; the plan sizes to the confirmed number).
+- **Window:** first working session through **2026-12-30**, when the run is read and the strategy written up from what actually happened.
+- **Approvals:** Noa turns trade approvals OFF for this run. Muse executes through the same gates as always (bankroll check, journal record first, order review before placing, outcome verified after). His oversight is the daily discussion and his ability to halt everything by turning approvals back on or saying stop. The constitution never graduates: floor, daily loss cap, and position caps bind every automated order.
+- **Precondition:** the Robinhood connection is currently refusing calls (evening of Dec 8). Nothing executes until it answers again. With approvals off and the connection down, the account simply sits; nothing can trade.
+
+## The stretch goal, honestly labeled
+
+$20 to $40 on $60 in about three weeks is a 33 to 67 percent return. A balanced strategy does not produce that; only the high-risk sleeve swinging hard could, and aiming the whole account at it would stop the run from being balanced. So the number stays on this page as Noa's stretch goal, and the run's real pass line is the deliverables below. If the stretch lands, it lands as a bonus, not as the plan working.
+
+## What success looks like on Dec 30
+
+1. A written balanced strategy, built from this run's real decisions, ready to run for the three to four month season that follows.
+2. A complete journal: every order, its reason, its rule, its result.
+3. Costs known to the cent, and the account's standing measured against simply holding the index over the same days.
+4. Noa can explain every position in the account and why it is there.
+
+## Shape of the build
+
+Three layers, as in the standing plan. The split for this run is Noa's pick (70/20/10 standing proposal, or 50/30/20 to give the learning layers more room at this small size).
+
+- **Core:** the index position, bought first, held. The retired Dec 9 VOO proposal folds into this layer as the run's first buy.
+- **Picks:** quality names bought on dips, the approach Noa has made money with before (Nvidia dips, and the Motley Fool style of buying strong companies and holding). A dip gets a mechanical definition before any buy: a name on the earnings watchlist or of that quality, down at least 5 percent from its recent high or at least 3 percent on the day, with no thesis-breaking news. NVDA is the first name on this list by Noa's own history.
+- **High-risk sleeve:** Test 7 (TQQQ trend rule) and, now that Level 2 options are live behind the long-only gate, small long option tickets when a written test calls for one. Sized by the sleeve's share and the constitution's caps.
+
+## Daily rhythm
+
+One short exchange a day: what the account holds, what the rules say today, one thing worth learning from it. Noa discusses, questions, and can veto any planned order in chat before it goes in. The journal is the shared memory; the track record page shows the standing.
+
+## After Dec 30
+
+The strategy that survives this run becomes the three to four month season's system: same gates, same journal, size decided from the record, per the doctrine: plan, test small, get it stable, then scale.
