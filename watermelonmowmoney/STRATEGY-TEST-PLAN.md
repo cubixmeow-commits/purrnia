@@ -14,7 +14,9 @@ Combining strategies does not create profit. A combination of negative-expectanc
 
 Not a test. A broad-market index position (VOO or equivalent) held in the cash account, against which every active test is measured, the same design as the Fed watch. If an active test cannot beat simply owning the market over the season, the test's answer is in.
 
-### Test 1: Favourite side, held to settlement
+### Test 1: Favourite side, held to settlement — RETIRED before start (Noa, 2026-12-08)
+
+Status: retired at Noa's direction on the day it was slated, before any bet was placed. Zero contracts were bought and no money was risked on it. Noa's call: steer away from prediction markets and build a legitimate portfolio instead, with the betting lane on stocks and research-backed strategies. The research behind this test stays filed in the research folder; the test may only return as a new, explicit author decision. Test 2, which depended on this test's markets, is retired with it.
 
 The claim: prediction contracts priced as favourites win more often than their price implies. The favourite-longshot bias is one of the best-documented effects in this market (the Kalshi record: contracts at 5 cents won 4.18 percent of the time; the only profitable slice in 46,282 contracts was buyers at 50 cents and up, about +2.6 percent gross). Fees also shrink as prices move away from 50 cents, because the fee follows price times one minus price. This is the strongest evidence-backed hypothesis available inside Rule 1.
 
@@ -22,7 +24,9 @@ The rules: buy only contracts priced 0.60 to 0.92 (outside the constitution's fo
 
 The sample and the verdict: the score report's verdict governs, and the research report's statistics govern expectations. Fifty settled bets is a first read, not a proof; distinguishing a small real edge from luck takes hundreds. The kill criterion: if after 50 settled bets the win rate is below the mean price paid plus the measured fee drag, the test stops and the finding is filed.
 
-### Test 2: Limit orders against market orders
+### Test 2: Limit orders against market orders — RETIRED with Test 1 (2026-12-08)
+
+Status: retired before start, with the prediction-market lane it served. The execution question it asked (do limit orders beat market orders after fees) survives in spirit in the stock lane, where the same journal discipline records order type on every live order.
 
 The claim: the profitable Kalshi slice was makers, not takers. Posting limit bids one to two cents under the ask on contracts at 50 cents and up may capture part of the spread that takers pay. This tests execution, not prediction, so it can be measured on fewer samples: fill rate, average price improvement, and missed fills, logged per order.
 
@@ -38,11 +42,13 @@ The rules: paper only, in a separate paper journal, never the live one. At three
 
 The claim: a pre-registered monthly trend or momentum rule on a small set of large stocks beats buy-and-hold on a risk-adjusted basis. The evidence is real but slow (trend following has been positive across many decades in diversified form) and a 30-day window cannot prove it. This test exists to build the habit of following a written rule exactly, on the Fed watch names plus the index, with decisions journaled monthly in the paper journal.
 
-### Test 5: Earnings drift, paper only
+### Test 5: Earnings drift, the lead live test (paper record continues alongside)
+
+Status: promoted to the lead live test at Noa's direction (2026-12-08), when the betting lane moved from prediction markets to research-backed stock strategies. The live form keeps every rule below unchanged: one position at a time in the MCP account at the fixed $10 notional, entered only on a qualifying beat, exited exactly 20 trading days later, executed through the gated connector flow (bankroll check, journal, review, proposal, the author's tap, verified fill). The paper record continues across the full watchlist in parallel, because one live position at a time builds the sample slowly and the paper journal is where the statistical read will come from. First possible live entries: Broadcom and Adobe report Wednesday December 9; if either prints a qualifying beat, its entry window is the first regular-session price on Thursday December 10.
 
 The claim: stocks that beat earnings expectations and raise or reaffirm guidance keep drifting upward for weeks after the report (post-earnings announcement drift, documented since Bernard and Thomas). The published returns come from diversified portfolios, so at single-name scale the gaps will be noisy; that is what the paper journal is for. Trading the announcement itself is not part of this test: no entries before the print, no entries in the first reaction, and no options, whose premiums inflate before the report and collapse after it.
 
-The rules: a fixed watchlist of large, liquid names (the Fed watch trio plus the major index heavyweights). When a watchlist company reports an earnings per share and revenue beat with guidance raised or reaffirmed, record a paper buy of a fixed $10 notional at the first regular-session price observable the next morning, with the reported figures journaled at entry. Exit exactly 20 trading days later at the observed price. No discretion at either end. Every trade is benchmarked against the index over the same window. Twenty completed trades minimum before any read. Graduation follows the same bar as Test 3: a paper edge at least twice realistic costs, and Noa's decision.
+The rules: a fixed watchlist of large, liquid names (the Fed watch trio plus the major index heavyweights). When a watchlist company reports an earnings per share and revenue beat with guidance raised or reaffirmed, record a buy of a fixed $10 notional at the first regular-session price observable the next morning, with the reported figures journaled at entry; live if the sleeve is free, paper otherwise. Exit exactly 20 trading days later at the observed price. No discretion at either end. Every trade is benchmarked against the index over the same window. Twenty completed trades in the paper record minimum before any statistical read. The author's promotion decision of 2026-12-08 stands in place of the usual graduation bar for the live sleeve; the live sleeve risks tuition-scale money while the paper record builds the evidence.
 
 ### Test 6: The earnings gap rule, paper only (Noa's design)
 

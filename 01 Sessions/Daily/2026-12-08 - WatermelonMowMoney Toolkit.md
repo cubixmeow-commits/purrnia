@@ -21,3 +21,11 @@ Round two was built while the Robinhood money settles: FEES.md documents Robinho
 Noa then set the first rule, in his words: we only bet with what we have. It is written into rules.json as rule_one: bets are funded only from settled cash already in the account. No margin, no borrowed money, no unsettled funds. The project's standing sequence, agreed the same afternoon: plan, test small, get it stable, then scale.
 
 Noa widened Rule 1 the same afternoon: anything Robinhood allows is fair game, with the single hard limit that nothing may take the account negative. Long positions, long options, and prediction contracts qualify, since their worst case is the cash committed. Margin borrowing, short selling, and naked options are out. rules.json was amended on his word.
+
+## Addendum, 2026-12-08 afternoon: the portfolio turn
+
+Noa reframed the project twice in one afternoon. First: it is becoming an investment portfolio with strategies figured out over the next few months, not a daily automated money-printing machine, and that is alright. Then the steering decision: away from prediction markets, toward a legitimate portfolio whose betting lane is stocks, with earnings-report strategies backed by research.
+
+Consequences, all recorded in STRATEGY-TEST-PLAN.md the same day: Test 1 (favourite side) and Test 2 (execution) retired before start, zero bets placed; Test 5 (earnings drift) promoted to lead live test, one $10 position at a time through the gated connector flow, paper record continuing in parallel; Test 6 (Noa's gap rule) stays paper, because it is a hypothesis rather than a researched effect, and the contrast is the discipline.
+
+Machinery completed the same afternoon: equity order tools enabled in the Robinhood client allowlist at Noa's direction (crypto, option, and advanced orders still blocked, and a blocked call was tested and refused); Noa turned Robinhood's trade approvals ON in the app, verified from the connector (human_must_approve_trades true), so agent orders arrive as proposals he places himself; the first order, a $10 VOO control buy, is scheduled for Wednesday 2026-12-09 about 06:35 PT as a proposal waiting for his wake-up tap.
