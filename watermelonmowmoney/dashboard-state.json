@@ -1,6 +1,6 @@
 {
- "connection": "down",
- "connection_note": "The Robinhood agent connection stopped answering on the evening of Dec 8. Nothing can trade until it is paired again. The run starts when it heals.",
+ "connection": "up",
+ "connection_note": "Robinhood connection restored on the evening of Dec 8 after Noa deleted the stored credentials and re-added them. The MCP agent account is verified: $20 cash, Level 2 options, trade approvals off. The run still waits for the main-account share to settle and move over.",
  "journal": [],
  "layers": [
   {
@@ -63,11 +63,11 @@
  "update": {
   "date": "Tue, Dec 8, 2026",
   "headline": "Day one: everything is ready except the link",
-  "hold": "All cash. $61.96 across two Robinhood accounts: $20 in the MCP agent account and $41.96 in the main account, which moves over when it settles. No positions yet.",
+  "hold": "All cash. $20 is verified in the MCP agent account. The main-account share is still settling, so the full $61.96 stake is not in the agent account yet. No positions yet.",
   "lesson": "A strategy you can write down in one page beats a feeling you cannot. Everything in this run has a rule, a size, and a journal entry before it has an order.",
-  "rules": "Test 7 says cash: QQQ closed below its 20-day average. The drift rule waits for the Broadcom and Adobe prints on Dec 9. The core index buy goes first once the connection is back."
+  "rules": "Test 7 says cash: QQQ closed below its 20-day average. The drift rule waits for the Broadcom and Adobe prints on Dec 9. The core index buy goes first once the full stake lands in the MCP account."
  },
- "updated": "2026-12-08 18:45 PT",
+ "updated": "2026-12-08 20:16 PT",
  "watch": [
   {
    "what": "Federal Reserve decision. The Public teaching trio (JPM, MSFT, COIN, $10 each) rides it, with the why-they-moved lesson after the close.",
