@@ -14,7 +14,7 @@
   },
   "floor_usd": {
     "value": 10,
-    "why": "If the account value reaches $10, everything halts and the human reviews before another bet is placed. The floor is what caps the cost of the whole experiment at $50 against the $60 stake."
+    "why": "If the account value reaches $10, everything halts and the human reviews before another bet is placed. The floor is what caps the cost of the whole experiment at $51.96 against the $61.96 stake."
   },
   "max_bet_fraction": {
     "value": 0.1,
@@ -36,12 +36,12 @@
     "why": "The season runs thirty days, one full subscription cycle. The verdict is read at the end of the season from the journal, not from memory."
   },
   "stake_usd": {
-    "value": 60,
-    "why": "The season bankroll. This is tuition money, and it is the whole stake. Household money never refills it. Raised from $40 to $60 by Noa on 2026-12-08 for the December run (see DECEMBER-RUN.md)."
+    "value": 61.96,
+    "why": "The season bankroll. This is tuition money, and it is the whole stake. Household money never refills it. Set at $60 by Noa on 2026-12-08 for the December run, then confirmed exact the same evening from his Robinhood portfolio overview: $61.96 (see DECEMBER-RUN.md)."
   },
   "sweep": {
     "value": {
-      "stake_usd": 60,
+      "stake_usd": 61.96,
       "subscription_target_usd": null
     },
     "why": "Profit counts only once it is banked. When the account value reaches the stake plus one month of subscription, that subscription amount is swept out and the stake resets. The human fills in subscription_target_usd by hand. While it is null, no sweep can trigger."

@@ -4,14 +4,14 @@ A defined build, in Noa's words: "I'll put in the 60 and you just build it until
 
 ## Terms
 
-- **Stake:** $60 in the MCP account (Noa to confirm whether that is $60 total or $60 on top of the $20 already there; the plan sizes to the confirmed number).
+- **Stake:** $61.96, confirmed exact by Noa from his Robinhood portfolio overview on 2026-12-08 ($41.96 in the main account plus the $20 already in the MCP account). At the 50/30/20 split that is $30.98 core, $18.59 picks, $12.39 high-risk. Only the MCP account is agent-tradable, so the main-account share needs Noa's in-app transfer into the MCP account before the full stake can be worked.
 - **Window:** first working session through **2026-12-30**, when the run is read and the strategy written up from what actually happened.
 - **Approvals:** Noa turns trade approvals OFF for this run. Muse executes through the same gates as always (bankroll check, journal record first, order review before placing, outcome verified after). His oversight is the daily discussion and his ability to halt everything by turning approvals back on or saying stop. The constitution never graduates: floor, daily loss cap, and position caps bind every automated order.
 - **Precondition:** the Robinhood connection is currently refusing calls (evening of Dec 8). Nothing executes until it answers again. With approvals off and the connection down, the account simply sits; nothing can trade.
 
 ## The stretch goal, honestly labeled
 
-$20 to $40 on $60 in about three weeks is a 33 to 67 percent return. A balanced strategy does not produce that; only the high-risk sleeve swinging hard could, and aiming the whole account at it would stop the run from being balanced. So the number stays on this page as Noa's stretch goal, and the run's real pass line is the deliverables below. If the stretch lands, it lands as a bonus, not as the plan working.
+$20 to $40 on $61.96 in about three weeks is a 32 to 65 percent return. A balanced strategy does not produce that; only the high-risk sleeve swinging hard could, and aiming the whole account at it would stop the run from being balanced. So the number stays on this page as Noa's stretch goal, and the run's real pass line is the deliverables below. If the stretch lands, it lands as a bonus, not as the plan working.
 
 ## What success looks like on Dec 30
 
@@ -22,7 +22,7 @@ $20 to $40 on $60 in about three weeks is a 33 to 67 percent return. A balanced 
 
 ## Shape of the build
 
-Three layers, as in the standing plan. The split for this run, Noa's pick on 2026-12-08: **50 core / 30 picks / 20 high-risk**. At the $60 stake that is $30 core, $18 picks, $12 high-risk. (If the stake turns out to be $80, the same percentages give $40 / $24 / $16.)
+Three layers, as in the standing plan. The split for this run, Noa's pick on 2026-12-08: **50 core / 30 picks / 20 high-risk**. At the $61.96 stake that is $30.98 core, $18.59 picks, $12.39 high-risk.
 
 - **Core:** the index position, bought first, held. The retired Dec 9 VOO proposal folds into this layer as the run's first buy.
 - **Picks:** quality names bought on dips, the approach Noa has made money with before (Nvidia dips, and the Motley Fool style of buying strong companies and holding). A dip gets a mechanical definition before any buy: a name on the earnings watchlist or of that quality, down at least 5 percent from its recent high or at least 3 percent on the day, with no thesis-breaking news. NVDA is the first name on this list by Noa's own history.
