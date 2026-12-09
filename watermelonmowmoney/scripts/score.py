@@ -39,6 +39,17 @@ saves. They are not decisions: they never enter pending, settled,
 edge, Brier, or P&L. The gate's saves stay on the record, and they
 never inflate the score.
 
+Trials count. Every report states how many ideas were tried in
+total: decisions placed plus bets blocked at the gate, overall and
+per category. A surviving strategy was selected from all of those
+attempts, and its numbers must be read against the full count, not
+just the trades that ran. This is the poor-man's deflated Sharpe:
+no formula, just the denominator kept visible so a lucky survivor
+cannot hide the tries that failed around it. (Added 2026-12-08 at
+Noa's direction, grafted from the deflated-Sharpe gate in the
+one-person-hedge-fund blueprint graded in
+research/x-botskills101-one-person-hedge-fund.md.)
+
 The verdict is gated by rules.json: below edge_claim_min_settled
 forward settled probability bets, the verdict line reads NO VERDICT
 YET with the count. The scorekeeper is built so it cannot flatter a
@@ -117,6 +128,7 @@ def score_journal(path):
     decisions = {}
     settlements = []
     loss_tags = []
+    blocked_records = []
     quarantine = []
     gate_saves = 0
     with open(path, "r", encoding="utf-8") as handle:
@@ -134,6 +146,7 @@ def score_journal(path):
                 continue
             if record.get("action") == "blocked" or record["type"] == "blocked":
                 gate_saves += 1
+                blocked_records.append(record)
                 continue
             if record["type"] == "decision":
                 did = record.get("id")
@@ -176,6 +189,28 @@ def score_journal(path):
         counted.append((decisions[did], st))
 
     pending = [d for did, d in decisions.items() if did not in settled_ids]
+
+    # Trials count: every idea that entered evaluation, placed or
+    # blocked, grouped by category. A category's settled numbers are
+    # read against its full attempt count, so selection cannot hide.
+    def _category(record):
+        cat = record.get("category")
+        return cat if isinstance(cat, str) and cat else "(uncategorized)"
+
+    trials = {}
+    for d in decisions.values():
+        bucket = trials.setdefault(
+            _category(d), {"category": _category(d), "decisions": 0, "blocked": 0, "settled": 0}
+        )
+        bucket["decisions"] += 1
+    for rec in blocked_records:
+        bucket = trials.setdefault(
+            _category(rec), {"category": _category(rec), "decisions": 0, "blocked": 0, "settled": 0}
+        )
+        bucket["blocked"] += 1
+    for decision, _st in counted:
+        trials[_category(decision)]["settled"] += 1
+    result_trials = [trials[name] for name in sorted(trials)]
 
     # Loss causes: one tag per settled loss, grouped so the review shows
     # which mistake costs the money. Tags that point anywhere else (a
@@ -230,6 +265,8 @@ def score_journal(path):
         "settled_total": len(counted),
         "pending": len(pending),
         "gate_saves": gate_saves,
+        "ideas_tried": len(decisions) + gate_saves,
+        "trials_by_category": result_trials,
         "quarantine": quarantine,
         "prob_bets": len(prob_bets),
         "total_pnl": round(sum(float(st["pnl_usd"]) for _, st in counted), 2),
@@ -316,6 +353,11 @@ def render_report(result, min_settled, journal_path):
         f"{result['gate_saves']}"
     )
     lines.append(
+        f"Ideas tried (decisions placed plus bets blocked at the gate): "
+        f"{result['ideas_tried']} - read any survivor's numbers against all of them, "
+        "not just the trades that ran"
+    )
+    lines.append(
         f"Quarantined, not counted: {len(result['quarantine'])} "
         "(listed at the end, so nothing vanishes quietly)"
     )
@@ -370,6 +412,17 @@ def render_report(result, min_settled, journal_path):
         )
     else:
         lines.append("  no comparable decisions yet")
+    lines.append("")
+
+    lines.append("Trials by category (every attempt counts, not only the ones that ran):")
+    if result["trials_by_category"]:
+        for entry in result["trials_by_category"]:
+            lines.append(
+                f"  {entry['category']}: {entry['decisions']} decisions, "
+                f"{entry['blocked']} blocked at the gate, {entry['settled']} settled"
+            )
+    else:
+        lines.append("  no ideas tried yet")
     lines.append("")
 
     lines.append("Loss causes (one tag per settled loss, first cause in time):")
@@ -564,6 +617,25 @@ def _selftest():
         check(
             "report prints the gate saves line",
             "Gate saves (bets the gates blocked before placing, counted only here): 1"
+            in render_report(result, 10, journal_path),
+        )
+        check("ideas tried is 13 decisions plus 1 blocked = 14", result["ideas_tried"] == 14)
+        trials = {t["category"]: t for t in result["trials_by_category"]}
+        check(
+            "trials by category: btc-15min 12 decisions, 1 blocked, 10 settled",
+            trials["btc-15min"]["decisions"] == 12
+            and trials["btc-15min"]["blocked"] == 1
+            and trials["btc-15min"]["settled"] == 10,
+        )
+        check(
+            "trials by category: fed-watch 1 decision, 0 blocked, 1 settled",
+            trials["fed-watch"]["decisions"] == 1
+            and trials["fed-watch"]["blocked"] == 0
+            and trials["fed-watch"]["settled"] == 1,
+        )
+        check(
+            "report prints the ideas tried line with the full count",
+            "Ideas tried (decisions placed plus bets blocked at the gate): 14"
             in render_report(result, 10, journal_path),
         )
         bucket = [b for b in result["calibration"] if b["n"] == 10]
