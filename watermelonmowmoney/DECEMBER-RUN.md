@@ -22,7 +22,7 @@ $20 to $40 on $60 in about three weeks is a 33 to 67 percent return. A balanced 
 
 ## Shape of the build
 
-Three layers, as in the standing plan. The split for this run is Noa's pick (70/20/10 standing proposal, or 50/30/20 to give the learning layers more room at this small size).
+Three layers, as in the standing plan. The split for this run, Noa's pick on 2026-12-08: **50 core / 30 picks / 20 high-risk**. At the $60 stake that is $30 core, $18 picks, $12 high-risk. (If the stake turns out to be $80, the same percentages give $40 / $24 / $16.)
 
 - **Core:** the index position, bought first, held. The retired Dec 9 VOO proposal folds into this layer as the run's first buy.
 - **Picks:** quality names bought on dips, the approach Noa has made money with before (Nvidia dips, and the Motley Fool style of buying strong companies and holding). A dip gets a mechanical definition before any buy: a name on the earnings watchlist or of that quality, down at least 5 percent from its recent high or at least 3 percent on the day, with no thesis-breaking news. NVDA is the first name on this list by Noa's own history.
