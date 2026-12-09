@@ -1,7 +1,12 @@
 {
  "connection": "up",
- "connection_note": "Robinhood connection restored on the evening of Dec 8 after Noa deleted the stored credentials and re-added them. The MCP agent account is verified: $20 cash, Level 2 options, trade approvals off. The run still waits for the main-account share to settle and move over.",
- "journal": [],
+ "connection_note": "Robinhood verified up on the Dec 9 pre-trading check: MCP agent account active, $20 cash, Level 2 options, trade approvals off. The core buy went in that morning. The run still waits for the main-account $41.96 to sweep into brokerage buying power and move over.",
+ "journal": [
+  {
+   "title": "Dec 9: the run's first trade",
+   "body": "Market buy, $20 of VOO in the MCP account, filled at an average $667.21, zero fees, 07:19 PT. Journal decision written before the order, as always. The core layer is open; the remaining $10.98 of it waits for the $41.96 to land in the account."
+  }
+ ],
  "layers": [
   {
    "amount": 30.98,
@@ -23,7 +28,13 @@
   }
  ],
  "plain": "This page tracks a $61.96 investing lesson that Noa and Brut are running together through December. The money is split three ways: half in a plain index fund, some in good companies bought when their prices dip, and a small slice in riskier trades with strict rules. The goal is not really the money. It is learning how investing works by doing it carefully, writing everything down, and ending the month with a strategy they understand and trust.",
- "positions": [],
+ "positions": [
+  {
+   "symbol": "VOO",
+   "what": "Core layer. 0.029975 shares, average cost $667.21. Bought first, held.",
+   "value": "$20.00"
+  }
+ ],
  "run": {
   "name": "The December Run",
   "pass_line": "A written balanced strategy, a complete journal, costs known to the cent, and both readers able to explain every position.",
@@ -39,8 +50,8 @@
   },
   {
    "label": "VOO (core yardstick)",
-   "note": "Dec 8 close.",
-   "value": "$665.88"
+   "note": "Our core position's average cost, Dec 9. The yardstick is now something we own.",
+   "value": "$667.21"
   },
   {
    "label": "NVDA (first pick candidate)",
@@ -58,16 +69,21 @@
    "date": "2026-12-08",
    "note": "Starting balance, confirmed by Noa from his Robinhood portfolio overview: $20 in the MCP agent account and $41.96 in the main account. The main-account share moves over when it settles.",
    "value": 61.96
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Core buy filled: $20 of VOO in the MCP account at an average $667.21. The $41.96 main-account share still waits on the event-contract sweep into brokerage buying power.",
+   "value": 61.96
   }
  ],
  "update": {
-  "date": "Tue, Dec 8, 2026",
-  "headline": "Day one: everything is ready except the link",
-  "hold": "All cash. $20 is verified in the MCP agent account. The main-account share is still settling, so the full $61.96 stake is not in the agent account yet. No positions yet.",
-  "lesson": "A strategy you can write down in one page beats a feeling you cannot. Everything in this run has a rule, a size, and a journal entry before it has an order.",
-  "rules": "Test 7 says cash: QQQ closed below its 20-day average. The drift rule waits for the Broadcom and Adobe prints on Dec 9. The core index buy goes first once the full stake lands in the MCP account."
+  "date": "Wed, Dec 9, 2026",
+  "headline": "The run is live: the core position is open",
+  "hold": "VOO, 0.029975 shares at an average cost of $667.21, $20 in, zero fees. The MCP account's cash is fully invested. The other $41.96 is still in the main account waiting on the sweep; when it lands and moves over, the core tops up toward $30.98 and the other two layers fund.",
+  "lesson": "The plan traded, not the mood. VOO was up on the morning and the rule bought anyway, because the core is bought first and held, never timed. First position of the run, and it is the boring one on purpose.",
+  "rules": "Core: bought, now held. Test 7 still says cash until QQQ closes back above its 20-day average. The drift rule waits for tonight's Broadcom and Adobe prints: all three legs (earnings beat, revenue beat, guidance raised or reaffirmed) or it is a pass, recorded either way."
  },
- "updated": "2026-12-08 20:16 PT",
+ "updated": "2026-12-09 07:22 PT",
  "watch": [
   {
    "what": "Federal Reserve decision. The Public teaching trio (JPM, MSFT, COIN, $10 each) rides it, with the why-they-moved lesson after the close.",
