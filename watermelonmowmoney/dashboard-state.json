@@ -1,7 +1,11 @@
 {
  "connection": "up",
- "connection_note": "Robinhood verified up on the Dec 9 pre-trading check: MCP agent account active, $20 cash, Level 2 options, trade approvals off. The core buy went in that morning. The run still waits for the main-account $41.96 to sweep into brokerage buying power and move over.",
+ "connection_note": "Robinhood up and trading: MCP account fully funded at $61.96 on Dec 10, investor profile completed, trade approvals off, Level 2 options. Three fills so far, zero fees.",
  "journal": [
+  {
+   "title": "Dec 10: the build-out, and a refusal",
+   "body": "The $41.96 landed in the MCP account this morning. Broadcom entered live at $331.55 ($10, Test 5's first live position; Robinhood first required the account investor profile, which Noa completed in a minute). The VOO core topped up by $10.98 to its full $30.98. Nvidia met the dip definition and was refused anyway: delayed 10-Q filed, but SEC, Justice, Commerce and state investigations, material control weaknesses, and possible material export fines are thesis-breaking news under the rule. The refusal is in the journal with its reason code."
+  },
   {
    "title": "Dec 9, evening: earnings verdicts",
    "body": "Broadcom beat on earnings and revenue and raised guidance, so it qualifies under the drift rule; its entry window is Thursday morning. Adobe beat the quarter but guided fiscal 2027 about $1B below the street, so it fails the guidance leg and is passed, which is also where Noa's pre-print thesis landed. Both cards are filled in the earnings folder as the paper record."
@@ -35,8 +39,18 @@
  "positions": [
   {
    "symbol": "VOO",
-   "what": "Core layer. 0.029975 shares, average cost $667.21. Bought first, held.",
-   "value": "$20.00"
+   "what": "Core layer, complete. 0.046633 shares, average cost $664.34 ($20 on Dec 9, $10.98 top-up Dec 10). Bought first, held.",
+   "value": "$30.98 in"
+  },
+  {
+   "symbol": "AVGO",
+   "what": "Picks layer, Test 5 earnings drift, first live entry. 0.030161 shares at $331.55, entered Dec 10 after a qualifying beat and raised guidance. Exit exactly 20 trading days later, Monday Jan 11, no discretion.",
+   "value": "$10.00 in"
+  },
+  {
+   "symbol": "Cash",
+   "what": "$8.59 picks reserve waiting for a clean dip, plus the $12.39 high-risk sleeve in cash while Test 7 says cash.",
+   "value": "$20.98"
   }
  ],
  "run": {
@@ -49,23 +63,23 @@
  "signals": [
   {
    "label": "Test 7 (TQQQ trend)",
-   "note": "QQQ closed at $649.73 on Dec 8, below its 20-day average of $659.17. The rule says the sleeve starts in cash.",
+   "note": "QQQ closed at $653.69 on Dec 9, still below its 20-day average (about $659). The sleeve stays in cash.",
    "value": "CASH"
   },
   {
    "label": "VOO (core yardstick)",
-   "note": "Our core position's average cost, Dec 9. The yardstick is now something we own.",
-   "value": "$667.21"
+   "note": "Core average cost across both buys, Dec 10. The yardstick is something we own.",
+   "value": "$664.34"
   },
   {
-   "label": "NVDA (first pick candidate)",
-   "note": "Dec 8 close. Watched for a dip entry under the picks rule.",
-   "value": "$129.86"
+   "label": "AVGO (drift, live)",
+   "note": "Entered Dec 10 at $331.55. Exit Monday Jan 11, 20 trading days, no discretion.",
+   "value": "$331.55"
   },
   {
-   "label": "TQQQ",
-   "note": "Dec 8 close. Not held while the signal says cash.",
-   "value": "$48.19"
+   "label": "NVDA (dip refused)",
+   "note": "Down 3.2 percent Dec 10 morning, but four federal investigations and possible export fines. The news clause said no.",
+   "value": "$128.58"
   }
  ],
  "snapshots": [
@@ -78,24 +92,33 @@
    "date": "2026-12-09",
    "note": "Core buy filled: $20 of VOO in the MCP account at an average $667.21. The $41.96 main-account share still waits on the event-contract sweep into brokerage buying power.",
    "value": 61.96
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Build-out complete: core topped up to $30.98, Broadcom drift entry $10 at $331.55, $20.98 cash. Nvidia dip refused on the news clause. Zero fees so far.",
+   "value": 61.71
   }
  ],
  "update": {
-  "date": "Wed, Dec 9, 2026",
-  "headline": "The run is live: the core position is open",
-  "hold": "VOO, 0.029975 shares at an average cost of $667.21, $20 in, zero fees. The MCP account's cash is fully invested. The other $41.96 is still in the main account waiting on the sweep; when it lands and moves over, the core tops up toward $30.98 and the other two layers fund.",
-  "lesson": "The plan traded, not the mood. VOO was up on the morning and the rule bought anyway, because the core is bought first and held, never timed. First position of the run, and it is the boring one on purpose.",
-  "rules": "Core: bought, now held. Test 7 still says cash until QQQ closes back above its 20-day average. Earnings verdicts, Wed night: Broadcom QUALIFIES (EPS $3.91 vs $3.83 expected, revenue $35.44B vs about $34.9B, guidance raised, fiscal 2027 AI target lifted to $125B). Adobe DOES NOT QUALIFY: the quarter beat, but the fiscal 2027 outlook came in about $1B light, which is the leg the rule grades. No Adobe entry. Broadcom's entry window is Thursday morning's first regular-session price, $10, if the account cash is there; otherwise it is recorded as a paper entry at the same price."
+  "date": "Thu, Dec 10, 2026",
+  "headline": "The build is complete: core full, first drift position live",
+  "hold": "VOO 0.046633 shares (the whole $30.98 core), Broadcom 0.030161 shares at $331.55 ($10 drift entry), and $20.98 cash. Account total about $61.71 this morning, zero fees paid so far.",
+  "lesson": "The dip rule's news clause earned its keep on day one. Nvidia was down 3.2 percent this morning, a mechanical dip, but the news behind it is four federal investigations, material control weaknesses, and possible export fines. A mood dip and a crisis discount look the same on a chart; the rule reads the news before it buys either one.",
+  "rules": "Core: complete and held. Drift: Broadcom in, exit Monday Jan 11 exactly, benchmarked against VOO. Picks: $8.59 in cash, Nvidia refused today on thesis-breaking news, the pass journaled. Test 7: still cash, QQQ closed $653.69 on Dec 9, below its 20-day average."
  },
- "updated": "2026-12-09 15:30 PT",
+ "updated": "2026-12-10 07:20 PT",
  "watch": [
   {
-   "what": "Broadcom drift entry window: first regular-session price, $10, one live position. Live only if the $41.96 has landed in the MCP account; otherwise a paper entry at the same price.",
-   "when": "Thu Dec 10, morning"
+   "what": "Broadcom drift exit: exactly 20 trading days after entry, through the gated flow, benchmarked against VOO over the same window.",
+   "when": "Mon Jan 11, 2027"
   },
   {
-   "what": "Federal Reserve decision. The Public teaching trio (JPM, MSFT, COIN, $10 each) rides it, with the why-they-moved lesson after the close.",
-   "when": "Wed Dec 9, 11:00am PT"
+   "what": "Test 7 signal, checked after each close: TQQQ only while QQQ holds above its 20-day average. The $12.39 sleeve waits in cash.",
+   "when": "Daily"
+  },
+  {
+   "what": "Picks dip watch: $8.59 for a quality name down 5 percent from a recent high or 3 percent on the day, with no thesis-breaking news.",
+   "when": "Daily"
   }
  ]
 }
