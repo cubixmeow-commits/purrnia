@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cactus and the Seasick Market - A Purrnia Character Adventure</title>
-  <meta name="description" content="Cactus and the Seasick Market: the first Purrnia character adventure exercise. Cactus, a plush cactus wizard Meori and wizard of the far seeing, is called to a floating market where the water has woken up grey, and a small tin stays steady.">
+  <meta name="description" content="Cactus and the Seasick Market, a Purrnia character adventure. Cactus is a small cactus wizard who can see places that are far away. One morning, the prices at the Tidemarket all fall down, and everyone asks him what will happen tomorrow. Come and see.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -67,6 +67,17 @@
     .prose p:last-child { margin-bottom:0; }
     .prose .opener { font-family:'Playfair Display',serif; font-style:italic; font-size:18px; color:var(--earth-brown); }
     .payoff { max-width:620px; margin:52px auto 0; text-align:center; font-family:'Caveat',cursive; font-size:clamp(32px,5vw,44px); font-weight:600; line-height:1.25; color:var(--warm-orange); }
+    .signpost { max-width:640px; margin:30px auto 0; background:linear-gradient(135deg,rgba(200,221,233,.55),rgba(240,200,200,.35)); border:2px dashed rgba(232,148,74,.55); border-radius:22px; padding:20px 24px; text-align:center; }
+    .signpost .sp-top { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted); margin-bottom:6px; }
+    .signpost h2 { font-family:'Caveat',cursive; font-size:34px; color:var(--text-warm); line-height:1.1; margin-bottom:8px; }
+    .signpost p { font-size:15px; line-height:1.7; color:var(--text-warm); }
+    .signpost .sp-tags { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:14px; }
+    .signpost .sp-tags span { background:rgba(255,252,245,.85); border:1px solid var(--border-soft); border-radius:999px; padding:5px 12px; font-size:12.5px; font-weight:600; color:var(--earth-brown); }
+    .items-grid { max-width:820px; margin:36px auto 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+    .item-card { background:var(--card-bg); border:1px solid var(--border-soft); border-radius:18px; padding:18px; text-align:left; }
+    .item-card .i-icon { font-size:28px; margin-bottom:6px; }
+    .item-card h4 { font-family:'Caveat',cursive; font-size:23px; color:var(--text-warm); margin-bottom:4px; }
+    .item-card p { font-size:13.5px; line-height:1.65; color:var(--text-muted); }
     .stitch { max-width:520px; margin:34px auto 0; border-top:2px dashed rgba(180,150,110,.4); }
     .satchel-list { max-width:680px; margin:40px auto 0; display:flex; flex-direction:column; gap:14px; }
     .satchel-item { display:flex; gap:16px; align-items:flex-start; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:16px; padding:20px 22px; text-align:left; transition:all .3s ease; }
@@ -121,120 +132,170 @@
   <div class="hero-glow"></div>
   <div class="hero-badge"><span>Character Adventures · Exercise One</span></div>
   <h1>Cactus and the Seasick Market</h1>
-  <p class="hero-subtitle">Cactus, a plush cactus wizard Meori and wizard of the far seeing, is called away from his tea to a market where the water has woken up grey, and one small tin is not worried at all.</p>
-  <p class="kb-note">This is a story exercise, told to learn who Cactus is. Noa and Brut, Purrnia's storytellers, decide what becomes part of Purrnia.</p>
+  <p class="hero-subtitle">Cactus is a small cactus wizard. He can see places that are far away. One morning, the prices at a market on the water all fall down, and everyone asks him what will happen tomorrow.</p>
+  <p class="kb-note">This is a story exercise. We tell these small adventures to learn who each character is. <strong>Noa and Brut</strong>, Purrnia's storytellers, decide what becomes part of Purrnia.</p>
+  <div class="signpost">
+    <p class="sp-top">🪧 You are visiting</p>
+    <h2>Saltwhistle and the Tidemarket</h2>
+    <p>Saltwhistle is a small town by the water. Its market floats. Every shop sits on a raft, every raft has a name, and every seller checks the water before breakfast. Come hungry. Mind the ducklings.</p>
+    <div class="sp-tags"><span>🍐 The Seven-Year Pear Raft</span><span>🍯 The Blue-Awning Biscuit Raft</span><span>🧣 The Warm Scarf Raft</span><span>🐚 The Glitter Shell Raft</span><span>🦆 Duckling Jetty</span><span>🔔 Old Deep, the big bell</span></div>
+  </div>
 </header>
 
 <section class="story" aria-label="Watch the adventure">
   <figure class="video-wrap reveal">
-    <video controls playsinline preload="metadata" poster="cactus-seasick-1.jpg?v=1" src="cactus-seasick.mp4?v=1"></video>
-    <figcaption class="video-caption">The short telling, first. The whole day is below.</figcaption>
+    <video controls playsinline preload="metadata" poster="cactus-seasick-1.jpg?v=2" src="cactus-seasick.mp4?v=2"></video>
+    <figcaption class="video-caption">You can watch the story first. The whole story is below.</figcaption>
   </figure>
 </section>
 
 <main class="story">
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene One</p><h2>The Note Before Breakfast</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene One</p><h2>A Wet Paper Bird</h2><div class="section-divider"></div></div>
     <figure class="group-scene reveal">
-      <img src="cactus-seasick-1.jpg?v=1" width="1600" height="1067" alt="Cactus, a round green plush cactus wizard in a tilted midnight-blue hat with gold stars, at a small table with a steaming kettle as a damp paper bird tangled in red ribbons lands in front of him">
-      <figcaption>Every morning, Cactus checks on breakfast.</figcaption>
+      <img src="cactus-seasick-1.jpg?v=2" width="1600" height="1067" alt="Cactus, a round green plush cactus wizard in a tilted dark blue hat with gold stars, sitting at his table with a pot of tea. A wet paper bird tangled in red ribbons has just landed in front of him.">
+      <figcaption>The paper bird came back wet.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">Early morning, in a small round room with a kettle on, a wizard was checking on breakfast.</p>
-      <p>Cactus is a wizard Meori, round and green, prickly only on the outside, and the far seeing is his gift: he can close his eyes and see distant places as they are. Every morning, before his own tea, he looks along the paths his friends' breakfasts travel. Most mornings there is nothing to say. This morning there was a jar of plum jam with a blue lid that had turned sour in the night, so Cactus wrote a small note, folded it into a paper bird, and sent it off before anyone reached for toast.</p>
-      <p>The bird came back an hour later, which paper birds almost never do. It was damp. It was tangled in red ribbons. And under Cactus's own writing, in a wobbly hand, someone had added: please come and look. The water is shouting.</p>
+      <p class="opener">Come and meet Cactus. Cactus is a small, round, green cactus. He is a wizard, and he is one of the Meori, the people of Purrnia. He is a very good neighbor.</p>
+      <p>Cactus has a gift. He can close his eyes and see places that are far away. He sees them as they are right now. People call this the far seeing.</p>
+      <p>Every morning, before his own tea, Cactus does his Dawn Round. The Dawn Round is his daily job, and he never skips it. He checks on his friends. He does not walk to their houses. He sits still, closes his eyes, and looks at their breakfast tables, one by one. Most mornings, everything is fine.</p>
+      <p>This morning, one thing was not fine. A friend who lives near the Tidemarket, in a town called Saltwhistle, had a jar of Blue-Lid Plum Jam on the table. Blue-Lid Plum Jam is famous in Saltwhistle. People give it to friends, and they trade it for pears. But this jar had gone sour in the night. She did not know yet.</p>
+      <p>So Cactus wrote her a note. In Purrnia, you can fold a note into a paper bird. Everyone calls this the Folded Post. The little post bird will fly to the right person, rain or shine. Cactus folded his note, opened the window, and sent the bird off before anyone made toast.</p>
+      <p>One hour later, the bird came back. Paper birds almost never come back. This one was wet, and red ribbons were tangled all around it.</p>
+      <p>Cactus unfolded it. Under his own writing, his friend had written back: "Thank you. I threw the jam away. Please come. Something is wrong at the market. The water is down, and everyone is scared. And if the pear raft is open, please save me one pear." Cactus read the last line twice. A small errand is still an errand.</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Two</p><h2>A Market That Floats on Feelings</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Two</p><h2>The Market on the Water</h2><div class="section-divider"></div></div>
     <figure class="group-scene tilt-right reveal">
-      <img src="cactus-seasick-2.jpg?v=1" width="1600" height="1067" loading="lazy" alt="A floating market of stalls on rafts on grey wobbling water, red ribbons hanging low, one pear stall still flying bright green ribbons, with Cactus arriving in a small reed boat">
-      <figcaption>Yesterday the water celebrated. Today it was seasick.</figcaption>
+      <img src="cactus-seasick-2.jpg?v=2" width="1600" height="1067" loading="lazy" alt="The Tidemarket: market stalls on wooden rafts on grey water, with red ribbons hanging low. One stall full of pears still has bright green ribbons. Cactus is arriving in a small boat, and a tall bell tower stands behind the market.">
+      <figcaption>Every ribbon was red, except one.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">Cactus closed his eyes and looked, far away, at the Tidemarket at Saltwhistle, where every stall floats on its own raft and the price of everything is read off the waterline on the stall posts.</p>
-      <p>When the water feels grand, the rafts ride high and prices climb with them. When the water feels sorry for itself, everything sinks a little, scarves and shells and soup alike.</p>
-      <p>Yesterday the great bell in the high tower had rung a new note, deeper than the old one, and the water had risen delighted. Everyone bought glitter shells. Everyone bought scarves they did not need. The ribbons on the stall posts flew green and high all afternoon.</p>
-      <p>This morning the water woke up grey, with a headache. The ribbons hung red and low. Stallholders held their stomachs. A scarf that cost ten coins yesterday cost six today, and it was the same scarf, just as warm. Only one stall still flew green: the pear stall, because the old pear trees up the hill had borne fruit for the first time in seven years, and the pears were real, and ripe, and there.</p>
+      <p class="opener">Cactus closed his eyes and looked at the Tidemarket from far away. This is what he saw.</p>
+      <p>The Tidemarket is a market built on the water. Every shop sits on its own wooden raft, and every raft has a name painted on the side. There is the Warm Scarf Raft. There is the Blue-Awning Biscuit Raft, and it smells wonderful. There is the Glitter Shell Raft, full of shiny shells people collect and trade. Every raft has a tall post with price marks on it.</p>
+      <p>Here is how the prices work. The water around a stall rises when people are excited about that stall. The water falls when people are worried. Where the water touches the post, that is the price. So when the water goes up, the price goes up. When the water goes down, the price goes down.</p>
+      <p>Every morning, the sellers check the water on their posts before breakfast. They call this the Morning Waterline. Each raft also flies a ribbon. A green up-ribbon means the price went up today. A red down-ribbon means the price went down.</p>
+      <p>Yesterday, something big had happened. There is a great bell in a high tower over Saltwhistle. Everyone calls the bell Old Deep. Children wave to Old Deep on their way to breakfast. Yesterday the bell rang a new note, deeper than its old note. Nobody knew exactly what the new note meant. But it sounded like good news.</p>
+      <p>So everyone got excited. The water rose around almost every stall. The prices went up and up. People bought glitter shells by the pocketful. People bought scarves they did not need. Tide coins went clink, clink, clink all over the water. All afternoon, the ribbons were green.</p>
+      <p>This morning, everyone woke up worried. Nobody could say why. The water fell around almost every stall, so the prices fell too. The sky was grey. The rafts wobbled. The sellers felt sick and held their stomachs. Almost every ribbon was red.</p>
+      <p>A scarf on the Warm Scarf Raft cost ten tide coins yesterday. Today it cost six tide coins. It was the same scarf. It was just as warm. Only the price had changed.</p>
+      <p>One raft still had a green up-ribbon: the Seven-Year Pear Raft. The old pear trees up the hill had made no fruit for seven years. This year, they made fruit at last. The pears were real, and they were ripe, and people truly wanted them. So the water stayed high around the Seven-Year Pear Raft.</p>
+      <p>Cactus opened his eyes. His friend was right. The market was seasick. He packed his notebook and went to see it with his own eyes.</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Three</p><h2>Notes That Had Gone Stale</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Three</p><h2>Cactus Lands in the Ducklings</h2><div class="section-divider"></div></div>
     <figure class="group-scene reveal">
-      <img src="cactus-seasick-3.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Cactus sitting damp and sheepish in a reed boat among dozens of fluffy yellow ducklings at an old jetty, holding an open notebook and a pencil">
-      <figcaption>His old notes were true once. The river had moved.</figcaption>
+      <img src="cactus-seasick-3.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Cactus sitting wet in his small boat at an old wooden jetty, surrounded by small yellow plush ducklings, one of them on his hat. He is crossing out an old line in his notebook.">
+      <figcaption>The calm jetty was full of baby ducks.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">Cactus packed his notebook, because a careful wizard checks his notes.</p>
-      <p>The notebook knew the Tidemarket well. Land at the north jetty, it said, it is the calmest. The great bell only rings in spring. The pear trees are barren; do not buy pears.</p>
-      <p>The north jetty is a duck nursery now. Cactus found this out by landing in it, gently, among forty ducklings who had strong opinions. The bell had plainly rung out of season. And half the market was eating pears.</p>
-      <p>None of the notes had been wrong when he wrote them. That was the trouble. A vision, Cactus thought, sitting damp among the ducklings, is a photograph of a river. It tells the truth about the day it was taken. He took out his pencil, and he did not scold the notebook. He crossed out the old lines, wrote the new ones underneath, and put the date beside every one.</p>
+      <p class="opener">Cactus traveled to Saltwhistle in a small boat. He brought his notebook with him.</p>
+      <p>Cactus writes down the things he sees with the far seeing. He is a careful wizard, and his notebook is full. Before he landed, he read his old notes about the Tidemarket.</p>
+      <p>The notebook said three things. Land at the north jetty, because it is the calmest place. The notebook did not know that everyone calls it Duckling Jetty now. The great bell only rings in spring. The pear trees make no fruit, so do not buy pears.</p>
+      <p>All three notes were wrong now.</p>
+      <p>Duckling Jetty is where the baby ducks live. There is even a small sign. Cactus saw the sign a little too late. Cactus found this out by landing right in the middle of them. The boat rocked. The ducklings climbed everywhere. One sat on his hat. Cactus got wet.</p>
+      <p>The bell had rung yesterday, and it was not spring. And half the market was eating pears.</p>
+      <p>Cactus felt embarrassed. His notes had been true when he wrote them. But he had written them a long time ago, and he had not put any dates beside them. Places change. His notebook had not changed with them.</p>
+      <p>So Cactus sat in his wet boat, with ducklings all around him, and fixed the notebook. He crossed out the old lines. He wrote the new lines under them. And this time, he put the date beside every line.</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Four</p><h2>Tilla's Tin</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Four</p><h2>Tilla and Her Tin</h2><div class="section-divider"></div></div>
     <figure class="group-scene tilt-right reveal">
-      <img src="cactus-seasick-4.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Tilla, a small round plush water vole in a teal knitted scarf, holding up a gold coin beside her garden-painted tin while Cactus listens on her calm, sunlit raft">
-      <figcaption>A biscuit is gone by supper. A kept coin stays.</figcaption>
+      <img src="cactus-seasick-4.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Tilla, a small round plush water vole in a teal knitted scarf, holding up one gold coin. Her tin painted with flowers sits between her and Cactus on her raft.">
+      <figcaption>Tilla started her tin that morning.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">One raft in the whole market was not seasick.</p>
-      <p>It belonged to Tilla, a young water vole who mends baskets, and on her counter sat a tin painted with a garden, and a card written that very morning, before the water started shouting.</p>
-      <p>Most coins stay in the tin, the card said. Only buy what you can explain. Never buy because everyone else is running.</p>
-      <p>"I started it today," Tilla said. "So most of my coins were still in the tin when the water went grey. The tin did not mind." She showed him the coin she was proudest of. Every afternoon she used to walk past the blue awning and buy a honey biscuit, and the biscuit was lovely, and gone by supper. Now she walks the same way, smells the same warm smell, and puts the biscuit coin in the tin instead. "A biscuit is gone by supper," she said. "A coin in the tin is still there at breakfast. And it brings friends."</p>
+      <p class="opener">One raft in the market was calm. Cactus paddled over to see why.</p>
+      <p>The raft belonged to Tilla. Tilla is a young water vole, and she is exactly the neighbor you want on a wobbly day. She mends baskets for a living, and she wears a teal knitted scarf. She was not seasick at all.</p>
+      <p>On her counter sat her Flower Tin. It is a round tin painted with pink, blue, and yellow flowers, and Tilla loves it very much. Beside the tin was a card. Tilla had written the card that very morning, before the water went down.</p>
+      <p>The card had three rules on it. Most coins stay in the tin. Only buy what you can explain. Never buy something just because everyone else is buying it.</p>
+      <p>"I started the tin today," Tilla said. "This morning I put most of my coins in it. I only kept a few coins out for spending. Then the water went down. But my coins were already in the tin, so the water could not take them. The tin did not mind at all."</p>
+      <p>Then she held up one coin. It was the coin she was most proud of.</p>
+      <p>Every afternoon, Tilla used to walk past the Blue-Awning Biscuit Raft and buy a warm honey biscuit. The honey biscuits there are soft in the middle. Everyone in Saltwhistle knows this. The biscuit was lovely. But by supper, it was gone. This morning, she made a new plan. She would still walk the same way. She would still smell the warm biscuits. But the biscuit coin would go in the tin instead.</p>
+      <p>"A biscuit is gone by supper," Tilla said. "A coin in the tin is still there at breakfast. And little by little, it brings friends."</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Five</p><h2>What Cactus Did Not Know</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Five</p><h2>Cactus Tells the Truth</h2><div class="section-divider"></div></div>
     <figure class="group-scene reveal">
-      <img src="cactus-seasick-5.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Cactus standing on an upturned crate with his notebook closed under one arm, speaking honestly to a crowd of plush stallholders on rafts while Tilla drops a coin into her tin">
-      <figcaption>I can see the market. I cannot see tomorrow.</figcaption>
+      <img src="cactus-seasick-5.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Cactus standing up in his small boat, holding his closed notebook and speaking to his plush market friends on the rafts. Tilla is dropping a coin into her flower tin, and a pile of glitter shells sits beside it.">
+      <figcaption>"I can see the market. I cannot see tomorrow."</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">By noon the water was wobbling harder, and the whole market came to Cactus, because a wizard of the far seeing must surely be able to look at tomorrow and say what the prices would do.</p>
-      <p>His notebook had a line for this too. Panics at the Tidemarket end by noon, it said. It would have been so easy to read it out in a wise voice. But the line had no date beside it, and Cactus had spent the morning among ducklings learning what undated lines are worth.</p>
-      <p>"I can see the market," he said. "I cannot see tomorrow wearing its clothes. The far seeing shows places as they are. Nobody gets them as they will be." Then he asked every stall to check one true thing. The boats were sound. The scarves were still warm. The sour jam jar had been taken away before breakfast. The pears were ripe. Tilla looked a long time at the glitter shells, half price and shining, and then she read her card, put her biscuit coin in the tin, and bought one pear, because it was ripe, to share.</p>
+      <p class="opener">By noon, the water was wobbling harder. The sellers were more scared than before.</p>
+      <p>Then they remembered Cactus. Cactus can see far away. So surely, they thought, Cactus can look at tomorrow and tell us what the prices will do. Everyone came to his boat and asked him.</p>
+      <p>Cactus had a line in his notebook for this too. It said: bad days at the Tidemarket always end by noon.</p>
+      <p>It would have been easy to read that line out loud in a wise voice. Everyone wanted to hear it. But the line had no date beside it. And Cactus had spent the morning in a boat full of ducklings, learning what old lines with no dates are worth.</p>
+      <p>So Cactus stood up in his small boat, so everyone could see him, and he told the truth.</p>
+      <p>"I can see the market," he said. "I cannot see tomorrow. The far seeing shows me places as they are right now. It never shows me places as they will be. I do not know what the prices will do."</p>
+      <p>The sellers were quiet. That was not the answer they wanted.</p>
+      <p>"But we can check the real things," Cactus said. "Everyone, check one true thing about your own stall."</p>
+      <p>So they did. The rafts still floated. The scarves were still warm. The pears were still ripe. The sour jam had been thrown away before breakfast, so nobody was sick. The real things had not changed at all. Only the prices had changed. Slowly, everyone felt a little calmer.</p>
+      <p>Tilla looked at the glitter shells on the Glitter Shell Raft for a long time. Shiny shells are hard to walk past. You know how it is. They cost half as much as yesterday, and they shone very bright. Then she read her card again. She could not explain why she needed glitter shells. So she put her biscuit coin in the tin, and she used one spending coin to buy one ripe pear from the Seven-Year Pear Raft, to share with her friends. "And one slice is for your friend," she told Cactus. "An errand is an errand."</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Six</p><h2>The Water Had Moods</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Six</p><h2>Tea in the Evening</h2><div class="section-divider"></div></div>
     <figure class="group-scene tilt-right reveal">
-      <img src="cactus-seasick-6.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Evening at the floating market, rafts lashed together under warm lanterns, Cactus writing in his notebook while Tilla shakes her garden-painted tin beside a plate of shared pear slices">
+      <img src="cactus-seasick-6.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Evening at the Tidemarket. The rafts are tied together under warm lanterns. Cactus is writing in his notebook, Tilla is shaking her flower tin to hear it rattle, and their plush friends are drinking tea on the next raft.">
       <figcaption>The water had moods. The tin did not.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">Evening came, and the water had not been cured of anything.</p>
-      <p>It still wobbled. The red ribbons still hung low, and some of the glitter shells would be a long time finding homes.</p>
-      <p>But the rafts were lashed together now, and there was tea, and Tilla's pear cut into more slices than one pear should reasonably hold. Cactus sat with his notebook open and wrote the day down properly: the jetty, the bell, the pears, the date beside every line, and at the top, in his best handwriting, check the jetty first. Tilla shook her tin once, just to hear it. It rattled one coin heavier than it had that morning.</p>
+      <p class="opener">Evening came. The market was not fixed.</p>
+      <p>The water was still low. The prices were still down. The red ribbons still hung from the posts, and some of the glitter shells would wait a long time for a home.</p>
+      <p>But the sellers had tied their rafts together, so nobody wobbled alone. In Saltwhistle, this has a name too. When the water has been wobbly, everyone ties up and has tea. They call it Tie-Up Tea, and nobody is ever left out. There were lanterns. There was tea. Tilla cut her pear into slices, and there was enough for everyone. Cactus wrapped one slice in a clean leaf for his friend. The errand was done.</p>
+      <p>Cactus sat with his notebook and wrote the whole day down. The ducklings on the jetty. The bell that rang when it was not spring. The pears. Tilla and her tin. He put the date beside every line. And at the top of the page, in his best handwriting, he wrote: check the jetty first.</p>
+      <p>Tilla picked up her tin and shook it once, just to hear it. It rattled one coin heavier than it had that morning.</p>
     </div>
     <p class="payoff reveal">The water had moods. The tin did not.</p>
   </article>
 
 </main>
 
+<section class="section" id="things" style="padding-bottom:20px">
+  <div class="reveal"><p class="section-label">Small Things, Kept and Traded</p><h2 class="section-title">Things in This Story</h2><div class="section-divider"></div><p class="section-desc">In Purrnia, small things matter. People keep them, give them to friends, and trade them at the market. Here are the things from today.</p></div>
+  <div class="items-grid">
+    <div class="item-card reveal"><div class="i-icon">🌸</div><h4>Tilla's Flower Tin</h4><p>A round tin with pink, blue, and yellow flowers. It rattles when you shake it. It does not mind the water at all.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🕊️</div><h4>A Folded Post Bird</h4><p>A note folded into a paper bird. It flies to the right person. It almost never comes back wet.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🍐</div><h4>A Seven-Year Pear</h4><p>The old trees made no fruit for seven years. This year they did. Ripe, real, and very good to share.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🍯</div><h4>A Warm Honey Biscuit</h4><p>From the Blue-Awning Biscuit Raft. Soft in the middle. Lovely, but gone by supper.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🫙</div><h4>Blue-Lid Plum Jam</h4><p>Famous in Saltwhistle. People give it to friends and trade it for pears. Check the lid first.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🐚</div><h4>Glitter Shells</h4><p>Shiny shells people collect and trade. Very pretty. Hard to explain when the water goes down.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🪙</div><h4>Tide Coins</h4><p>The coins of the Tidemarket. They go clink, clink, clink. A biscuit coin can become a tin coin.</p></div>
+    <div class="item-card reveal"><div class="i-icon">🎀</div><h4>Up-Ribbons and Down-Ribbons</h4><p>Green means the price went up today. Red means it went down. The scarf is warm either way.</p></div>
+  </div>
+</section>
+
 <section class="section" id="development">
-  <div class="reveal"><p class="section-label">From the Storytellers' Shelf</p><h2 class="section-title">What This Exercise Was For</h2><div class="section-divider"></div><p class="section-desc">A character adventure takes a wobbly real day and converts it into Purrnia, so the storytellers can learn who a character is by watching what they do. This one is a story exercise, not settled story. Noa and Brut decide what becomes part of Purrnia.</p></div>
+  <div class="reveal"><p class="section-label">From the Storytellers' Shelf</p><h2 class="section-title">What This Exercise Was For</h2><div class="section-divider"></div><p class="section-desc">A character adventure is a small story we tell to learn who a character is. We watch what they do, and we find out. This story is an exercise, not settled story. Noa and Brut decide what becomes part of Purrnia.</p></div>
   <div class="satchel-list">
-    <div class="satchel-item reveal"><div class="s-icon">🌵</div><div><h4>What it was testing about Cactus</h4><p>What his mornings look like, what the far seeing cannot do, and how he fails in a way that is his. The answers the scenes gave: his gift runs on tending before it runs on wonder, breakfast first. The far seeing shows places as they are, never tomorrow, which makes him a witness, not an oracle. And his failure mode is trusting his own careful notes past their date, then repairing them without shame. He is funniest when dignity and ducklings meet, and most himself when he admits not knowing in front of a crowd that wanted a wise voice.</p></div></div>
-    <div class="satchel-item reveal"><div class="s-icon">🌊</div><div><h4>What worked</h4><p>The waterline carries the whole market day on its own, and the scarf that is the same scarf, just as warm, is the day's truest line. The stale-notes beat turned out to be Cactus's spine, not a subplot: it gave him the comedy scene and the choice scene both. The tin and the closing line land because the coin is small and specific. The jam jar callback quietly proves the morning ritual matters.</p></div></div>
-    <div class="satchel-item reveal"><div class="s-icon">🧺</div><div><h4>What didn't yet</h4><p>Tilla carries the steadiness while Cactus carries the honesty, so the lead shares his own first adventure. A future run should make Cactus do the hard keeping himself. Who rings the great bell, and why the market obeys the water, is deliberately vague, and one more run at Saltwhistle would need an answer or a better mystery. Price ribbons and waterlines are two visual systems for one idea, and the pictures may tell us which one reads. The market is cured of nothing, which is right, but the tea ending is close to the house ending, so it is worth watching across runs.</p></div></div>
-    <div class="satchel-item reveal"><div class="s-icon">✨</div><div><h4>Candidates flagged for Noa and Brut</h4><p>Proposed only, every one of them, waiting on the storytellers:</p><ul>
-      <li>The Tidemarket at Saltwhistle: stalls on rafts, prices read off the waterline, ribbons green and red, the great bell in the high tower. It has no place on the map yet. The Bramble-Patch Bazaars is the existing market, and this may be a shore of it, a rival, or nothing.</li>
-      <li>Cactus's dawn round: checking on breakfast, folded paper birds carrying small safety notes.</li>
-      <li>The vision notebook, and the saying that came with it: a vision is a photograph of a river. Dates beside every line. Check the jetty first.</li>
-      <li>A proposed limit on the far seeing: places as they are, never as they will be. Offered as a candidate, not settled.</li>
-      <li>Tilla the water vole who mends baskets, her garden-painted tin, and the rule card written before the water starts shouting. Seed tins as a Meori custom, if the storytellers like them.</li>
-      <li>Check one true thing, as a market custom for wobbly days.</li>
+    <div class="satchel-item reveal"><div class="s-icon">🌵</div><div><h4>What we tested</h4><p>Three things about Cactus. What are his mornings like? What can the far seeing not do? And how does Cactus make mistakes?</p><p>The story gave clear answers. His mornings are about looking after his friends first, before any big magic. The far seeing shows him places as they are now, and never tomorrow, so he can witness things, but he cannot predict them. And his mistake is a kind one: he trusts his own careful notes for too long. Then he fixes them without being ashamed. He is funniest when he is wet and covered in ducklings. He is most himself when he tells a crowd, "I do not know," even though the crowd wanted a wise answer.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🌊</div><div><h4>What worked</h4><p>The water explains the whole market day by itself. Water up, price up. Water down, price down. The truest line in the story is the scarf: it cost ten coins, then six coins, and it was just as warm both days.</p><p>The old notebook turned out to be the heart of the story, not a side part. It gave Cactus his funny scene with the ducklings, and it gave him his hard choice at noon. The tin works because the coin is small and real. And the sour jam comes back at the end, which shows that Cactus's quiet morning work matters.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🧺</div><div><h4>What did not work yet</h4><p>Tilla is the steady one in this story, and Cactus is the honest one. So Cactus shares his first adventure with her. In a later story, Cactus should have to do the hard, steady thing himself.</p><p>We also do not know who rings the great bell, or why the whole market listens to it. That is fine for one story. A second story at Saltwhistle would need an answer, or a better mystery. And the market is not fixed at the end, which is right, but tea with friends is an easy ending. We should watch that we do not end every story the same way.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">✨</div><div><h4>Ideas for Noa and Brut</h4><p>These are only ideas from this exercise. None of them are settled. Noa and Brut decide:</p><ul>
+      <li>The Tidemarket at Saltwhistle. Stalls on rafts. Prices read from the water on a post. Green ribbons and red ribbons. A great bell in a high tower. It has no place on the map yet. The Bramble-Patch Bazaars is the market Purrnia already has. The Tidemarket could be part of it, or a rival to it, or nothing at all.</li>
+      <li>Cactus's morning round. He checks on his friends' breakfasts, and he sends folded paper birds with small warning notes.</li>
+      <li>Cactus's notebook, and his new rule. What he sees is only true for the day he sees it. So he puts the date beside every line, and he checks the jetty first.</li>
+      <li>A limit on the far seeing. It shows places as they are now, and never as they will be. This is an idea, not a settled rule.</li>
+      <li>Tilla the water vole, who mends baskets. Her flower tin, and her rule card, written before the water goes down. Maybe other Meori keep tins like hers, if Noa and Brut like the idea.</li>
+      <li>Check one true thing. A market custom for wobbly days.</li>
+      <li>The named rafts of the Tidemarket: the Seven-Year Pear Raft, the Blue-Awning Biscuit Raft, the Warm Scarf Raft, and the Glitter Shell Raft. And Duckling Jetty, with its small sign, and Old Deep, the big bell everyone waves to.</li>
+      <li>The small things people keep, give, and trade: Tilla's Flower Tin, Folded Post birds, Blue-Lid Plum Jam, warm honey biscuits, glitter shells, tide coins, and green up-ribbons and red down-ribbons.</li>
+      <li>The daily jobs and the customs: Cactus's Dawn Round, the sellers' Morning Waterline, small errands for neighbors, and Tie-Up Tea, when the rafts tie together so nobody wobbles alone.</li>
     </ul></div></div>
   </div>
   <div class="stitch"></div>
-  <p class="kb-note">Nothing here settles where Cactus lives, what color his Glow is, or what the Purr can and cannot do. It was one day, well watched.</p>
+  <p class="kb-note">This story does not settle where Cactus lives, what color his Glow is, or what the Purr can and cannot do. It was one day, watched carefully.</p>
   <div class="back-link-wrap"><a class="back-link" href="building-purrnia.html">🐾 Back to Building Purrnia</a></div>
 </section>
 

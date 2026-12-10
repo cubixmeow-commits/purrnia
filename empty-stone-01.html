@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Empty Stone of Bramble-Patch - A Purrnia Character Adventure</title>
-  <meta name="description" content="The Empty Stone of Bramble-Patch: the second Purrnia character adventure exercise. Brappie tells Mr. and Mrs. Meow an old Bramble-Patch tale about one market key, an old badger who would not leave the speaking stone, and why the long table keeps more chairs than people.">
+  <meta name="description" content="The Empty Stone of Bramble-Patch: a Purrnia story exercise, told simply. Brappie shows Mr. and Mrs. Meow a long table with more chairs than people, and tells the old story of Bennel the badger, Pell the otter, and one big brass key.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,6 +80,25 @@
     .satchel-item ul { padding-left:18px; }
     .satchel-item li { margin-bottom:8px; }
     .satchel-item li:last-child { margin-bottom:0; }
+    .signpost { max-width:880px; margin:44px auto 0; background:linear-gradient(180deg,#fff8ea,#f6ecd9); border:3px solid rgba(139,111,78,.35); border-radius:28px; padding:30px 28px 26px; box-shadow:0 14px 34px rgba(139,111,78,.14); position:relative; }
+    .signpost::before { content:""; position:absolute; inset:9px; border:2px dashed rgba(122,74,109,.35); border-radius:22px; pointer-events:none; }
+    .signpost h2, .items-box h2 { font-family:'Caveat',cursive; font-size:clamp(36px,5vw,50px); font-weight:700; text-align:center; line-height:1.1; color:#6d4465; }
+    .signpost .sign-hello { text-align:center; font-size:15.5px; line-height:1.7; color:var(--text-warm); max-width:600px; margin:12px auto 22px; }
+    .lane-grid, .item-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; position:relative; z-index:1; }
+    .lane-card, .item-card { border-radius:18px; padding:16px 18px; text-align:left; border:1px solid var(--border-soft); background:rgba(255,252,245,.9); }
+    .lane-card:nth-child(1){background:#f3e3ef} .lane-card:nth-child(2){background:#f7ead2}
+    .lane-card:nth-child(3){background:#dfeef5} .lane-card:nth-child(4){background:#e4e0f2}
+    .lane-card:nth-child(5){background:#e2efdb} .lane-card:nth-child(6){background:#fbe4e0}
+    .lane-card h3, .item-card h3 { font-family:'Caveat',cursive; font-size:25px; line-height:1.1; margin:0 0 5px; color:var(--text-warm); }
+    .lane-card p, .item-card p { font-size:14px; line-height:1.6; color:var(--text-warm); margin:0; }
+    .dailies { margin-top:18px; background:rgba(255,252,245,.92); border:2px dashed rgba(232,148,74,.55); border-radius:18px; padding:18px 20px; position:relative; z-index:1; }
+    .dailies h3 { font-family:'Caveat',cursive; font-size:28px; text-align:center; margin-bottom:8px; }
+    .dailies p { font-size:14.5px; line-height:1.75; text-align:center; }
+    .items-box { max-width:880px; margin:10px auto 0; padding:10px 4px 0; }
+    .items-box .sign-hello { text-align:center; font-size:15.5px; line-height:1.7; color:var(--text-muted); max-width:580px; margin:10px auto 22px; }
+    .item-card { box-shadow:0 6px 18px rgba(139,111,78,.08); }
+    .item-card .item-icon { font-size:28px; line-height:1; margin-bottom:7px; }
+    @media (max-width:640px) { .lane-grid,.item-grid{grid-template-columns:1fr} .signpost{padding:24px 18px 20px} }
     .back-link-wrap { text-align:center; margin-top:40px; }
     .back-link { display:inline-flex; align-items:center; gap:8px; padding:12px 28px; background:rgba(232,148,74,.1); color:var(--warm-orange); border-radius:24px; text-decoration:none; font-size:14px; font-weight:600; letter-spacing:.3px; transition:all .3s ease; border:1px solid rgba(232,148,74,.2); }
     .back-link:hover { background:rgba(232,148,74,.18); transform:translateY(-2px); box-shadow:0 4px 16px rgba(232,148,74,.15); }
@@ -118,137 +137,235 @@
   </div>
   <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </nav>
-
 <header class="hero">
   <div class="hero-glow"></div>
   <div class="hero-badge"><span>Character Adventures · Exercise Two</span></div>
   <h1>The Empty Stone of Bramble-Patch</h1>
-  <p class="hero-subtitle">Brappie tells Mr. and Mrs. Meow why the long table at Bramble-Patch has more chairs than people, and why nobody sits at its head, because it does not have one.</p>
-  <p class="kb-note">This is an old Bramble-Patch tale, told here as a story exercise. It is proposed, not settled. Noa and Brut, Purrnia's storytellers, decide what becomes part of Purrnia.</p>
+  <p class="hero-subtitle">Come and visit Bramble-Patch. Eat a warm Moon Bun. Get your Stamp Card stamped. Then sit at The Everybody Table, and Brappie will tell you why it has more chairs than people.</p>
+  <p class="kb-note">This is a story exercise. It is not settled Purrnia story yet. Noa and Brut tell Purrnia's stories. They will decide what stays.</p>
 </header>
 
 <section class="story" aria-label="Watch the adventure">
   <figure class="video-wrap reveal">
-    <video controls playsinline preload="metadata" poster="empty-stone-1.jpg?v=1" src="empty-stone.mp4?v=1"></video>
-    <figcaption class="video-caption">The short telling, first. The whole tale is below.</figcaption>
+    <video controls playsinline preload="metadata" poster="empty-stone-1.jpg?v=2" src="empty-stone.mp4?v=3"></video>
+    <figcaption class="video-caption">The short telling, first. The whole story is below.</figcaption>
   </figure>
+</section>
+
+<section class="story" aria-label="Welcome to Bramble-Patch">
+  <div class="signpost reveal">
+    <p class="scene-label">A Wooden Sign by the Little Bridge</p>
+    <h2>Welcome to Bramble-Patch!</h2>
+    <p class="sign-hello">Mind the bramble arches. Your paws may turn purple. This is normal here. There are six lanes to visit. Every lane has a famous stall.</p>
+    <div class="lane-grid">
+      <div class="lane-card"><h3>🫐 Berry Lane</h3><p><strong>The Purple Paw.</strong> Blackberries, Blackberry Jam Pots, and sweet Berry Buttons.</p></div>
+      <div class="lane-card"><h3>🧺 The Weavers</h3><p><strong>Tumble &amp; Twine.</strong> Baskets for berries, bread, seeds, and very small naps.</p></div>
+      <div class="lane-card"><h3>⛵ The River Carriers</h3><p><strong>Little Bridge Boats.</strong> Flour, planks, and neighbors, moved slowly by boat. There is always a boat called The Drowsy Duck. She leaks a little.</p></div>
+      <div class="lane-card"><h3>🌙 The Night Bakers</h3><p><strong>The Midnight Crumb.</strong> Warm Moon Buns, baked while everyone else is asleep.</p></div>
+      <div class="lane-card"><h3>✂️ The Pruners</h3><p><strong>The Careful Shears.</strong> They cut the bramble canes back, but only the empty ones.</p></div>
+      <div class="lane-card"><h3>🪶 The Nest Minders</h3><p><strong>The Feather Blanket.</strong> Soft wool, safe twigs, and maps of who lives where.</p></div>
+    </div>
+    <div class="dailies">
+      <h3>Things That Happen Every Day</h3>
+      <p><strong>The Morning Key Walk.</strong> Someone unlocks the lanes with The Morning Key, then brings it back.<br>
+      <strong>The Chair Check.</strong> Someone counts the people. Then they put out extra chairs.<br>
+      <strong>Lighting the Lantern Posts.</strong> Blink, Glow, Old Sleepy, and all the rest get lit at dusk.<br>
+      <strong>The Small Thing Board.</strong> Lost: one blue button. Need: three acorn cups. Found: a very good stick. If you can help, you take the note.</p>
+    </div>
+  </div>
 </section>
 
 <main class="story">
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene One</p><h2>A Chair for Nobody</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene One · Today</p><h2>The Everybody Table</h2><div class="section-divider"></div></div>
     <figure class="group-scene reveal">
-      <img src="empty-stone-1.jpg?v=1" width="1600" height="1067" alt="Brappie, a round river bara in a striped woven scarf, proudly showing Mr. Meow and Mrs. Meow the long table under the oldest bramble arch, with more chairs than people and a flat grey stone holding one big brass key at its center">
-      <figcaption>The best chair is kept for whoever is not ready yet.</figcaption>
+      <img src="empty-stone-1.jpg?v=2" width="1600" height="1067" alt="Brappie, a round plush river bara in a striped scarf, showing Mr. Meow and Mrs. Meow the long table in the Bramble-Patch market. The table has many empty chairs. A flat grey stone sits in the middle, with one big brass key on it.">
+      <figcaption>The table has more chairs than people.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">Late afternoon, under the brambles of Bramble-Patch, two travelers were being introduced to everyone.</p>
-      <p>Brappie is a river bara in a striped woven scarf, and she knows every name in the Bazaars, so Mr. Meow, an orange and white tabby with a small brown leather backpack, and Mrs. Meow, a calico with a pink flower behind her ear, had shaken paws with the berry pickers, the basket weavers, the river carriers, the night bakers, and one very small pruner who was mostly hat. Then Brappie brought them to the middle of the lanes, where a long table stood under the oldest bramble arch, set with more chairs than there were people to sit in them.</p>
-      <p>In the middle of the table, where a centerpiece should be, there was a flat grey stone, worn smooth, with one big brass key lying on it. Nobody sat at the head of the table, because the table did not have one.</p>
-      <p>&quot;Who is the empty chair for?&quot; Mr. Meow asked, pointing at the best chair, the one with the cushion.</p>
-      <p>&quot;Whoever is not ready yet,&quot; Brappie said. &quot;Sit down. It is a long story, and it starts with a speech that would not end.&quot;</p>
+      <p class="opener">This story starts today, in Bramble-Patch.</p>
+      <p>Purrnia is a real and magical place. Bramble-Patch is a market town in Purrnia. It is the place you go when you need a basket, a warm bun, or a new friend. The market sits under big bramble bushes. The bushes grow over the lanes like arches. Blackberries hang down from the arches. In summer, your paws turn purple. Everyone thinks this is normal.</p>
+      <p>Brappie lives in Bramble-Patch. Brappie is a river bara, round and brown, a little like a capybara. She wears a long striped scarf. She knows everyone in the market. She also knows every snack. This is very useful.</p>
+      <p>One afternoon, two visitors came to the market. Mr. Meow is an orange and white cat. He wears a small brown backpack. Mrs. Meow is a calico cat. She wears a pink flower behind her ear. They travel all over Purrnia. They like to hear old stories.</p>
+      <p>Brappie gave them each a Bramble-Patch Stamp Card. You get one stamp in each lane. Six stamps gets you a free Berry Button. A Berry Button is a sweet dried blackberry. Mr. Meow put his card in his backpack very carefully.</p>
+      <p>Brappie showed them the market. A lane is a row of stalls. Each lane does one kind of work. Berry Lane picks the berries. Its most famous stall is The Purple Paw. The weavers make baskets at Tumble &amp; Twine. The river carriers move things by boat, from Little Bridge Boats.</p>
+      <p>The night bakers bake bread at night, at The Midnight Crumb. Their Moon Buns are warm and round and a little bit sweet. The pruners cut back the bramble canes, at The Careful Shears. The nest minders look after the bird nests in the bushes. Their stall is The Feather Blanket.</p>
+      <p>Brappie stamped their cards in every lane. Mr. Meow ate his Berry Button right away. Mrs. Meow saved hers for later.</p>
+      <p>Then Brappie brought them to the middle of the market. A very long table stood there, under the oldest bramble arch. Everyone calls it The Everybody Table. The table had many chairs. There were more chairs than people.</p>
+      <p>That is on purpose. Every morning, someone does the Chair Check. They count the people. Then they put out extra chairs. There must always be more chairs than people.</p>
+      <p>In the middle of the table sat a flat grey stone. The stone is called The Empty Stone. One big brass key lay on the stone. The key is called The Morning Key. Beside the oldest bramble arch, next to the table, stood the Small Thing Board. The notes said things like: &quot;Lost: one blue button.&quot; And: &quot;Found: a very good stick.&quot;</p>
+      <p>The table had no head. No chair was the most important chair.</p>
+      <p>Mr. Meow pointed at an empty chair. It was the best chair. It had a cushion. &quot;Who is that chair for?&quot; he asked.</p>
+      <p>&quot;Whoever is not ready yet,&quot; Brappie said. &quot;Sit down. I will tell you the old story. It happened long ago. It explains the table, and the stone, and the key.&quot;</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Two</p><h2>Forty Winters of One Key</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Two · Long Ago</p><h2>Bennel and The Morning Key</h2><div class="section-divider"></div></div>
     <figure class="group-scene tilt-right reveal">
-      <img src="empty-stone-2.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Long ago at the bramble market, Bennel, an old grey badger in spectacles and a moss green cardigan, laying the one big brass market key on the speaking stone while the lane groups stand apart with their bowls of pebbles, nobody reaching for it">
-      <figcaption>Forty winters, one key, and nobody ready to carry it.</figcaption>
+      <img src="empty-stone-2.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Long ago in the market, Bennel, an old grey plush badger in spectacles and a green cardigan, laying the big brass key down on the flat grey stone. The lanes stand apart in groups. Nobody reaches for the key.">
+      <figcaption>Bennel laid the key down. Nobody picked it up.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">Long ago, before the table, there was only the stone, and one key, and Bennel.</p>
-      <p>Bennel was a grey badger with spectacles and a moss green cardigan, and for forty winters he was the one who carried the market key. He opened the lanes before dawn. He knew which roof leaked, whose ladder was sound, how much lamp oil the long nights took, and which family quietly needed an extra sack of flour and would never say so. When two lanes quarreled, and lanes do, everyone went and stood by the stone and Bennel settled it, and mostly it stayed settled.</p>
-      <p>But forty winters is a long time to be the only one who knows where everything is. Bennel&#x27;s paws had gone stiff. The lanes had grown used to letting one badger remember for all of them, and used to grumbling about him while he did it. So one autumn morning Bennel laid the key on the stone himself, and said the Bazaars should choose who carried it next.</p>
-      <p>Every stall put one pebble in one bowl. Berry Lane, the biggest lane, got the most pebbles, and it was not nearly half. The weavers would not join them, because of the corner pitch. The river carriers would not join anyone who had ever been late with a boat. The pruners and the nest minders had not agreed about a bramble cane in living memory. By evening the key was still on the stone, the ladders had stopped being shared, and nobody in Bramble-Patch could gather enough neighbors to run the place.</p>
+      <p class="opener">Now we go back in time. This part happened long ago.</p>
+      <p>Long ago, there was no Everybody Table. There was only the flat grey stone. Then, everyone called it The Speaking Stone. The stone was where you stood to speak to the whole market.</p>
+      <p>There was also The Morning Key. The Morning Key opened the market lanes each morning. One person carried the key. That person was in charge of the market.</p>
+      <p>For forty winters, that person was Bennel. Bennel was a grey badger. He wore spectacles and a green cardigan. He opened the lanes before the sun came up. He knew everything about the market. He knew which roof leaked. He knew which ladder was safe. He knew that the boat called The Drowsy Duck leaked a little. He knew how much lamp oil the long nights needed. He knew which family needed extra flour, and would never ask for it.</p>
+      <p>When two lanes argued, they went to the stone. Bennel listened to both sides. Then Bennel decided.</p>
+      <p>But Bennel got old. His paws went stiff. He was tired. Everyone had let one badger remember everything for them. And they grumbled about him while he did it.</p>
+      <p>So one autumn morning, Bennel laid the key on the stone himself. &quot;I am done,&quot; he said. &quot;You must choose who carries the key next.&quot;</p>
+      <p>Every stall had one painted Market Pebble. Each stall put its pebble in the bowl of the lane it wanted. To carry the key, a lane needed more than half of the pebbles.</p>
+      <p>Berry Lane got the most pebbles. Berry Lane was the biggest lane. But Berry Lane did not get half. And no other lane would join them.</p>
+      <p>The weavers would not join Berry Lane. They had argued for years about The Sunny Corner. The Sunny Corner is the best corner stall. It gets sun all morning. The river carriers would not join anyone who had ever been late with a boat. The pruners and the nest minders argued about the bramble canes. The pruners wanted to cut the canes. The nest minders said birds live in the canes.</p>
+      <p>So no lane had enough pebbles. Nobody could take the key. The market had no leader. The key stayed on the stone. People stopped sharing their ladders.</p>
+      <p>Everyone was worried. Winter was coming.</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Three</p><h2>The One Who Walked the Lanterns</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Three · Long Ago</p><h2>Pell Carries Small Things</h2><div class="section-divider"></div></div>
     <figure class="group-scene reveal">
-      <img src="empty-stone-3.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Pell, a small river otter in an indigo hooded cloak, holding a lit lantern on a little wooden bridge at night and knocking gently at a bakery stall door, with the Lantern Posts glowing through the dark bramble lanes behind her">
-      <figcaption>She had no old quarrels. She had a lantern, and she knocked.</figcaption>
+      <img src="empty-stone-3.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Pell, a small plush river otter in a blue hooded cloak, holding a lit lantern at night and knocking at a bakery door. A plush mouse baker looks out. Lantern posts glow down the dark lane behind her.">
+      <figcaption>Pell had a lantern. She knocked on doors.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">The one who finally did something was almost a stranger.</p>
-      <p>Pell was a river otter who had come to Bramble-Patch only two seasons before, and her work was walking the Lantern Posts at night: trimming wicks, checking the little bridges, seeing travelers home through the dark lanes. She knew the Bazaars the way night workers know a place. She knew which baker cried over a broken oven door at three in the morning, and which carrier sang to his boat, and she had no old quarrels at all, because she had not been there long enough to collect any.</p>
-      <p>So Pell did the only thing she knew how to do. She walked her round, and she knocked. She told the night bakers the carriers could float flour in before the frost if someone asked them properly. She told the pruners the nest minders knew exactly which canes were empty, and told the nest minders the pruners were the reason the old arch had not fallen down. She asked nobody to give up their lane. She asked them to tend one list together: the Winter List, the lamp oil and flour and thatch and bridge planks the whole market needed before the cold.</p>
-      <p>It nearly fell apart twice. The weavers promised their ribbons on Tuesday and took them back on Wednesday, because Berry Lane had offered them the corner pitch at last. Two stalls slipped away in the night and would not meet anyone&#x27;s eyes at breakfast. Pell trimmed the lanterns, and knocked on the next door.</p>
+      <p class="opener">This is still long ago. The market still had no leader.</p>
+      <p>Pell was a river otter. Pell was new in Bramble-Patch. She had lived there for only two seasons.</p>
+      <p>Her job was the lanterns. The Lantern Posts are tall posts with lamps on top. They light the lanes at night. Every Lantern Post has a name. There is Blink. There is Glow. There is Old Sleepy, at the end of Berry Lane. Every night, Pell walked the lanes. She lit the lamps. She said good night to each one. She checked the little bridges. She helped travelers find their way home in the dark.</p>
+      <p>Pell carried her own little lantern, too. Her lantern was called Pip. Pip was small. Pip was brave in the dark.</p>
+      <p>Because Pell worked at night, she knew people well. She knew which baker worried at three in the morning. She knew which carrier sang to his boat. And Pell had no old arguments with anyone. She had not lived there long enough.</p>
+      <p>The market still needed its winter work done. The Lantern Posts needed Lantern Oil. The Midnight Crumb needed flour for Moon Buns. Roofs needed new Cozy Thatch. Thatch is dried grass, laid on a roof to keep the rain out. The little bridges needed new planks. The list of all this work is called the Winter List. Nobody was in charge. So nobody was doing the Winter List.</p>
+      <p>Pell had an idea. She did not want the key for herself. She wanted the lanes to work together. So she walked her round at night, and she knocked on doors.</p>
+      <p>Pell did not just bring words. She carried small things, too. This is how a market works. Someone needs a small thing. You go and get it. The whole market notices.</p>
+      <p>First, Pell went to The Midnight Crumb. The night bakers needed flour. They gave Pell a warm bag of Moon Buns for the carriers. Pell carried the buns to Little Bridge Boats. The carriers ate the buns on The Drowsy Duck. Then they said: we can bring the flour by boat, before the river freezes. Someone only had to ask us nicely.</p>
+      <p>Next, Pell went to The Feather Blanket. The nest minders drew her a Cane Map. The Cane Map showed which bramble canes were empty. Pell carried the map to The Careful Shears. Now the pruners could cut safely. The pruners gave Pell a bundle of safe, soft twigs for the nests. She carried the twigs back. She told the nest minders: the pruners are the reason the old arch has not fallen down.</p>
+      <p>She did not ask anyone to give up their lane. She asked them to sit at one table. She asked them to do the Winter List together.</p>
+      <p>It did not go smoothly. The weavers said yes on Tuesday. They tied their green Yes Ribbons on the bridge. The ribbons meant yes. On Wednesday, they took the Yes Ribbons back. Berry Lane had offered them The Sunny Corner at last. Two more stalls changed their minds in the night. The next morning, they would not look at anyone.</p>
+      <p>Pell was sad. But she lit Blink, and Glow, and Old Sleepy. Then she picked up Pip, and she knocked on the next door.</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Four</p><h2>More Cups Upside Down</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Four · Long Ago</p><h2>The Acorn Cups</h2><div class="section-divider"></div></div>
     <figure class="group-scene tilt-right reveal">
-      <img src="empty-stone-4.jpg?v=1" width="1600" height="1067" loading="lazy" alt="The stallholders gathered around the flat grey stone at dusk, the stone covered with little acorn cups standing right side up, lying on their sides, and upside down around the big brass key, while Pell speaks plainly beside it">
-      <figcaption>Twenty-four yes, eighteen no, and nineteen not ready.</figcaption>
+      <img src="empty-stone-4.jpg?v=2" width="1600" height="1067" loading="lazy" alt="The plush stallholders gathered around the flat grey stone at dusk. The stone is covered with little acorn cups around the brass key. Some cups stand right side up. Some lie on their sides. Some are upside down. Pell stands beside the stone and speaks.">
+      <figcaption>Twenty-four said yes. Nineteen were not ready.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">On the ninth day before the first frost, everyone came to the stone to count.</p>
-      <p>Pell&#x27;s plan was not a new key carrier. It was a table. Every lane would send one neighbor, the key would lie in the middle where everyone could see it, and the table would have until the first frost to agree the Winter List, all of it, the oil and the flour and the thatch and the planks. If the list was not agreed by the frost, the table would be taken apart, the key would go back on the stone, and the choosing would start over in the cold, with the stalls unready and everyone knowing it.</p>
-      <p>Each stall set one acorn cup on the stone. Right side up meant yes. On its side meant no. Upside down meant I am not ready to say.</p>
-      <p>Twenty-four cups stood right side up. Eighteen lay on their sides. Nineteen were upside down, which is a great many neighbors not ready to say. It was not a majority. It was barely a beginning. Berry Lane said so, loudly, and they were not wrong.</p>
-      <p>&quot;It is enough to start,&quot; Pell said, &quot;if the chairs stay out for everyone else. We have had years of being right at each other. I would like to try one season of mending.&quot;</p>
+      <p class="opener">The first frost was nine days away. Pell called everyone to the stone.</p>
+      <p>She explained her plan, slowly.</p>
+      <p>&quot;No one person will carry the key,&quot; she said. &quot;We will build a long table. Each lane will send one neighbor to the table. The key will lie in the middle. Everyone will be able to see it.&quot;</p>
+      <p>&quot;The table must finish the Winter List before the first frost. That is nine days. If the table cannot agree, we take the table apart. Then we start choosing all over again. In the cold. With the winter work not done.&quot;</p>
+      <p>Now everyone had to vote. Each stall had one Voting Acorn Cup. An acorn cup is the little cap on top of an acorn. Some Voting Acorn Cups are painted. Some are very old. One has a tiny berry painted on it.</p>
+      <p>Right side up meant yes. On its side meant no. Upside down meant: I am not ready to decide.</p>
+      <p>They counted the cups. Twenty-four cups said yes. Eighteen cups said no. Nineteen cups said: not ready.</p>
+      <p>Twenty-four is more than eighteen. But twenty-four is not more than half of everyone. Very many people were not ready.</p>
+      <p>Berry Lane said so, loudly. &quot;That is not enough!&quot; And Berry Lane was not wrong.</p>
+      <p>But the table did not need half. The table was not one person in charge. It only needed enough neighbors to begin the work.</p>
+      <p>&quot;It is enough to start,&quot; Pell said. &quot;We will keep the chairs out for everyone else. We have spent years arguing. Let us try one season of mending things instead.&quot;</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Five</p><h2>You Will Have to Carry Me Off</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Five · Long Ago</p><h2>You Will Have to Carry Me Off</h2><div class="section-divider"></div></div>
     <figure class="group-scene reveal">
-      <img src="empty-stone-5.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Bennel sitting firmly in a cushioned wooden chair, paws gripping the arms and trying not to look pleased, as bakers, carriers, pruners, and berry pickers carry him together toward the long table, with Pell walking ahead holding the Winter List">
-      <figcaption>You will have to carry me off, he said. So they carried him in.</figcaption>
+      <img src="empty-stone-5.jpg?v=2" width="1600" height="1067" loading="lazy" alt="At night in the market, bakers, carriers, pruners, and berry pickers, all plush toys, carrying Bennel together in a cushioned chair toward the long table. Bennel holds the chair arms tight. Pell walks in front with the Winter List and a lantern.">
+      <figcaption>They did not carry him out. They carried him in.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">First, though, the old key had to be handed over properly, and Bennel was given one lamp of oil to say his goodbye from the stone.</p>
-      <p>The lamp burned down. Bennel kept talking.</p>
-      <p>He talked about the winter the river froze and the carriers walked the flour in on their backs. He talked about the roof over the seed store, which leaks in the third corner, not the second, whatever anyone tells you. He talked about the ladder with the lying rung, and the family at the end of Berry Lane who need the extra sack and will never say so, and the arch cane that must not be pruned until the wrens have gone. Someone refilled the lamp. Someone else, gently, said it was time to wrap up.</p>
-      <p>Bennel looked down at the whole market, and his spectacles had fogged, and he sat down on the stone, on purpose, like a sack of flour settling.</p>
+      <p class="opener">First, they had to say goodbye to Bennel properly.</p>
+      <p>Bennel would give a goodbye speech from the stone. They lit the Goodbye Lamp for him. One lamp of oil is how long a goodbye speech should be. When the lamp burned down, the speech was supposed to end.</p>
+      <p>Bennel started talking. The lamp burned down. Bennel kept talking. Someone filled the lamp again. Bennel kept talking.</p>
+      <p>He talked about the winter the river froze. That winter, the carriers walked the flour in on their backs. He talked about the roof over the Sleepy Seed Store. &quot;It leaks in the third corner,&quot; he said. &quot;Not the second. The third.&quot; He talked about the Tall Ladder, with the weak rung. He talked about the family at the end of Berry Lane. They need extra flour. They will never ask. He talked about the arch cane. Do not cut it until the wrens have gone. Wrens are small birds. They nest in that cane.</p>
+      <p>Someone said, gently, &quot;Bennel, it is time to finish.&quot;</p>
+      <p>Bennel looked at the whole market. His spectacles had fogged up. He was sad. He sat down on the stone, on purpose.</p>
       <p>&quot;You will have to carry me off,&quot; he said.</p>
-      <p>There were no guards in Bramble-Patch. There had never been any. The lanes all started talking at once, which is what chaos sounds like in a market, and two weavers and a carrier were arguing about whose job carrying was when Pell did something nobody expected. She sat down on the ground, took out the Winter List, which was mostly empty, and started writing down everything Bennel said.</p>
-      <p>The seed store roof, third corner. The ladder. The extra sack. The wrens. One by one the lanes went quiet, because one by one, each of them heard their own name in the old badger&#x27;s memory. He was not holding on to the key. He was afraid that if he stopped talking, everything he knew would stop with him.</p>
-      <p>When he finally ran out of things, near midnight, Pell said, &quot;All right, then. We will carry you.&quot; And the bakers and the carriers and the pruners and two berry pickers lifted Bennel, chair and all, cushion and all, and carried him not out of the market, but to the new long table, and set him down in the middle of one long side, where he could see everyone and everyone could see him. Bennel held on to the chair arms the whole way, trying very hard not to look pleased.</p>
+      <p>There was a problem. Bramble-Patch had no guards. It had never had guards. Nobody knew what to do. Everyone started talking at once.</p>
+      <p>Then Pell did something simple. She sat down on the ground. She took out the Winter List. The list was mostly empty. She started writing down everything Bennel said.</p>
+      <p>The Sleepy Seed Store roof, third corner. The Tall Ladder. The extra flour. The wrens.</p>
+      <p>Slowly, the lanes got quiet. Each lane heard its own name. Bennel remembered all of them. Then everyone understood.</p>
+      <p>Bennel did not want the key back. Bennel was afraid. He had carried the key for forty winters. He knew everything about the market. He was afraid that if he stopped talking, everything he knew would be lost.</p>
+      <p>Near midnight, Bennel finally finished. Pell said, &quot;All right, then. We will carry you.&quot;</p>
+      <p>They brought him a chair with a cushion. Bennel sat in the chair. The bakers and the carriers and the pruners and two berry pickers lifted the chair together.</p>
+      <p>They did not carry him out of the market. They carried him to the new long table. They set him down in the middle of one long side. He could see everyone. Everyone could see him.</p>
+      <p>Bennel held the chair arms tight the whole way. He tried very hard not to look pleased.</p>
+      <p>He was pleased.</p>
     </div>
   </article>
 
   <article class="scene">
-    <div class="reveal"><p class="scene-label">Scene Six</p><h2>Everybody Took a Chair</h2><div class="section-divider"></div></div>
+    <div class="reveal"><p class="scene-label">Scene Six · Long Ago, Then Today</p><h2>Everybody Took a Chair</h2><div class="section-divider"></div></div>
     <figure class="group-scene tilt-right reveal">
-      <img src="empty-stone-6.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Golden late light under the great bramble arch, the long table full of neighbors from every lane sharing supper around the empty stone and its key, as Brappie pulls out two chairs for Mr. Meow and Mrs. Meow and a few places stay kept for whoever is not ready yet">
+      <img src="empty-stone-6.jpg?v=2" width="1600" height="1067" loading="lazy" alt="Today, in golden late light, plush neighbors from every lane share supper at the long table. The stone and the key sit in the middle. Brappie pulls out a chair for Mr. Meow. Mrs. Meow sits beside him. A few places stay kept for whoever is not ready yet.">
       <figcaption>Nobody took the stone. Everybody took a chair.</figcaption>
     </figure>
     <div class="prose reveal">
-      <p class="opener">The table had nine days, and a list that was no longer empty.</p>
-      <p>It was not smooth. Berry Lane sent nobody for three days, and their chair stayed out, and their share of supper stayed covered at their place, because Pell said a chair you have to earn back is not a chair, it is a debt. The weavers came back on the fourth day and did not apologize, and nobody made them, and their baskets turned out to be exactly what the seed store needed. The upside down cups came right side up one at a time, mostly after supper, mostly without speeches. Bennel sat in the middle of the long side and remembered things when asked, and learned, slowly, to let other people remember things too.</p>
-      <p>On the morning of the first frost, the Winter List was agreed, all of it, the oil and the flour and the thatch and the planks, with names beside every line and no name at the top. The key stayed where it lay, in the middle of the table, on the old stone they had built the table around. Whoever opened the lanes in the morning took it, and brought it back.</p>
-      <p>&quot;And that,&quot; Brappie said, in the late light, &quot;is why the stone is in the table, and why we keep more chairs than people.&quot; She pulled out two more chairs, one for a tabby with a backpack and one for a calico with a flower behind her ear, and Mr. Meow sat down very carefully, as if the chair might be somebody&#x27;s.</p>
-      <p>It was. That was the point. Nobody took the stone. Everybody took a chair.</p>
+      <p class="opener">This is still long ago. The table had nine days.</p>
+      <p>The table had nine days to finish the Winter List. But now the list was not empty. Bennel's long speech had filled it.</p>
+      <p>It was still not easy. Berry Lane sent nobody for three days. Their chair stayed out. Their supper stayed covered at their place, to keep it warm. It was Moon Buns and Blackberry Jam. Nobody ate it. Not even a little bit.</p>
+      <p>Pell said, &quot;A chair you have to earn back is not a chair. It is a debt.&quot; She meant this: the chair is theirs. They do not have to win it back. They can just come and sit down.</p>
+      <p>The weavers came back on the fourth day. They did not say sorry. Nobody made them say sorry. Their Tumble &amp; Twine baskets were exactly what the Sleepy Seed Store needed.</p>
+      <p>One by one, the people who were not ready came and sat down. Most of them came after supper. Most of them did not make speeches. They just sat down.</p>
+      <p>Bennel sat in the middle of the long side. When people asked, he remembered things for them. Slowly, he learned to let other people remember things too.</p>
+      <p>On the morning of the first frost, the Winter List was done. All of it. The Lantern Oil, and the flour, and the Cozy Thatch, and the bridge planks. Every line had a name beside it. No name was at the top.</p>
+      <p>The Morning Key stayed in the middle of the table, on the old stone. The table had been built around the stone. Nobody stood on the stone to speak any more. So people stopped calling it The Speaking Stone. They called it The Empty Stone. And they called the table The Everybody Table.</p>
+      <p>Whoever opened the market in the morning took the key. They unlocked the lanes. They said good morning to the Lantern Posts. Then they brought the key back. Everyone calls this the Morning Key Walk. A different neighbor does it every day.</p>
+      <p>That is the end of the old story. Now we are back today, with Brappie, and Mr. Meow, and Mrs. Meow.</p>
+      <p>&quot;That is why the stone is in the table,&quot; Brappie said. &quot;And that is why we keep more chairs than people. The extra chairs are for the people who are not ready yet.&quot;</p>
+      <p>&quot;Come back on the first frost,&quot; she said. &quot;We have First Frost Supper, right here. Everyone brings one small thing to share. Someone always brings too many Moon Buns. Nobody minds.&quot;</p>
+      <p>Then Brappie pulled out two more chairs. One chair was for Mr. Meow. One chair was for Mrs. Meow.</p>
+      <p>Mr. Meow sat down very carefully. He thought the chair might belong to somebody.</p>
+      <p>It did. It belonged to whoever needed it. That was the point.</p>
     </div>
     <p class="payoff reveal">Nobody took the stone. Everybody took a chair.</p>
   </article>
 
 </main>
 
+<section class="story" aria-label="Things in this story">
+  <div class="items-box reveal">
+    <p class="scene-label">Small Things Matter Here</p>
+    <h2>Things in This Story</h2>
+    <p class="sign-hello">In Bramble-Patch, small things get named. Small things get kept, and traded, and given to friends. Here are the ones you just met.</p>
+    <div class="item-grid">
+      <div class="item-card"><div class="item-icon">🗝️</div><h3>The Morning Key</h3><p>One big brass key. It opens every lane. It lives on The Empty Stone, where everyone can see it. Nobody keeps it.</p></div>
+      <div class="item-card"><div class="item-icon">🌰</div><h3>Voting Acorn Cup</h3><p>Every stall has one. Right side up means yes. On its side means no. Upside down means not ready. Some are painted.</p></div>
+      <div class="item-card"><div class="item-icon">🌙</div><h3>Moon Bun</h3><p>Warm, round, and a little bit sweet. Baked at night at The Midnight Crumb. Very good for making friends with boat carriers.</p></div>
+      <div class="item-card"><div class="item-icon">🫐</div><h3>Berry Button</h3><p>A sweet dried blackberry from The Purple Paw. Six stamps on your Stamp Card gets you one free.</p></div>
+      <div class="item-card"><div class="item-icon">🎟️</div><h3>Bramble-Patch Stamp Card</h3><p>One stamp for each lane. Visitors keep them in backpacks, pockets, and very safe tins.</p></div>
+      <div class="item-card"><div class="item-icon">🎀</div><h3>Yes Ribbon</h3><p>A green ribbon tied on the little bridge. It means: our lane says yes. Taking it back is allowed. People notice, though.</p></div>
+      <div class="item-card"><div class="item-icon">🏮</div><h3>Pip the Lantern</h3><p>Pell's own little lantern. Small. Brave in the dark. Blink, Glow, and Old Sleepy are the Lantern Posts.</p></div>
+      <div class="item-card"><div class="item-icon">📜</div><h3>The Winter List</h3><p>Lantern Oil, flour, Cozy Thatch, and bridge planks. A name beside every line. No name at the top. Done before the first frost.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="development">
-  <div class="reveal"><p class="section-label">From the Storytellers' Shelf</p><h2 class="section-title">What This Exercise Was For</h2><div class="section-divider"></div><p class="section-desc">A character adventure is a story exercise, a way for the storytellers to learn who the Meori are and how a place in Purrnia might have learned its customs, by watching a tale get told. This one is proposed, not settled story. Noa and Brut decide what becomes part of Purrnia.</p></div>
+  <div class="reveal"><p class="section-label">From the Storytellers' Shelf</p><h2 class="section-title">What This Exercise Was For</h2><div class="section-divider"></div><p class="section-desc">A character adventure is a story exercise. It is a way to learn who the Meori are, and how a place in Purrnia learned its customs. This one is proposed. It is not settled story. Noa and Brut decide what becomes part of Purrnia.</p></div>
   <div class="satchel-list">
-    <div class="satchel-item reveal"><div class="s-icon">🪨</div><div><h4>What it was testing</h4><p>Whether an old tale can carry real disagreement, a narrow count, and a deadline at Purrnia's scale without making anyone a villain; whether a place with no rulers can be shown as a learned custom with a cost, instead of a claim on a page; and what Brappie is like as a teller, since the first exercise gave Cactus the weather and the cast should rotate. The answers the scenes gave: the machinery fits because a market already has lanes, a key, and a stores list. The custom lands when it is furniture, a stone in a table and chairs kept out, rather than a rule. And Brappie tells a story the way she works a market, by introductions first and a chair pulled out at the end. The long speech turned out to be the heart rather than the comedy break: the problem of a place with no guards, when someone simply will not move, is what brings the custom into being. Nobody is removed. The table moves.</p></div></div>
-    <div class="satchel-item reveal"><div class="s-icon">🪑</div><div><h4>What worked</h4><p>Bennel's long speech being the Winter List itself, so the funniest scene is also the one that answers the deadline, and the old one is sympathetic for a concrete reason, the fear that what he knows stops with him, not by adjective. The acorn cups make the count visible in one picture, and nineteen neighbors not ready to say is the tale's truest number. "A chair you have to earn back is not a chair, it is a debt" gives the not-ready a custom instead of a scolding. The ending keeps its distance from the first exercise, too: supper is present, but the payoff is furniture, and the last action is sitting down carefully.</p></div></div>
-    <div class="satchel-item reveal"><div class="s-icon">🏮</div><div><h4>What didn't yet</h4><p>Pell risks reading as a perfect newcomer. She knocks, she writes, she is right every time, and a future tale should give her a failure that is hers, perhaps the night worker's habit of deciding things while everyone else is asleep. The weavers' return without apology is warm but easy, and Berry Lane never gets a scene from inside, so the largest lane is the closest thing to a foil and could flatten in other hands. Nine days and sixty-one cups are invented specifics that a later telling may want to keep or quietly drop. Brappie frames the tale but does not act in it; the test showed her voice, not her weather. And the tale leans on the Bazaars being the home of Friend Making, which the storytellers have not settled.</p></div></div>
-    <div class="satchel-item reveal"><div class="s-icon">✨</div><div><h4>Candidates flagged for Noa and Brut</h4><p>Proposed only, every one of them, the region pairing and the customs alike, waiting on the storytellers:</p><ul>
-      <li>The Empty Stone and the long table built around it at Bramble-Patch: the key lies in the middle where everyone can see it, whoever opens the lanes takes it and brings it back, and the table has no head.</li>
-      <li>More chairs than people, always: a place set and supper kept covered for every lane or neighbor not ready yet, and the saying that a chair you have to earn back is a debt, not a chair.</li>
-      <li>The carrying in: when someone's long work ends, they are carried, chair and all, to the table, not out of the market, and everything they know is written down first, however long it takes.</li>
-      <li>Acorn cups as how the Bazaars count: right side up, on its side, upside down for not ready to say, with the upside down cups counted out loud and respected.</li>
-      <li>The Winter List: one agreed list of oil, flour, thatch, and planks, names beside every line and no name at the top, settled before the first frost.</li>
-      <li>Bennel the grey badger and Pell the lantern-walking otter as figures in the Bazaars' remembered past, and the lanes themselves: Berry Lane, the weavers, the river carriers, the night bakers, the pruners, and the nest minders.</li>
-      <li>One lamp of oil as the measure of a goodbye speech, and the custom that if the speech runs past it, you start writing.</li>
-      <li>The pairing itself: this tale sets the Bramble-Patch Bazaars beside Friend Making, the pairing the Building Purrnia page currently shows. That is a candidate, not a ruling, and Hearthstone Commons could yet turn out to be this tale's home instead.</li>
+    <div class="satchel-item reveal"><div class="s-icon">🪨</div><div><h4>What we tested</h4><p>Three things. First: can an old tale hold a real argument, a close vote, and a deadline, without making anyone a villain? Second: can we show a place with no rulers as something people learned, slowly and with effort, instead of just saying it on a page? Third: what is Brappie like as a storyteller? The first exercise was about Cactus. The cast should take turns.</p><p>Here is what we learned. A market already has everything this story needs: lanes, a key, and a list of winter work. The custom is easy to understand when it is furniture. A stone in a table. Chairs kept out. And Brappie tells a story the way she works a market. She introduces everyone first. She pulls out a chair at the end.</p><p>The long speech turned out to be the heart of the story, not just the funny part. The market has no guards. So when someone will not move, the market has to find another way. Nobody gets removed. The table moves instead.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🪑</div><div><h4>What worked</h4><p>Bennel's long speech is the Winter List. So the funniest scene is also the scene that solves the problem. And we feel for Bennel for a clear reason. He is afraid that everything he knows will be lost.</p><p>The acorn cups make the vote easy to see in one picture. Nineteen neighbors not ready to decide is the truest number in the story. The chair saying helps too. People who are not ready get a chair kept for them, not a scolding.</p><p>The ending is different from the first exercise. There is supper, but the point is the chairs. The last thing anyone does is sit down carefully.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🏮</div><div><h4>What did not work yet</h4><p>Pell is right every time. She knocks, she writes, she fixes things. She needs a mistake of her own. Maybe this one: she works at night, so she decides things while everyone else is asleep.</p><p>The weavers come back too easily. Berry Lane never gets a scene from inside, so we do not know how Berry Lane feels. Berry Lane could turn into a simple villain in other hands. We do not want that.</p><p>Nine days and sixty-one cups are made-up numbers. A later telling can keep them or drop them. Brappie tells the story, but she does not do much in it. We learned her voice. We have not seen her in trouble yet. And the story assumes the Bazaars are the home of Friend Making. Noa and Brut have not settled that.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">✨</div><div><h4>Ideas for Noa and Brut</h4><p>All of these are proposed only. Noa and Brut decide:</p><ul>
+      <li>The Empty Stone, and The Everybody Table built around it. The Morning Key lies in the middle, where everyone can see it. Whoever opens the market takes the key, then brings it back. That is the Morning Key Walk, and a different neighbor does it every day. The table has no head.</li>
+      <li>More chairs than people, always. A place is set, and supper is kept covered, for every neighbor who is not ready yet. And the saying: a chair you have to earn back is a debt, not a chair.</li>
+      <li>The carrying in. When someone's long work ends, they are carried, chair and all, to the table. Not out of the market. And everything they know is written down first, however long it takes.</li>
+      <li>Acorn cups are how the Bazaars vote. Right side up means yes. On its side means no. Upside down means not ready. The upside down cups are counted out loud, and respected.</li>
+      <li>The Winter List. One list of oil, flour, thatch, and planks. A name beside every line. No name at the top. Finished before the first frost.</li>
+      <li>Bennel the grey badger and Pell the lantern otter, as people from the Bazaars' past. And the lanes: Berry Lane, the weavers, the river carriers, the night bakers, the pruners, and the nest minders.</li>
+      <li>The Goodbye Lamp. One lamp of oil is how long a goodbye speech should be. If the speech goes past the lamp, you start writing.</li>
+      <li>Bramble-Patch as a place to visit, with a famous stall in every lane: The Purple Paw in Berry Lane, Tumble &amp; Twine for the weavers, Little Bridge Boats for the river carriers, The Midnight Crumb for the night bakers, The Careful Shears for the pruners, and The Feather Blanket for the nest minders. Plus The Sunny Corner, the Sleepy Seed Store, and The Drowsy Duck. There is always a boat called The Drowsy Duck, and she always leaks a little.</li>
+      <li>Named small things that can be kept, traded, and given to friends: Moon Buns, Berry Buttons, Blackberry Jam Pots, painted Voting Acorn Cups, painted Market Pebbles, green Yes Ribbons, the Cane Map, the Tall Ladder, and Pip, Pell's little lantern.</li>
+      <li>The Bramble-Patch Stamp Card. One stamp for each lane. Six stamps gets you a free Berry Button. A reason for a visitor to go to every lane and meet everyone.</li>
+      <li>Things that happen every day: the Morning Key Walk, the Chair Check, lighting the named Lantern Posts at dusk (Blink, Glow, and Old Sleepy), and the Small Thing Board beside the oldest bramble arch, next to The Everybody Table. Lost: one blue button. Need: three acorn cups. Found: a very good stick. If you can help, you take the note.</li>
+      <li>Errands as how the market works. Someone needs a small thing. You go and get it. The whole market notices. Pell carried Moon Buns to the carriers, a Cane Map to the pruners, and soft twigs back to the nest minders.</li>
+      <li>First Frost Supper. Every year, on the first frost, everyone eats at The Everybody Table. Everyone brings one small thing to share. Someone always brings too many Moon Buns.</li>
+      <li>The pairing itself. This story puts the Bramble-Patch Bazaars beside Friend Making, the way the Building Purrnia page shows it now. That is an idea, not a ruling. This story could also belong to Hearthstone Commons instead.</li>
     </ul></div></div>
   </div>
   <div class="stitch"></div>
-  <p class="kb-note">Nothing here settles which region belongs with which way of living, what color any Glow is, or what the Purr can and cannot do. No magic solves anything in this tale. It was one long table, well remembered.</p>
+  <p class="kb-note">Nothing here settles which region belongs with which way of living. Nothing here settles what color any Glow is, or what the Purr can and cannot do. No magic solves anything in this story. People sat at one long table, and they remembered each other.</p>
   <div class="back-link-wrap"><a class="back-link" href="building-purrnia.html">🐾 Back to Building Purrnia</a> <a class="back-link" href="cactus-adventure-01.html">🌵 Exercise One: Cactus and the Seasick Market</a></div>
 </section>
 

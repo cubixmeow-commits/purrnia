@@ -333,3 +333,107 @@ the tea ending is close to the house ending; watch it across runs.
 - Adventure page URL: https://iainreid.dev/purrnia/cactus-adventure-01.html (linked from Building Purrnia, Character Adventures section)
 - Scene images: cactus-seasick-1.jpg through cactus-seasick-6.jpg at repo root, 1600x1067, likeness-checked against cactus.jpg (scene 3 regenerated for exactly two arms)
 - Emotion adventure video: cactus-seasick.mp4, 63.4 seconds, 1280x720, in-house synthesized bed, embedded on the page
+
+## Plain-style rewrite and plushie redo (2026-12-10)
+
+Status stays **proposed**. Same story, same beats, new words, and four new
+pictures.
+
+Noa's correction, 2026-12-10, in his words: "That's really good, the content
+is great but the writing style is not there yet, start with very simple easy
+to understand, almost literal statements, a simple story telling style, then
+we will build it out as we go, right now it's confusing how it is written,
+the initial purpose is to create small adventures that make sense, refine the
+adventures, then develop the storytelling style, redo it with that purpose."
+
+And, the same day: "Redo both of them, make sure they are all plushies."
+
+### What changed in the writing
+
+The page, the video text, and the development footer were rewritten from
+scratch in a very simple, literal storybook style. Short sentences, one thing
+per sentence. Every character and every invented thing is introduced plainly
+the first time it appears (who Cactus is, what the far seeing is, what a paper
+bird is, how the market prices work, what the ribbons mean, who Tilla is).
+Cause and effect are said out loud: the water fell, so the prices fell, so the
+sellers were scared. Feelings are named simply: Cactus felt embarrassed. The
+compressed, lyrical lines from the first version are gone. The payoff stays,
+because it was already plain: "The water had moods. The tin did not."
+
+The test used for every scene: a first-time reader who knows nothing about
+Purrnia understands every beat on one read, on a phone, on a work break.
+
+### Beats simplified, because they were confusing even when plain
+
+- **How the prices work.** The first version had one water level for the whole
+  market, which left a hole: if the water fell everywhere, why was the pear
+  stall still green? Now the rule is said plainly and it answers that: the
+  water around a stall rises when people are excited about that stall and
+  falls when they are worried, and the price is read where the water touches
+  the post. The pears stayed green because people truly wanted ripe pears.
+  The ribbons are now one clear signal, not a second system: green means the
+  price went up today, red means it went down. Proposed, like the rest of the
+  Tidemarket; Noa and Brut can rule on the mechanism.
+- **The paper bird.** The first version never said who wrote back, or why the
+  jam bird returned from the market. Now the friend with the sour jam lives
+  near the Tidemarket, she writes the reply herself, and the reply says the
+  plain thing ("The water is down, and everyone is scared") instead of "the
+  water is shouting."
+- **The bell.** "A deeper note" is now followed by the honest part out loud:
+  nobody knew exactly what the new note meant, but it sounded like good news,
+  so everyone got excited. The next morning everyone woke up worried, and
+  nobody could say why.
+- **Tilla's biscuit coin.** The first version had her start the tin that
+  morning and also already have the biscuit habit. Now the plan is new that
+  morning, today is the first biscuit coin, and the pear is bought with one
+  of the few spending coins she kept out, so the tin rules and the pear do
+  not contradict each other.
+- **"A vision is a photograph of a river"** is retired from the public page.
+  In plain words: what Cactus sees is only true for the day he sees it, so he
+  puts the date beside every line. The old saying stays in this note's
+  candidate list above as history, not as the current wording.
+- Scene five now has Cactus stand up in his small boat so everyone can see
+  him, matching the new picture, instead of standing on a crate.
+
+### The plushie redo
+
+Every character in every scene must be a plushie: stitched seams, soft fabric,
+bead or embroidered eyes, stuffed proportions, in the same plush world as the
+cast portraits. No realistic animals, no humans, no human-like background
+figures. Background Meori are plushies too, or the background stays empty.
+
+All six pictures were inspected. Kept: scene 1 (Cactus alone, clearly a
+stitched plush) and scene 2 (every market friend already a stuffed plush with
+bead eyes, no human figures). Regenerated: scene 3 (the ducklings were
+realistic fluffy animals; now plush toy ducklings with seams, felt beaks and
+bead eyes), scene 4 (blurry human-like figures in the background boats, and
+Tilla read as a real animal), scene 5 (Tilla realistic, Cactus had fingers),
+and scene 6 (human-like figures in the middle distance, Tilla realistic).
+
+Tilla's design is now fixed and held across her scenes: small round plush
+water vole, warm tan-brown fabric with visible seams, cream stitched belly,
+round ears with pink insides, black bead eyes, pink embroidered nose, stitched
+smile, chunky teal knitted scarf, and the round tin painted with pink, blue
+and yellow flowers. The market friends repeat too: white plush rabbit in a
+lavender scarf, brown plush hedgehog, brown plush bear in a blue scarf, orange
+plush fox in a teal coat, cream plush sheep with a red scarf. In the new
+scenes the far background is empty stalls and water, so no distant figure can
+turn into a person. Cactus was generated from `cactus.jpg` as the identity
+reference each time. Same filenames, same beats, no text in the images.
+
+### Outputs of this redo (2026-12-10, not yet published by this note)
+
+- `cactus-adventure-01.html` rewritten in the plain style, same design, links
+  and image placement; asset links bumped to `?v=2`.
+- `cactus-seasick-3.jpg` through `cactus-seasick-6.jpg` regenerated as
+  plushies, 1600x1067; scenes 1 and 2 kept.
+- `cactus-seasick.mp4` rebuilt from the final plush pictures with the new
+  plain sentences on screen, a few words at a time, over the same in-house
+  synthesized music bed.
+
+Open, for Noa and Brut: whether this plain register is the right floor to
+build the storytelling style up from, and whether the per-stall water rule is
+how the Tidemarket should work.
+
+- Arm fix (2026-12-10, before publishing): scenes 3 and 6 were precisely edited so Cactus has exactly two arms in each (scene 3 keeps the two raised arms, notebook on his lap; scene 6 keeps the two writing arms, raised stubs removed), checked by eye, and the video was rebuilt from the fixed images.
+- Vibe direction (Noa, 2026-12-10): the feel Noa and Brut were going for was inspired by Neopets, a game Brut loved when she was younger, that kind of vibe, storytelling, and lore; this corrects the earlier Claude-built style wherever they conflict. Boundary: inspired by, never copying, so no Neopets names, species, lands, items, art, or text; the plain, very simple, literal sentences rule and the all-plushies rule stand completely, and everything here is proposed, not canon. What concretely changed in this story: Saltwhistle got a land signpost at the top of the page ("You are visiting: Saltwhistle and the Tidemarket", come hungry, mind the ducklings); the shops were named (the Seven-Year Pear Raft, the Blue-Awning Biscuit Raft, the Warm Scarf Raft, the Glitter Shell Raft), along with Duckling Jetty and its small sign, Old Deep the big bell, Tilla's Flower Tin, Blue-Lid Plum Jam, warm honey biscuits, glitter shells, tide coins, green up-ribbons and red down-ribbons, and the Folded Post; the dailies were named plainly (Cactus's Dawn Round, the sellers' Morning Waterline); the sour jam note gained a small neighbor errand ("please save me one pear", done at the end with one slice wrapped in a clean leaf); the evening custom got a name, Tie-Up Tea; a "Things in This Story" items box was added (small things people keep, give, and trade); the narrator got warmer and more direct ("Come and meet Cactus", "You know how it is"); the candidates for Noa and Brut were updated with the named rafts, items, dailies, and customs; and the video text cards were updated with the key new names. Beats, payoff, and story shape are unchanged.

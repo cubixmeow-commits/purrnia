@@ -457,3 +457,220 @@ Bazaars being Friend Making, which the vault has not settled.
 - Adventure page URL: https://iainreid.dev/purrnia/empty-stone-01.html (linked from Building Purrnia, Character Adventures section)
 - Scene images: empty-stone-1.jpg through empty-stone-6.jpg at repo root, 1600x1067, likeness-checked against brappie.jpg, mr-meow.jpg, and mrs-meow.jpg (small blurred background figures in scenes 1 and 6 flagged for the authors)
 - Emotion adventure video: empty-stone.mp4, 63.4 seconds, 1280x720, in-house synthesized bed, embedded on the page
+
+## Plain-style rewrite and plushie pass (2026-12-10, later the same day)
+
+Status stays **proposed**. The private inspiration line above is unchanged,
+and the public page still never mentions any real event, name, country,
+party, or religion.
+
+Noa's correction, his words: "That's really good, the content is great but
+the writing style is not there yet, start with very simple easy to
+understand, almost literal statements, a simple story telling style, then
+we will build it out as we go, right now it's confusing how it is written,
+the initial purpose is to create small adventures that make sense, refine
+the adventures, then develop the storytelling style, redo it with that
+purpose." Then, the same afternoon: "Redo both of them, make sure they are
+all plushies."
+
+What changed on the page (`empty-stone-01.html`, same design, images,
+links, and beats):
+
+- The whole page rewritten in very simple, almost literal statements.
+  Short sentences, one thing per sentence, cause and effect said out loud,
+  feelings named simply ("Bennel was afraid"), no compressed metaphors.
+  The test: a first-time reader who knows nothing about Purrnia understands
+  every beat on one read, on a phone, on a work break.
+- Everyone and everything introduced plainly the first time: Purrnia,
+  Bramble-Patch, Brappie (river bara, striped scarf), Mr. and Mrs. Meow,
+  what a lane is and what each lane does, the stone, the key and what it
+  opens, Bennel, Pell, the Lantern Posts, the Winter List, what an acorn
+  cup is, what wrens are.
+- Time signposted plainly throughout: scene labels say Today or Long Ago,
+  and the text says "Now we go back in time" and "Now we are back today,"
+  so the reader always knows when we are.
+- Headings, captions, alt text, intro, and the development footer (what we
+  tested, what worked, what did not work yet, ideas for Noa and Brut) all
+  rewritten in the same plain style. Same content and candidates. The
+  payoff stays: "Nobody took the stone. Everybody took a chair."
+- Beats simplified where plainness alone was not enough:
+  - The voting rules are now stated out loud. To carry the key, a lane
+    needed more than half of the pebbles; Berry Lane got the most, but not
+    half. The cup count gets one plain line of arithmetic: "Twenty-four is
+    more than eighteen. But twenty-four is not more than half of everyone."
+    The numbers themselves (24 / 18 / 19, nine days) are unchanged.
+  - The weavers' ribbons now have a stated meaning: tied on the bridge,
+    "The ribbons meant yes," then taken back.
+  - The chair no longer appears from nowhere. Bennel sits on the stone;
+    when he finishes, "They brought him a chair with a cushion," and then
+    he is carried in it.
+  - "A chair you have to earn back is not a chair. It is a debt" is kept,
+    then explained in the next sentences: the chair is theirs, they do not
+    have to win it back, they can just come and sit down.
+  - Small compressions dropped or unpacked: the pruner who was mostly hat,
+    "the ladder with the lying rung" (now the weak rung), "chaos sounds
+    like a market," "like a sack of flour settling," the upside down cups
+    coming right side up (now the people who were not ready come and sit
+    down, one by one).
+
+Plushie pass, per Noa's direction above. Every character in every scene is
+now a plushie: soft stuffed bodies, stitched seams, button or embroidered
+eyes, stuffed proportions, no realistic animals and no human or human-like
+figures anywhere, background included. This closes the earlier flag about
+small blurred background figures in scenes 1 and 6.
+
+- Scene 1 regenerated: it had clear human figures in the background lanes.
+  Now the stalls are empty or tended by a plush rabbit and a plush mouse;
+  Brappie, Mr. Meow, and Mrs. Meow held to their portraits.
+- Scene 2 regenerated: the lanes read as storybook animals, not plushies,
+  and the palette was grey. Now plush rabbits, hedgehog, beavers, mice,
+  and squirrel with seams and button eyes, warmer autumn light. Bennel's
+  design fixed here and held in scene 5: round grey plush badger, cream
+  face, dark stripes over button eyes, round wire spectacles, moss green
+  knitted cardigan, felt paw pads.
+- Scene 3 kept: Pell and the mouse baker were already clearly stuffed
+  plush toys, no humans. Pell's design: chestnut brown plush otter, cream
+  face and belly, indigo hooded cloak, lantern.
+- Scene 4 kept: every stallholder already a clear plush toy around the
+  stone, no humans, Pell consistent with scene 3.
+- Scene 5 regenerated: Bennel and the carriers read too realistic. Now
+  Bennel matches scene 2 (stitched patch, pink felt pads), Pell matches
+  scene 3, carriers are plush mice, beaver, hedgehog, and rabbit,
+  background plush only.
+- Scene 6 regenerated: blurred human-like figures at the back stalls. Now
+  plush bear, rabbits, hedgehog, mouse, and squirrel throughout; Brappie
+  and the Meows held to their portraits.
+
+Every final scene was looked at one by one for plush consistency before
+the video was built. Lane folk keep one design language across scenes:
+plush rabbits with berry baskets, plush mice in cream aprons, plush beavers
+in flat caps with rope, plush hedgehog, plush squirrel with shears.
+
+Video (`empty-stone.mp4`, same filename) rebuilt from the final plush
+images: gentle Ken Burns motion, the existing in-house synthesized bed
+reused and crossfaded to length, new plain sentences on screen a few words
+at a time in large type on a cream card, each held long enough to read.
+Specs and frame checks in the coordinator's report for this pass.
+
+Not published, committed, or pushed by this pass; the coordinator does
+that. Image and video URLs on the page bumped to `?v=2` so phones do not
+serve the cached old files.
+
+## Neopets-inspired vibe pass (2026-12-10, later the same day)
+
+Status stays **proposed**. Not canon. The public page still never mentions
+any real event, name, country, party, or religion, and it never names the
+inspiration below either.
+
+Noa's direction, his words: "Claude did not build out Purrnia or the style
+properly. What we were going for was something that was inspired by
+Neopets, a game that Brut used to love when she was younger, something
+similar to that that has that kind of vibe and the storytelling and the
+lore."
+
+This corrects the earlier Claude-built style wherever they conflict. The
+very simple, almost literal sentences rule from the plain-style rewrite
+stands completely: short sentences, one thing per sentence, everything
+introduced plainly, cause and effect said out loud, one read on a phone.
+What the vibe direction changes is what the simple sentences are *about*:
+a bright, cozy pet world of distinct lands you want to visit and hang out
+in, where everything has a name and a little personality, small items are
+kept and traded and given to friends, every day has small rituals, errands
+move the story, and lore arrives in small friendly pieces. Wide and loved,
+not dense.
+
+**Inspired-by boundary, hard rule for this and later passes:** inspired by,
+never copying. No Neopets names, species, lands, items, art, or text. Only
+the feel and the storytelling machinery: distinct lands with their own
+shops, food, customs, and local characters; named collectible small
+things; dailies; errands where someone needs a specific small thing and
+the world notices; a friendly, direct, playful voice; lore in small
+pieces. Every name below was invented for Purrnia.
+
+What concretely changed on the page (`empty-stone-01.html`; same beats,
+same numbers, 24 / 18 / 19 and nine days unchanged, same payoff, same
+final plushie images, nothing regenerated):
+
+- **Bramble-Patch is now a place to visit, not a backdrop.** A new
+  "Welcome to Bramble-Patch!" signpost box sits between the video and the
+  story, styled as a wooden sign by the Little Bridge, with six colored
+  lane cards and a "Things That Happen Every Day" panel. The hero subtitle
+  now invites the reader in: eat a Moon Bun, get your Stamp Card stamped,
+  then sit at The Everybody Table. The opening says what the town is for
+  ("the place you go when you need a basket, a warm bun, or a new friend")
+  and that in summer your paws turn purple, which everyone thinks is
+  normal.
+- **A famous named stall in every lane:** The Purple Paw (Berry Lane),
+  Tumble & Twine (weavers), Little Bridge Boats (river carriers), The
+  Midnight Crumb (night bakers), The Careful Shears (pruners), The Feather
+  Blanket (nest minders). Plus The Sunny Corner (the best corner stall,
+  sun all morning, which is what the weavers were offered), the Sleepy
+  Seed Store (the roof that leaks in the third corner), and The Drowsy
+  Duck. There is always a boat called The Drowsy Duck, and she always
+  leaks a little, which keeps the boat in both the today scenes and the
+  long-ago scenes without it being the same boat.
+- **The big things got their names in the story, with the name change as
+  lore:** The Everybody Table, The Morning Key, and the stone that was
+  The Speaking Stone long ago and became The Empty Stone when nobody stood
+  on it to speak any more. The Goodbye Lamp, the Tall Ladder with the weak
+  rung.
+- **Named small items, collectible and giftable:** Moon Buns, Berry
+  Buttons (sweet dried blackberries), Blackberry Jam Pots, painted Voting
+  Acorn Cups (one has a tiny berry painted on it), painted Market
+  Pebbles, green Yes Ribbons, the Cane Map, Lantern Oil and Cozy Thatch on
+  the Winter List, and Pip, Pell's own little lantern ("Pip was small.
+  Pip was brave in the dark."). A new "Things in This Story" items box
+  after the payoff gives eight of them a card each, in plain sentences.
+- **A visitor ritual with a collectible:** the Bramble-Patch Stamp Card.
+  One stamp for each lane, six stamps gets a free Berry Button. Brappie
+  gives Mr. and Mrs. Meow cards in scene one, stamps them in every lane,
+  Mr. Meow eats his Berry Button right away and Mrs. Meow saves hers for
+  later. It is a reason for a visitor to go to every lane and meet
+  everyone, which is Friend Making as a daily mechanic.
+- **Dailies:** the Morning Key Walk (whoever opens the market takes The
+  Morning Key, unlocks the lanes, says good morning to the Lantern Posts,
+  brings it back; a different neighbor every day), the Chair Check (count
+  the people, then put out extra chairs), lighting the named Lantern Posts
+  at dusk (Blink, Glow, and Old Sleepy at the end of Berry Lane; Pell said
+  good night to each one), and the Small Thing Board beside the oldest bramble
+  arch, next to The Everybody Table ("Lost: one blue button. Need: three acorn cups. Found:
+  a very good stick. If you can help, you take the note.").
+- **Pell's knocking now carries errands, without changing a beat or a
+  number.** She does not just bring words. The Midnight Crumb needs flour
+  and gives her a warm bag of Moon Buns for the carriers; the carriers eat
+  them on The Drowsy Duck and agree to bring the flour before the river
+  freezes. The Feather Blanket draws a Cane Map of which canes are empty;
+  Pell carries it to The Careful Shears; the pruners give her safe, soft
+  twigs; she carries the twigs back. The story says the rule out loud:
+  "Someone needs a small thing. You go and get it. The whole market
+  notices." The weavers' Yes Ribbons, The Sunny Corner offer, the two
+  stalls who change their minds, the vote, and the deadline are untouched.
+- **One holiday, in one small piece:** First Frost Supper. Every year on
+  the first frost, everyone eats at The Everybody Table and brings one
+  small thing to share. Someone always brings too many Moon Buns. Nobody
+  minds. Brappie invites the Meows back for it, which gives the place a
+  calendar and the reader a reason to return.
+- **Voice:** warmer and a little more playful, gentle humor, neighbors
+  rather than figures (Brappie knows every snack, which is very useful;
+  Berry Lane's covered supper of Moon Buns and Blackberry Jam, which
+  nobody ate, not even a little bit), but every sentence still does one
+  thing and every new name is introduced plainly the first time.
+- **Footer candidates updated** with all of the above as proposed ideas
+  for Noa and Brut: the named stalls, the named small things, the Stamp
+  Card, the four dailies, errands as how the market works, and First Frost
+  Supper. The Empty Stone and Goodbye Lamp bullets now use the new names.
+  Nothing settles a region pairing, a Glow color, or the Purr's limits.
+
+Video (`empty-stone.mp4`, same filename, page URL bumped to `?v=3`):
+rebuilt because the names materially changed. Same six final plushie
+images, same in-house synthesized music bed looped and faded to length,
+same plain cream text cards in large type, 1280x720, faststart. The cards
+now carry the new names a reader will meet on the page: The Everybody
+Table, The Morning Key, Moon Buns and Berry Buttons, Blink, Glow, Old
+Sleepy and Pip, the Cane Map, Yes Ribbons, Voting Acorn Cups, the Goodbye
+Lamp, the Morning Key Walk and the Chair Check. Build script and cards in
+`/tmp/esvid-vibe/` (copied from the plain-style pass in `/tmp/esvid/`).
+Specs and frame checks in the coordinator's report for this pass.
+
+Not published, committed, or pushed by this pass; the coordinator does
+that. The Cactus adventure and the skill were not touched.

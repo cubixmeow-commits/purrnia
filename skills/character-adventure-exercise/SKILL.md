@@ -29,6 +29,110 @@ is character development, and nothing a run produces is canon.
 - The previous run's session note, for its what-works / what-doesn't review
 - Only the world notes the day's conversion actually touches
 
+## The vibe: what Purrnia was always meant to be
+
+Set by Noa on 2026-12-10, correcting the earlier Claude-built style,
+which did not build out Purrnia or the style properly. His words:
+"What we were going for was something that was inspired by Neopets, a
+game that Brut used to love when she was younger, something similar
+to that that has that kind of vibe and the storytelling and the lore."
+
+Inspired by, never copying. No Neopets names, species, lands, items,
+art, or text, ever. What we take is the feel and the storytelling
+machinery:
+
+- **Distinct lands.** A bright, cozy pet world made of distinct
+  lands and regions, each with its own look, weather, shops, food,
+  customs, and local characters. Places you want to visit and hang
+  out in, not just backdrops. Every run should make its place feel
+  like somewhere with a signpost, a smell, and regulars.
+- **Everything has a name.** Shops and stalls, items, foods, coins,
+  tins, ribbons, lamps. A named stall with a named owner beats "a
+  stall" every time. Items matter: collectible, giftable, tradable
+  small things are part of the joy, so adventures should put real
+  small things in characters' paws and let them be kept, given,
+  traded, or saved.
+- **Daily rituals and dailies.** Small things you do every day in the
+  world: check the waterline, send a paper bird, light the lanterns,
+  visit a stall, tend something. Name the daily plainly and lean in.
+  A character's morning round is worldbuilding.
+- **Quests and errands.** Someone needs a specific small thing, you
+  go and get it, the world notices. Adventures grow out of errands,
+  shops, and neighbors, not epic stakes.
+- **A friendly narrator.** Direct, playful storytelling in simple
+  sentences (the style rule below stands completely). A warm narrator
+  who likes the reader, gentle humor, characters introduced like
+  neighbors you are meeting.
+- **Lore in small friendly pieces.** A region's custom, an old story
+  everyone knows, a holiday, a famous stall. Deep because it is wide
+  and loved, not because it is dense. Each run adds a few small
+  pieces and flags them as candidates.
+- **Plushies fit this perfectly** and stay the hard art rule.
+
+Page design may be playful and colorful where that serves the land,
+still clean and phone-readable. The vibe shapes details and warmth;
+it never overrides plainness, the wholesome lean, or the authors'
+rules.
+
+## The writing style: simple first, always
+
+This is a core rule, set by Noa on 2026-12-10, the day of the first two
+runs. His verdict on those first versions: the content was great, but
+the writing was confusing. His direction, in his words: "start with very
+simple easy to understand, almost literal statements, a simple story
+telling style, then we will build it out as we go... the initial purpose
+is to create small adventures that make sense, refine the adventures,
+then develop the storytelling style."
+
+So the order of work is fixed. First, small adventures that make sense.
+Then refine the adventures. Only then, over many runs and on purpose,
+develop the storytelling style. Style grows later, deliberately, with
+the authors. It never creeps in by accident, and it never gets ahead
+of clarity. When in doubt, write it plainer.
+
+What plain means here:
+
+- Short sentences. One thing happens per sentence.
+- Say who it is, where they are, and what they do, in order. Nothing
+  is implied that the reader needs.
+- Introduce every character and invented thing plainly the first time
+  it appears. "Cactus is a small cactus wizard. He can see places that
+  are far away." "The Tidemarket is a market built on the water. The
+  prices go up and down with the water."
+- Literal first. No compressed metaphors, no lyrical fragments, no
+  clever lines that hide the meaning. If a sentence needs a second
+  read, rewrite it.
+- Cause and effect stated out loud. "The water went down. So the
+  prices went down. The sellers were worried."
+- Feelings named simply. "Cactus felt embarrassed. His notebook was
+  old, and he had not checked it."
+- Warmth comes from clear small actions, not from fancy language.
+- The payoff line stays simple and plain. It lands because the story
+  was clear, not because it is clever.
+- Signpost time and place plainly. If the story goes from today to
+  long ago and back, say so in plain words, so the reader always
+  knows when and where we are.
+- If a beat is confusing even when written plainly, simplify the beat
+  itself and note it in the review. Refining the adventure comes
+  before developing the style.
+
+The one-read test, run on every draft before it ships: a first-time
+reader who knows nothing about Purrnia understands every beat on one
+read, on a phone, on a work break. Read the draft as that reader. Any
+beat where you have to stop and work out who, where, when, or why gets
+rewritten or simplified. The same plainness covers captions, headings,
+the development footer, and the video's on-screen text (few words at a
+time, large, enough time to read).
+
+The target register, as an example to match:
+
+> Cactus woke up early. Every morning, he checks on his friends. He
+> does not walk to their houses. He sits still and sees them from far
+> away. This is his gift. Today, one friend had sour jam. Cactus sent
+> a paper bird to warn her. Then another paper bird came back. It was
+> wet. Red ribbons were tangled around it. Something was wrong at the
+> Tidemarket.
+
 ## Workflow
 
 ### 1. Gather the day
@@ -97,8 +201,10 @@ Six scenes is the default shape, one emotional beat each:
    payoff line at the end, never a flourish.
 
 Each scene gets: a scene title, a few short paragraphs of public story
-text (Plain Account standard, one beat per sentence, concrete things, no
-em dashes, no unexplained terms), one short on-screen text line for the
+text in the simple style above (almost literal statements, one thing
+per sentence, everything introduced plainly, no em dashes, no
+unexplained terms, passes the one-read test), plain on-screen text
+sentences for the
 video, and one image beat with a full image prompt. One image per scene,
 no text in images, the same style block in every prompt, and likeness held
 to the reference portraits: species, colors, permanent fixtures (a
@@ -165,6 +271,17 @@ characters do not serve a schedule.
   anything the household would not want in the vault.
 - **No em dashes** in public copy or on-screen text. Plain, concrete
   language; bread and tea on a table beat a paragraph about warmth.
+- **Everyone is a plushie, always** (Noa, 2026-12-10: "make sure they
+  are all plushies"). Every character in adventure art is a soft plush
+  toy with visible plush qualities: stitched seams, soft fabric,
+  button or embroidered eyes, stuffed proportions, in the same plush
+  world as the cast portraits at the repo root. No realistic animals,
+  no realistic humans, no human-like background figures at all.
+  Background Meori are plushies too, or the background stays empty.
+  New characters get one consistent plush design (colors, clothes,
+  one signature item) held across every scene. Visually check every
+  final scene for plush consistency before it ships; if in doubt,
+  regenerate.
 - Defer to the authors' explicit request, root `AGENTS.md`, and
   `taste.md` whenever this skill and they disagree.
 
