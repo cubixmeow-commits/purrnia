@@ -22,6 +22,11 @@ is character development, and nothing a run produces is canon.
 ## Required context
 
 - `AGENTS.md`, `START HERE.md`, `03 Context/CURRENT.md`, `03 Context/RULES.md`
+- `03 Context/STYLE-NOTES.md`, required reading before any run. It is
+  the living list of style notes Noa and Brut have made as we go, and
+  it wins over older documents where they disagree. When Noa or Brut
+  gives a new style correction in chat, add it there the same day,
+  dated, in plain words, with whose call it was, and then apply it.
 - `taste.md` at the repo root, before drafting any copy
 - `02 Story/Cast.md`, plus the session note or compiled note for each
   character in the run, and their reference portrait at the repo root
@@ -56,9 +61,9 @@ machinery:
   world: check the waterline, send a paper bird, light the lanterns,
   visit a stall, tend something. Name the daily plainly and lean in.
   A character's morning round is worldbuilding.
-- **Quests and errands.** Someone needs a specific small thing, you
-  go and get it, the world notices. Adventures grow out of errands,
-  shops, and neighbors, not epic stakes.
+- **Quests and errands.** Someone needs a specific small thing, and
+  a character goes and gets it for them. Adventures grow out of
+  errands, shops, and neighbors, not epic stakes.
 - **A friendly narrator.** Direct, playful storytelling in simple
   sentences (the style rule below stands completely). A warm narrator
   who likes the reader, gentle humor, characters introduced like
@@ -107,8 +112,8 @@ What plain means here:
 - Feelings named simply. "Cactus felt embarrassed. His notebook was
   old, and he had not checked it."
 - Warmth comes from clear small actions, not from fancy language.
-- The payoff line stays simple and plain. It lands because the story
-  was clear, not because it is clever.
+- There is no payoff line. See the hard rule below. The story ends
+  with a small clear action or a plain fact.
 - Signpost time and place plainly. If the story goes from today to
   long ago and back, say so in plain words, so the reader always
   knows when and where we are.
@@ -132,6 +137,37 @@ The target register, as an example to match:
 > a paper bird to warn her. Then another paper bird came back. It was
 > wet. Red ribbons were tangled around it. Something was wrong at the
 > Tidemarket.
+
+### No payoff one-liners, ever
+
+Hard rule, set by Noa on 2026-12-10, after reading the first two
+adventures. His words, on the ending of the Cactus story: "The water
+had moods. The tin did not these kinds of statements scream ai
+generated."
+
+He is right. The punchy parallel aphorism is an AI tell. These two
+lines are retired, and they are the examples of what not to do:
+
+- "The water had moods. The tin did not."
+- "Nobody took the stone. Everybody took a chair."
+
+So:
+
+- No aphoristic payoff lines, anywhere in the story, not just at the
+  end. No parallel contrast one-liners. No clever summary sentences
+  that sound like a poster, a trailer, or a writing-workshop mic
+  drop. No "X did not Y. Z did." constructions. No rule-of-three
+  flourishes. No sentence whose job is to sound wise.
+- This covers headings, captions, dialogue, items boxes, development
+  footers, and video text cards too. A caption says what is in the
+  picture. Dialogue sounds like a person talking.
+- Stories end the way simple stories end: with a small clear action,
+  a plain fact, or someone going home for tea. "Tilla put the lid
+  back on her tin. The tin was one coin heavier than it was in the
+  morning. Tomorrow she would check the water again." The meaning
+  sits in what happened. The narrator does not underline it.
+- If a line feels quotable, that is the warning sign. Rewrite it as
+  the plain thing that actually happened, or cut it.
 
 ## Workflow
 
@@ -197,8 +233,11 @@ Six scenes is the default shape, one emotional beat each:
    out, and does the truer, smaller thing instead. Admitting not knowing
    counts. Danger and loss may be real; the resolution is tending,
    honesty, cleverness, or company, not a spell that erases the problem.
-6. **Tending and payoff.** The world is not fixed, it is tended. One plain
-   payoff line at the end, never a flourish.
+6. **Tending, and then stop.** The problem may not be all the way
+   fixed. People do the next small useful thing, eat something, go
+   home, or go to sleep. End on a small clear action or a plain
+   fact. No payoff line, no summary of what it all meant (see "No
+   payoff one-liners, ever" above).
 
 Each scene gets: a scene title, a few short paragraphs of public story
 text in the simple style above (almost literal statements, one thing
@@ -294,6 +333,8 @@ characters do not serve a schedule.
 
 ## References
 
+- `03 Context/STYLE-NOTES.md`: the living style notes, read before
+  every run, updated the same day a new correction lands.
 - `taste.md` (repo root): the frame, the names, the Plain Account
   standard, and the open questions no draft may quietly settle.
 - The Cubix travel records and `purrnia-adventure-engine` in the Cubix

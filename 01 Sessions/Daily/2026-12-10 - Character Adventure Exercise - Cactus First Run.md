@@ -437,3 +437,37 @@ how the Tidemarket should work.
 
 - Arm fix (2026-12-10, before publishing): scenes 3 and 6 were precisely edited so Cactus has exactly two arms in each (scene 3 keeps the two raised arms, notebook on his lap; scene 6 keeps the two writing arms, raised stubs removed), checked by eye, and the video was rebuilt from the fixed images.
 - Vibe direction (Noa, 2026-12-10): the feel Noa and Brut were going for was inspired by Neopets, a game Brut loved when she was younger, that kind of vibe, storytelling, and lore; this corrects the earlier Claude-built style wherever they conflict. Boundary: inspired by, never copying, so no Neopets names, species, lands, items, art, or text; the plain, very simple, literal sentences rule and the all-plushies rule stand completely, and everything here is proposed, not canon. What concretely changed in this story: Saltwhistle got a land signpost at the top of the page ("You are visiting: Saltwhistle and the Tidemarket", come hungry, mind the ducklings); the shops were named (the Seven-Year Pear Raft, the Blue-Awning Biscuit Raft, the Warm Scarf Raft, the Glitter Shell Raft), along with Duckling Jetty and its small sign, Old Deep the big bell, Tilla's Flower Tin, Blue-Lid Plum Jam, warm honey biscuits, glitter shells, tide coins, green up-ribbons and red down-ribbons, and the Folded Post; the dailies were named plainly (Cactus's Dawn Round, the sellers' Morning Waterline); the sour jam note gained a small neighbor errand ("please save me one pear", done at the end with one slice wrapped in a clean leaf); the evening custom got a name, Tie-Up Tea; a "Things in This Story" items box was added (small things people keep, give, and trade); the narrator got warmer and more direct ("Come and meet Cactus", "You know how it is"); the candidates for Noa and Brut were updated with the named rafts, items, dailies, and customs; and the video text cards were updated with the key new names. Beats, payoff, and story shape are unchanged.
+
+## Style correction: no payoff one-liners (Noa, 2026-12-10)
+
+Noa read the plain-style version and caught the ending. His words:
+"The water had moods. The tin did not these kinds of statements scream
+ai generated." He is right. The punchy parallel aphorism is an AI tell,
+and this story ended on one, in big centered text.
+
+Retired by Noa: "The water had moods. The tin did not." Anywhere this
+note quotes that line above as a highlight or says the payoff stays,
+that is now out of date. The line is gone from the page and the video.
+
+The correction pass scrubbed the whole page, not just the ending:
+parallel contrasts, wise-sounding summaries, and poster lines in
+headings, captions, dialogue, the items box, and the development
+footer. Examples: "A small errand is still an errand," "Only the price
+had changed," "Places change. His notebook had not changed with them,"
+the biscuit-and-coin speech, the "I can see the market. I cannot see
+tomorrow" caption, "so nobody wobbled alone," "The truest line in the
+story is the scarf," and "It was one day, watched carefully." Each one
+was replaced with the plain thing that actually happened, or cut.
+
+Noa picked the new ending himself, from three options: "End on
+cactus." The story now ends at home, at night. "That night, Cactus
+opened his notebook. He wrote the date at the top of the page. Then he
+wrote what he had seen, and he wrote it slowly, so it would still be
+true tomorrow." The video was rebuilt with the scrubbed text cards and
+this ending on its final cards, in the same ordinary card size as every
+other card.
+
+The rule now lives in `03 Context/STYLE-NOTES.md` and as a hard rule in
+the character-adventure-exercise skill, which no longer asks for a
+payoff line anywhere. Adventures end with a small clear action or a
+plain fact. The narrator does not underline it.

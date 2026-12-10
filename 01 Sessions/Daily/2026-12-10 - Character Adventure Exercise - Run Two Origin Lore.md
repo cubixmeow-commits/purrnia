@@ -674,3 +674,41 @@ Specs and frame checks in the coordinator's report for this pass.
 
 Not published, committed, or pushed by this pass; the coordinator does
 that. The Cactus adventure and the skill were not touched.
+
+## Style correction: no payoff one-liners (Noa, 2026-12-10)
+
+Noa caught the Cactus story's ending the same day. His words: "The
+water had moods. The tin did not these kinds of statements scream ai
+generated." This story ended on the same trick, so it got the same
+correction pass.
+
+Retired by Noa: "Nobody took the stone. Everybody took a chair."
+Anywhere this note quotes that line above as a highlight, an on-screen
+line, or says the payoff stays, that is now out of date. The line is
+gone from the page and the video, and the scene heading that echoed it
+is now "Finishing the Winter List."
+
+The pass scrubbed the whole page, not just the ending: parallel
+contrasts, wise-sounding summaries, and poster lines in headings,
+captions, dialogue, the items box, and the development footer.
+Examples: "They did not carry him out. They carried him in," "A chair
+you have to earn back is not a chair. It is a debt," "This is how a
+market works. Someone needs a small thing. You go and get it. The
+whole market notices," "Every line had a name beside it. No name was
+at the top," "That was the point," "Nobody gets removed. The table
+moves instead," and "People sat at one long table, and they remembered
+each other." Each one was replaced with the plain thing that actually
+happened, or cut. The chair custom is still in the story; Pell just
+says it the way a person would. "Leave it where it is. If they come on
+Thursday, they can just sit down."
+
+The story now ends today, at the table, with tea and Moon Buns. Mr.
+Meow eats two buns. Mrs. Meow finally eats the Berry Button she saved
+all afternoon, and her paws turn a little bit purple. They stay until
+Blink, Glow, and Old Sleepy come on for the night. The video was
+rebuilt with the scrubbed text cards and this ending.
+
+The rule now lives in `03 Context/STYLE-NOTES.md` and as a hard rule in
+the character-adventure-exercise skill, which no longer asks for a
+payoff line anywhere. Adventures end with a small clear action or a
+plain fact. The narrator does not underline it.
