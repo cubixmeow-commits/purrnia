@@ -44,6 +44,7 @@ Transferred from the Seeds of the Throne vault on 2026-12-02 as methods only; no
 - [`dedupe-idea-bank`](dedupe-idea-bank/SKILL.md): semantic duplicate checks at idea intake, so the same topic in new words dies at entry.
 - [`harvest-peer-media`](harvest-peer-media/SKILL.md): harvest peer posts, metadata, and subtitles for outlier analysis.
 - [`align-narration-timing`](align-narration-timing/SKILL.md): word-level narration timings for karaoke captions and script-match verification.
+- [`character-adventure-exercise`](character-adventure-exercise/SKILL.md): turn a day's real events into one proposed Purrnia adventure that develops a character and tests the world, with a session note, site page, images, video, and an honest review. Built fresh in this vault 2026-12-10, first run the same day (Cactus).
 
 ## Not transferred
 

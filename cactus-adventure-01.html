@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cactus and the Seasick Market - A Purrnia Character Adventure</title>
+  <meta name="description" content="Cactus and the Seasick Market: the first Purrnia character adventure exercise. Cactus, a plush cactus wizard Meori and wizard of the far seeing, is called to a floating market where the water has woken up grey, and a small tin stays steady.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --cream: #faf5ec; --cream-deep: #f3ead8; --warm-orange: #e8944a; --warm-orange-soft: #f0b87a;
+      --moss-green: #7a9b6d; --moss-light: #a8c99b; --sky-soft: #9bbcd4; --sky-light: #c8dde9;
+      --rose-soft: #e4a0a0; --rose-light: #f0c8c8; --earth-brown: #8b6f4e; --text-warm: #5a4332;
+      --text-muted: #9a8574; --card-bg: rgba(255, 252, 245, 0.75); --card-hover: rgba(248, 235, 210, 0.9);
+      --border-soft: rgba(180, 150, 110, 0.15); --wash-accent: rgba(232, 148, 74, 0.12);
+      --ember-amber: #d4883a; --lullaby-indigo: #7b8fb8; --terrace-gold: #c9a832;
+      --canyon-rose: #c48a8a; --tundra-lilac: #a68ab8; --archive-emerald: #6a8a6a;
+      --canopy-pink: #c49ab0; --bazaar-berry: #9a5a6a;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; }
+    body { background:var(--cream); font-family:'DM Sans',sans-serif; color:var(--text-warm); overflow-x:hidden; -webkit-font-smoothing:antialiased; position:relative; width:100%; }
+    @keyframes fadeSlideUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+    .reveal { opacity:0; transform:translateY(30px); transition:opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .nav { position:fixed; top:0; left:0; right:0; z-index:100; padding:16px 32px; display:flex; justify-content:space-between; align-items:center; transition:all .4s ease; }
+    .nav.scrolled { background:rgba(250,245,236,.92); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid var(--border-soft); }
+    .nav-logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .nav-logo-icon { font-size:24px; }
+    .nav-logo-text { font-family:'Caveat',cursive; font-size:26px; font-weight:700; color:var(--text-warm); letter-spacing:-.5px; }
+    .nav-links { display:flex; gap:32px; align-items:center; }
+    .nav-links a { font-size:14px; color:var(--text-muted); text-decoration:none; letter-spacing:.5px; font-weight:500; transition:color .3s; }
+    .nav-links a:hover { color:var(--warm-orange); }
+    .nav-mobile-toggle { display:none; background:none; border:none; cursor:pointer; width:32px; height:32px; position:relative; }
+    .nav-mobile-toggle span { display:block; width:22px; height:2px; background:var(--text-warm); border-radius:2px; position:absolute; left:5px; transition:all .3s ease; }
+    .nav-mobile-toggle span:nth-child(1){top:9px} .nav-mobile-toggle span:nth-child(2){top:15px} .nav-mobile-toggle span:nth-child(3){top:21px}
+    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:150px 24px 30px; position:relative; z-index:1; }
+    .hero-badge { display:inline-block; padding:6px 20px; background:rgba(232,148,74,.1); border-radius:24px; margin-bottom:24px; border:1px solid rgba(232,148,74,.15); animation:fadeSlideUp 1s ease-out both; }
+    .hero-badge span { font-size:13px; color:var(--warm-orange); letter-spacing:2px; text-transform:uppercase; font-weight:500; }
+    .hero h1 { font-family:'Caveat',cursive; font-size:clamp(52px,8vw,96px); font-weight:700; line-height:1.05; color:var(--text-warm); margin-bottom:8px; animation:fadeSlideUp 1s ease-out .15s both; }
+    .hero-subtitle { font-family:'Playfair Display',serif; font-size:clamp(18px,2.5vw,24px); color:var(--text-muted); font-style:italic; font-weight:400; line-height:1.6; max-width:680px; margin-bottom:24px; animation:fadeSlideUp 1s ease-out .3s both; }
+    .hero-glow { position:absolute; width:min(500px,90vw); height:min(500px,90vw); border-radius:50%; background:radial-gradient(circle,rgba(232,148,74,.08) 0%,rgba(122,155,109,.05) 40%,transparent 70%); top:50%; left:50%; transform:translate(-50%,-55%); pointer-events:none; }
+    .kb-note { max-width:620px; margin:28px auto 0; text-align:center; font-size:14.5px; line-height:1.8; color:var(--text-muted); }
+    .kb-note strong { color:var(--text-warm); }
+    .section { padding:80px 24px 100px; position:relative; z-index:1; }
+    .section-label { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted); margin-bottom:12px; text-align:center; }
+    .section-title { font-family:'Caveat',cursive; font-size:clamp(36px,5vw,52px); color:var(--text-warm); font-weight:600; text-align:center; }
+    .section-divider { height:3px; max-width:120px; margin:20px auto 0; background:linear-gradient(90deg,transparent,var(--warm-orange-soft),transparent); border-radius:2px; }
+    .section-desc { font-size:15px; color:var(--text-muted); max-width:540px; margin:24px auto 0; line-height:1.7; text-align:center; }
+    .video-wrap { max-width:880px; margin:36px auto 0; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:28px; padding:14px; box-shadow:0 14px 34px rgba(139,111,78,.14); position:relative; }
+    .video-wrap::after { content:""; position:absolute; inset:9px; border:2px dashed rgba(232,148,74,.5); border-radius:23px; pointer-events:none; }
+    .video-wrap video { width:100%; height:auto; max-height:78vh; object-fit:contain; display:block; border-radius:20px; background:var(--cream-deep); position:relative; z-index:1; }
+    .video-caption { font-family:'Caveat',cursive; font-size:1.35rem; color:var(--text-muted); text-align:center; padding:12px 6px 4px; }
+    .story { padding:30px 24px 20px; position:relative; z-index:1; }
+    .scene { margin:0 auto 84px; }
+    .scene-label { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px; text-align:center; }
+    .scene h2 { font-family:'Caveat',cursive; font-size:clamp(34px,5vw,48px); color:var(--text-warm); font-weight:600; text-align:center; line-height:1.15; }
+    .group-scene { max-width:880px; margin:28px auto 0; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:28px; padding:14px; box-shadow:0 14px 34px rgba(139,111,78,.14); transform:rotate(-0.4deg); position:relative; }
+    .group-scene.tilt-right { transform:rotate(0.4deg); }
+    .group-scene img { width:100%; height:auto; display:block; border-radius:20px; filter:sepia(0.16) saturate(1.06) brightness(1.02); }
+    .group-scene::after { content:""; position:absolute; inset:9px; border:2px dashed rgba(232,148,74,.5); border-radius:23px; pointer-events:none; }
+    .group-scene figcaption { font-family:'Caveat',cursive; font-size:1.35rem; color:var(--text-muted); text-align:center; padding:12px 6px 4px; }
+    .prose { max-width:680px; margin:36px auto 0; font-size:17px; line-height:1.85; color:var(--text-warm); text-align:left; }
+    .prose p { margin-bottom:22px; }
+    .prose p:last-child { margin-bottom:0; }
+    .prose .opener { font-family:'Playfair Display',serif; font-style:italic; font-size:18px; color:var(--earth-brown); }
+    .payoff { max-width:620px; margin:52px auto 0; text-align:center; font-family:'Caveat',cursive; font-size:clamp(32px,5vw,44px); font-weight:600; line-height:1.25; color:var(--warm-orange); }
+    .stitch { max-width:520px; margin:34px auto 0; border-top:2px dashed rgba(180,150,110,.4); }
+    .satchel-list { max-width:680px; margin:40px auto 0; display:flex; flex-direction:column; gap:14px; }
+    .satchel-item { display:flex; gap:16px; align-items:flex-start; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:16px; padding:20px 22px; text-align:left; transition:all .3s ease; }
+    .satchel-item:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(180,130,80,.1); }
+    .satchel-item .s-icon { font-size:26px; line-height:1.2; }
+    .satchel-item h4 { font-family:'Caveat',cursive; font-size:21px; color:var(--text-warm); margin:0 0 4px; }
+    .satchel-item p, .satchel-item li { font-size:13.5px; color:var(--text-muted); line-height:1.65; margin:0; }
+    .satchel-item p + p { margin-top:10px; }
+    .satchel-item ul { padding-left:18px; }
+    .satchel-item li { margin-bottom:8px; }
+    .satchel-item li:last-child { margin-bottom:0; }
+    .back-link-wrap { text-align:center; margin-top:40px; }
+    .back-link { display:inline-flex; align-items:center; gap:8px; padding:12px 28px; background:rgba(232,148,74,.1); color:var(--warm-orange); border-radius:24px; text-decoration:none; font-size:14px; font-weight:600; letter-spacing:.3px; transition:all .3s ease; border:1px solid rgba(232,148,74,.2); }
+    .back-link:hover { background:rgba(232,148,74,.18); transform:translateY(-2px); box-shadow:0 4px 16px rgba(232,148,74,.15); }
+    .footer { padding:40px 24px 32px; text-align:center; position:relative; z-index:1; }
+    .footer-logo { display:flex; justify-content:center; align-items:center; gap:8px; margin-bottom:12px; }
+    .footer-logo span:last-child { font-family:'Caveat',cursive; font-size:20px; color:var(--text-warm); font-weight:600; }
+    .footer p { font-size:12px; color:var(--text-muted); letter-spacing:1px; }
+    .footer .copyright { font-size:11px; margin-top:16px; opacity:.6; }
+    .footer a { color:var(--warm-orange); text-decoration:none; font-weight:600; }
+    .footer a:hover { text-decoration:underline; }
+    @media (max-width:768px) {
+      .nav{padding:12px 16px} .nav-links{display:none} .nav-mobile-toggle{display:block}
+      .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(250,245,236,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:24px;gap:20px;border-bottom:1px solid var(--border-soft)}
+      .hero{padding:110px 20px 20px} .hero h1{font-size:clamp(44px,12vw,72px)}
+      .hero-subtitle{font-size:18px} .hero-badge span{font-size:11px;letter-spacing:1.5px}
+      .section{padding:60px 16px 72px} .section-title{font-size:clamp(32px,8vw,44px)} .section-desc{font-size:14px;padding:0 8px}
+      .story{padding:20px 16px 10px} .scene{margin-bottom:64px}
+      .group-scene,.video-wrap{padding:10px;border-radius:22px} .group-scene figcaption,.video-caption{font-size:1.2rem}
+      .prose{font-size:16.5px;line-height:1.8;margin-top:28px} .prose .opener{font-size:17px}
+      .satchel-item{padding:18px 18px}
+    }
+    @media (max-width:380px) {
+      .hero h1{font-size:40px} .nav-logo-text{font-size:22px}
+    }
+</style>
+</head>
+<body>
+<nav class="nav" id="mainNav">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-icon">🐾</span><span class="nav-logo-text">Cubix Meow</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="adventures.html">Adventures</a>
+    <a href="purrnia.php">World Guide</a>
+    <a href="about.php">Our Story</a>
+    <a href="https://www.facebook.com/cubix.meow.rules" target="_blank" rel="noopener">Follow Us</a>
+  </div>
+  <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-badge"><span>Character Adventures · Exercise One</span></div>
+  <h1>Cactus and the Seasick Market</h1>
+  <p class="hero-subtitle">Cactus, a plush cactus wizard Meori and wizard of the far seeing, is called away from his tea to a market where the water has woken up grey, and one small tin is not worried at all.</p>
+  <p class="kb-note">This is a story exercise, told to learn who Cactus is. Noa and Brut, Purrnia's storytellers, decide what becomes part of Purrnia.</p>
+</header>
+
+<section class="story" aria-label="Watch the adventure">
+  <figure class="video-wrap reveal">
+    <video controls playsinline preload="metadata" poster="cactus-seasick-1.jpg?v=1" src="cactus-seasick.mp4?v=1"></video>
+    <figcaption class="video-caption">The short telling, first. The whole day is below.</figcaption>
+  </figure>
+</section>
+
+<main class="story">
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene One</p><h2>The Note Before Breakfast</h2><div class="section-divider"></div></div>
+    <figure class="group-scene reveal">
+      <img src="cactus-seasick-1.jpg?v=1" width="1600" height="1067" alt="Cactus, a round green plush cactus wizard in a tilted midnight-blue hat with gold stars, at a small table with a steaming kettle as a damp paper bird tangled in red ribbons lands in front of him">
+      <figcaption>Every morning, Cactus checks on breakfast.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">Early morning, in a small round room with a kettle on, a wizard was checking on breakfast.</p>
+      <p>Cactus is a wizard Meori, round and green, prickly only on the outside, and the far seeing is his gift: he can close his eyes and see distant places as they are. Every morning, before his own tea, he looks along the paths his friends' breakfasts travel. Most mornings there is nothing to say. This morning there was a jar of plum jam with a blue lid that had turned sour in the night, so Cactus wrote a small note, folded it into a paper bird, and sent it off before anyone reached for toast.</p>
+      <p>The bird came back an hour later, which paper birds almost never do. It was damp. It was tangled in red ribbons. And under Cactus's own writing, in a wobbly hand, someone had added: please come and look. The water is shouting.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Two</p><h2>A Market That Floats on Feelings</h2><div class="section-divider"></div></div>
+    <figure class="group-scene tilt-right reveal">
+      <img src="cactus-seasick-2.jpg?v=1" width="1600" height="1067" loading="lazy" alt="A floating market of stalls on rafts on grey wobbling water, red ribbons hanging low, one pear stall still flying bright green ribbons, with Cactus arriving in a small reed boat">
+      <figcaption>Yesterday the water celebrated. Today it was seasick.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">Cactus closed his eyes and looked, far away, at the Tidemarket at Saltwhistle, where every stall floats on its own raft and the price of everything is read off the waterline on the stall posts.</p>
+      <p>When the water feels grand, the rafts ride high and prices climb with them. When the water feels sorry for itself, everything sinks a little, scarves and shells and soup alike.</p>
+      <p>Yesterday the great bell in the high tower had rung a new note, deeper than the old one, and the water had risen delighted. Everyone bought glitter shells. Everyone bought scarves they did not need. The ribbons on the stall posts flew green and high all afternoon.</p>
+      <p>This morning the water woke up grey, with a headache. The ribbons hung red and low. Stallholders held their stomachs. A scarf that cost ten coins yesterday cost six today, and it was the same scarf, just as warm. Only one stall still flew green: the pear stall, because the old pear trees up the hill had borne fruit for the first time in seven years, and the pears were real, and ripe, and there.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Three</p><h2>Notes That Had Gone Stale</h2><div class="section-divider"></div></div>
+    <figure class="group-scene reveal">
+      <img src="cactus-seasick-3.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Cactus sitting damp and sheepish in a reed boat among dozens of fluffy yellow ducklings at an old jetty, holding an open notebook and a pencil">
+      <figcaption>His old notes were true once. The river had moved.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">Cactus packed his notebook, because a careful wizard checks his notes.</p>
+      <p>The notebook knew the Tidemarket well. Land at the north jetty, it said, it is the calmest. The great bell only rings in spring. The pear trees are barren; do not buy pears.</p>
+      <p>The north jetty is a duck nursery now. Cactus found this out by landing in it, gently, among forty ducklings who had strong opinions. The bell had plainly rung out of season. And half the market was eating pears.</p>
+      <p>None of the notes had been wrong when he wrote them. That was the trouble. A vision, Cactus thought, sitting damp among the ducklings, is a photograph of a river. It tells the truth about the day it was taken. He took out his pencil, and he did not scold the notebook. He crossed out the old lines, wrote the new ones underneath, and put the date beside every one.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Four</p><h2>Tilla's Tin</h2><div class="section-divider"></div></div>
+    <figure class="group-scene tilt-right reveal">
+      <img src="cactus-seasick-4.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Tilla, a small round plush water vole in a teal knitted scarf, holding up a gold coin beside her garden-painted tin while Cactus listens on her calm, sunlit raft">
+      <figcaption>A biscuit is gone by supper. A kept coin stays.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">One raft in the whole market was not seasick.</p>
+      <p>It belonged to Tilla, a young water vole who mends baskets, and on her counter sat a tin painted with a garden, and a card written that very morning, before the water started shouting.</p>
+      <p>Most coins stay in the tin, the card said. Only buy what you can explain. Never buy because everyone else is running.</p>
+      <p>"I started it today," Tilla said. "So most of my coins were still in the tin when the water went grey. The tin did not mind." She showed him the coin she was proudest of. Every afternoon she used to walk past the blue awning and buy a honey biscuit, and the biscuit was lovely, and gone by supper. Now she walks the same way, smells the same warm smell, and puts the biscuit coin in the tin instead. "A biscuit is gone by supper," she said. "A coin in the tin is still there at breakfast. And it brings friends."</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Five</p><h2>What Cactus Did Not Know</h2><div class="section-divider"></div></div>
+    <figure class="group-scene reveal">
+      <img src="cactus-seasick-5.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Cactus standing on an upturned crate with his notebook closed under one arm, speaking honestly to a crowd of plush stallholders on rafts while Tilla drops a coin into her tin">
+      <figcaption>I can see the market. I cannot see tomorrow.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">By noon the water was wobbling harder, and the whole market came to Cactus, because a wizard of the far seeing must surely be able to look at tomorrow and say what the prices would do.</p>
+      <p>His notebook had a line for this too. Panics at the Tidemarket end by noon, it said. It would have been so easy to read it out in a wise voice. But the line had no date beside it, and Cactus had spent the morning among ducklings learning what undated lines are worth.</p>
+      <p>"I can see the market," he said. "I cannot see tomorrow wearing its clothes. The far seeing shows places as they are. Nobody gets them as they will be." Then he asked every stall to check one true thing. The boats were sound. The scarves were still warm. The sour jam jar had been taken away before breakfast. The pears were ripe. Tilla looked a long time at the glitter shells, half price and shining, and then she read her card, put her biscuit coin in the tin, and bought one pear, because it was ripe, to share.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Six</p><h2>The Water Had Moods</h2><div class="section-divider"></div></div>
+    <figure class="group-scene tilt-right reveal">
+      <img src="cactus-seasick-6.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Evening at the floating market, rafts lashed together under warm lanterns, Cactus writing in his notebook while Tilla shakes her garden-painted tin beside a plate of shared pear slices">
+      <figcaption>The water had moods. The tin did not.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">Evening came, and the water had not been cured of anything.</p>
+      <p>It still wobbled. The red ribbons still hung low, and some of the glitter shells would be a long time finding homes.</p>
+      <p>But the rafts were lashed together now, and there was tea, and Tilla's pear cut into more slices than one pear should reasonably hold. Cactus sat with his notebook open and wrote the day down properly: the jetty, the bell, the pears, the date beside every line, and at the top, in his best handwriting, check the jetty first. Tilla shook her tin once, just to hear it. It rattled one coin heavier than it had that morning.</p>
+    </div>
+    <p class="payoff reveal">The water had moods. The tin did not.</p>
+  </article>
+
+</main>
+
+<section class="section" id="development">
+  <div class="reveal"><p class="section-label">From the Storytellers' Shelf</p><h2 class="section-title">What This Exercise Was For</h2><div class="section-divider"></div><p class="section-desc">A character adventure takes a wobbly real day and converts it into Purrnia, so the storytellers can learn who a character is by watching what they do. This one is a story exercise, not settled story. Noa and Brut decide what becomes part of Purrnia.</p></div>
+  <div class="satchel-list">
+    <div class="satchel-item reveal"><div class="s-icon">🌵</div><div><h4>What it was testing about Cactus</h4><p>What his mornings look like, what the far seeing cannot do, and how he fails in a way that is his. The answers the scenes gave: his gift runs on tending before it runs on wonder, breakfast first. The far seeing shows places as they are, never tomorrow, which makes him a witness, not an oracle. And his failure mode is trusting his own careful notes past their date, then repairing them without shame. He is funniest when dignity and ducklings meet, and most himself when he admits not knowing in front of a crowd that wanted a wise voice.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🌊</div><div><h4>What worked</h4><p>The waterline carries the whole market day on its own, and the scarf that is the same scarf, just as warm, is the day's truest line. The stale-notes beat turned out to be Cactus's spine, not a subplot: it gave him the comedy scene and the choice scene both. The tin and the closing line land because the coin is small and specific. The jam jar callback quietly proves the morning ritual matters.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🧺</div><div><h4>What didn't yet</h4><p>Tilla carries the steadiness while Cactus carries the honesty, so the lead shares his own first adventure. A future run should make Cactus do the hard keeping himself. Who rings the great bell, and why the market obeys the water, is deliberately vague, and one more run at Saltwhistle would need an answer or a better mystery. Price ribbons and waterlines are two visual systems for one idea, and the pictures may tell us which one reads. The market is cured of nothing, which is right, but the tea ending is close to the house ending, so it is worth watching across runs.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">✨</div><div><h4>Candidates flagged for Noa and Brut</h4><p>Proposed only, every one of them, waiting on the storytellers:</p><ul>
+      <li>The Tidemarket at Saltwhistle: stalls on rafts, prices read off the waterline, ribbons green and red, the great bell in the high tower. It has no place on the map yet. The Bramble-Patch Bazaars is the existing market, and this may be a shore of it, a rival, or nothing.</li>
+      <li>Cactus's dawn round: checking on breakfast, folded paper birds carrying small safety notes.</li>
+      <li>The vision notebook, and the saying that came with it: a vision is a photograph of a river. Dates beside every line. Check the jetty first.</li>
+      <li>A proposed limit on the far seeing: places as they are, never as they will be. Offered as a candidate, not settled.</li>
+      <li>Tilla the water vole who mends baskets, her garden-painted tin, and the rule card written before the water starts shouting. Seed tins as a Meori custom, if the storytellers like them.</li>
+      <li>Check one true thing, as a market custom for wobbly days.</li>
+    </ul></div></div>
+  </div>
+  <div class="stitch"></div>
+  <p class="kb-note">Nothing here settles where Cactus lives, what color his Glow is, or what the Purr can and cannot do. It was one day, well watched.</p>
+  <div class="back-link-wrap"><a class="back-link" href="building-purrnia.html">🐾 Back to Building Purrnia</a></div>
+</section>
+
+<footer class="footer">
+  <div class="footer-logo"><span>🐾</span><span>Cubix Meow</span></div>
+  <p>Two cats. One world. Endless wonder.</p>
+  <p class="copyright">The world of Purrnia.<br>Made with love for cats and travel.</br> <a href="building-purrnia.html">Knowledge Base</a> - copyright 2026 Cubix Meow</p>
+</footer>
+
+<script>
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 50); }, { passive: true });
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => { navLinks.classList.toggle('open'); });
+const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

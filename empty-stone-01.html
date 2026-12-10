@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Empty Stone of Bramble-Patch - A Purrnia Character Adventure</title>
+  <meta name="description" content="The Empty Stone of Bramble-Patch: the second Purrnia character adventure exercise. Brappie tells Mr. and Mrs. Meow an old Bramble-Patch tale about one market key, an old badger who would not leave the speaking stone, and why the long table keeps more chairs than people.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --cream: #faf5ec; --cream-deep: #f3ead8; --warm-orange: #e8944a; --warm-orange-soft: #f0b87a;
+      --moss-green: #7a9b6d; --moss-light: #a8c99b; --sky-soft: #9bbcd4; --sky-light: #c8dde9;
+      --rose-soft: #e4a0a0; --rose-light: #f0c8c8; --earth-brown: #8b6f4e; --text-warm: #5a4332;
+      --text-muted: #9a8574; --card-bg: rgba(255, 252, 245, 0.75); --card-hover: rgba(248, 235, 210, 0.9);
+      --border-soft: rgba(180, 150, 110, 0.15); --wash-accent: rgba(232, 148, 74, 0.12);
+      --ember-amber: #d4883a; --lullaby-indigo: #7b8fb8; --terrace-gold: #c9a832;
+      --canyon-rose: #c48a8a; --tundra-lilac: #a68ab8; --archive-emerald: #6a8a6a;
+      --canopy-pink: #c49ab0; --bazaar-berry: #9a5a6a;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; }
+    body { background:var(--cream); font-family:'DM Sans',sans-serif; color:var(--text-warm); overflow-x:hidden; -webkit-font-smoothing:antialiased; position:relative; width:100%; }
+    @keyframes fadeSlideUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+    .reveal { opacity:0; transform:translateY(30px); transition:opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .nav { position:fixed; top:0; left:0; right:0; z-index:100; padding:16px 32px; display:flex; justify-content:space-between; align-items:center; transition:all .4s ease; }
+    .nav.scrolled { background:rgba(250,245,236,.92); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid var(--border-soft); }
+    .nav-logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .nav-logo-icon { font-size:24px; }
+    .nav-logo-text { font-family:'Caveat',cursive; font-size:26px; font-weight:700; color:var(--text-warm); letter-spacing:-.5px; }
+    .nav-links { display:flex; gap:32px; align-items:center; }
+    .nav-links a { font-size:14px; color:var(--text-muted); text-decoration:none; letter-spacing:.5px; font-weight:500; transition:color .3s; }
+    .nav-links a:hover { color:var(--warm-orange); }
+    .nav-mobile-toggle { display:none; background:none; border:none; cursor:pointer; width:32px; height:32px; position:relative; }
+    .nav-mobile-toggle span { display:block; width:22px; height:2px; background:var(--text-warm); border-radius:2px; position:absolute; left:5px; transition:all .3s ease; }
+    .nav-mobile-toggle span:nth-child(1){top:9px} .nav-mobile-toggle span:nth-child(2){top:15px} .nav-mobile-toggle span:nth-child(3){top:21px}
+    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:150px 24px 30px; position:relative; z-index:1; }
+    .hero-badge { display:inline-block; padding:6px 20px; background:rgba(232,148,74,.1); border-radius:24px; margin-bottom:24px; border:1px solid rgba(232,148,74,.15); animation:fadeSlideUp 1s ease-out both; }
+    .hero-badge span { font-size:13px; color:var(--warm-orange); letter-spacing:2px; text-transform:uppercase; font-weight:500; }
+    .hero h1 { font-family:'Caveat',cursive; font-size:clamp(52px,8vw,96px); font-weight:700; line-height:1.05; color:var(--text-warm); margin-bottom:8px; animation:fadeSlideUp 1s ease-out .15s both; }
+    .hero-subtitle { font-family:'Playfair Display',serif; font-size:clamp(18px,2.5vw,24px); color:var(--text-muted); font-style:italic; font-weight:400; line-height:1.6; max-width:680px; margin-bottom:24px; animation:fadeSlideUp 1s ease-out .3s both; }
+    .hero-glow { position:absolute; width:min(500px,90vw); height:min(500px,90vw); border-radius:50%; background:radial-gradient(circle,rgba(232,148,74,.08) 0%,rgba(122,155,109,.05) 40%,transparent 70%); top:50%; left:50%; transform:translate(-50%,-55%); pointer-events:none; }
+    .kb-note { max-width:620px; margin:28px auto 0; text-align:center; font-size:14.5px; line-height:1.8; color:var(--text-muted); }
+    .kb-note strong { color:var(--text-warm); }
+    .section { padding:80px 24px 100px; position:relative; z-index:1; }
+    .section-label { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted); margin-bottom:12px; text-align:center; }
+    .section-title { font-family:'Caveat',cursive; font-size:clamp(36px,5vw,52px); color:var(--text-warm); font-weight:600; text-align:center; }
+    .section-divider { height:3px; max-width:120px; margin:20px auto 0; background:linear-gradient(90deg,transparent,var(--warm-orange-soft),transparent); border-radius:2px; }
+    .section-desc { font-size:15px; color:var(--text-muted); max-width:540px; margin:24px auto 0; line-height:1.7; text-align:center; }
+    .video-wrap { max-width:880px; margin:36px auto 0; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:28px; padding:14px; box-shadow:0 14px 34px rgba(139,111,78,.14); position:relative; }
+    .video-wrap::after { content:""; position:absolute; inset:9px; border:2px dashed rgba(232,148,74,.5); border-radius:23px; pointer-events:none; }
+    .video-wrap video { width:100%; height:auto; max-height:78vh; object-fit:contain; display:block; border-radius:20px; background:var(--cream-deep); position:relative; z-index:1; }
+    .video-caption { font-family:'Caveat',cursive; font-size:1.35rem; color:var(--text-muted); text-align:center; padding:12px 6px 4px; }
+    .story { padding:30px 24px 20px; position:relative; z-index:1; }
+    .scene { margin:0 auto 84px; }
+    .scene-label { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px; text-align:center; }
+    .scene h2 { font-family:'Caveat',cursive; font-size:clamp(34px,5vw,48px); color:var(--text-warm); font-weight:600; text-align:center; line-height:1.15; }
+    .group-scene { max-width:880px; margin:28px auto 0; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:28px; padding:14px; box-shadow:0 14px 34px rgba(139,111,78,.14); transform:rotate(-0.4deg); position:relative; }
+    .group-scene.tilt-right { transform:rotate(0.4deg); }
+    .group-scene img { width:100%; height:auto; display:block; border-radius:20px; filter:sepia(0.16) saturate(1.06) brightness(1.02); }
+    .group-scene::after { content:""; position:absolute; inset:9px; border:2px dashed rgba(232,148,74,.5); border-radius:23px; pointer-events:none; }
+    .group-scene figcaption { font-family:'Caveat',cursive; font-size:1.35rem; color:var(--text-muted); text-align:center; padding:12px 6px 4px; }
+    .prose { max-width:680px; margin:36px auto 0; font-size:17px; line-height:1.85; color:var(--text-warm); text-align:left; }
+    .prose p { margin-bottom:22px; }
+    .prose p:last-child { margin-bottom:0; }
+    .prose .opener { font-family:'Playfair Display',serif; font-style:italic; font-size:18px; color:var(--earth-brown); }
+    .payoff { max-width:620px; margin:52px auto 0; text-align:center; font-family:'Caveat',cursive; font-size:clamp(32px,5vw,44px); font-weight:600; line-height:1.25; color:var(--warm-orange); }
+    .stitch { max-width:520px; margin:34px auto 0; border-top:2px dashed rgba(180,150,110,.4); }
+    .satchel-list { max-width:680px; margin:40px auto 0; display:flex; flex-direction:column; gap:14px; }
+    .satchel-item { display:flex; gap:16px; align-items:flex-start; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:16px; padding:20px 22px; text-align:left; transition:all .3s ease; }
+    .satchel-item:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(180,130,80,.1); }
+    .satchel-item .s-icon { font-size:26px; line-height:1.2; }
+    .satchel-item h4 { font-family:'Caveat',cursive; font-size:21px; color:var(--text-warm); margin:0 0 4px; }
+    .satchel-item p, .satchel-item li { font-size:13.5px; color:var(--text-muted); line-height:1.65; margin:0; }
+    .satchel-item p + p { margin-top:10px; }
+    .satchel-item ul { padding-left:18px; }
+    .satchel-item li { margin-bottom:8px; }
+    .satchel-item li:last-child { margin-bottom:0; }
+    .back-link-wrap { text-align:center; margin-top:40px; }
+    .back-link { display:inline-flex; align-items:center; gap:8px; padding:12px 28px; background:rgba(232,148,74,.1); color:var(--warm-orange); border-radius:24px; text-decoration:none; font-size:14px; font-weight:600; letter-spacing:.3px; transition:all .3s ease; border:1px solid rgba(232,148,74,.2); }
+    .back-link:hover { background:rgba(232,148,74,.18); transform:translateY(-2px); box-shadow:0 4px 16px rgba(232,148,74,.15); }
+    .footer { padding:40px 24px 32px; text-align:center; position:relative; z-index:1; }
+    .footer-logo { display:flex; justify-content:center; align-items:center; gap:8px; margin-bottom:12px; }
+    .footer-logo span:last-child { font-family:'Caveat',cursive; font-size:20px; color:var(--text-warm); font-weight:600; }
+    .footer p { font-size:12px; color:var(--text-muted); letter-spacing:1px; }
+    .footer .copyright { font-size:11px; margin-top:16px; opacity:.6; }
+    .footer a { color:var(--warm-orange); text-decoration:none; font-weight:600; }
+    .footer a:hover { text-decoration:underline; }
+    @media (max-width:768px) {
+      .nav{padding:12px 16px} .nav-links{display:none} .nav-mobile-toggle{display:block}
+      .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(250,245,236,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:24px;gap:20px;border-bottom:1px solid var(--border-soft)}
+      .hero{padding:110px 20px 20px} .hero h1{font-size:clamp(44px,12vw,72px)}
+      .hero-subtitle{font-size:18px} .hero-badge span{font-size:11px;letter-spacing:1.5px}
+      .section{padding:60px 16px 72px} .section-title{font-size:clamp(32px,8vw,44px)} .section-desc{font-size:14px;padding:0 8px}
+      .story{padding:20px 16px 10px} .scene{margin-bottom:64px}
+      .group-scene,.video-wrap{padding:10px;border-radius:22px} .group-scene figcaption,.video-caption{font-size:1.2rem}
+      .prose{font-size:16.5px;line-height:1.8;margin-top:28px} .prose .opener{font-size:17px}
+      .satchel-item{padding:18px 18px}
+    }
+    @media (max-width:380px) {
+      .hero h1{font-size:40px} .nav-logo-text{font-size:22px}
+    }
+</style>
+</head>
+<body>
+<nav class="nav" id="mainNav">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-icon">🐾</span><span class="nav-logo-text">Cubix Meow</span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="adventures.html">Adventures</a>
+    <a href="purrnia.php">World Guide</a>
+    <a href="about.php">Our Story</a>
+    <a href="https://www.facebook.com/cubix.meow.rules" target="_blank" rel="noopener">Follow Us</a>
+  </div>
+  <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-badge"><span>Character Adventures · Exercise Two</span></div>
+  <h1>The Empty Stone of Bramble-Patch</h1>
+  <p class="hero-subtitle">Brappie tells Mr. and Mrs. Meow why the long table at Bramble-Patch has more chairs than people, and why nobody sits at its head, because it does not have one.</p>
+  <p class="kb-note">This is an old Bramble-Patch tale, told here as a story exercise. It is proposed, not settled. Noa and Brut, Purrnia's storytellers, decide what becomes part of Purrnia.</p>
+</header>
+
+<section class="story" aria-label="Watch the adventure">
+  <figure class="video-wrap reveal">
+    <video controls playsinline preload="metadata" poster="empty-stone-1.jpg?v=1" src="empty-stone.mp4?v=1"></video>
+    <figcaption class="video-caption">The short telling, first. The whole tale is below.</figcaption>
+  </figure>
+</section>
+
+<main class="story">
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene One</p><h2>A Chair for Nobody</h2><div class="section-divider"></div></div>
+    <figure class="group-scene reveal">
+      <img src="empty-stone-1.jpg?v=1" width="1600" height="1067" alt="Brappie, a round river bara in a striped woven scarf, proudly showing Mr. Meow and Mrs. Meow the long table under the oldest bramble arch, with more chairs than people and a flat grey stone holding one big brass key at its center">
+      <figcaption>The best chair is kept for whoever is not ready yet.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">Late afternoon, under the brambles of Bramble-Patch, two travelers were being introduced to everyone.</p>
+      <p>Brappie is a river bara in a striped woven scarf, and she knows every name in the Bazaars, so Mr. Meow, an orange and white tabby with a small brown leather backpack, and Mrs. Meow, a calico with a pink flower behind her ear, had shaken paws with the berry pickers, the basket weavers, the river carriers, the night bakers, and one very small pruner who was mostly hat. Then Brappie brought them to the middle of the lanes, where a long table stood under the oldest bramble arch, set with more chairs than there were people to sit in them.</p>
+      <p>In the middle of the table, where a centerpiece should be, there was a flat grey stone, worn smooth, with one big brass key lying on it. Nobody sat at the head of the table, because the table did not have one.</p>
+      <p>&quot;Who is the empty chair for?&quot; Mr. Meow asked, pointing at the best chair, the one with the cushion.</p>
+      <p>&quot;Whoever is not ready yet,&quot; Brappie said. &quot;Sit down. It is a long story, and it starts with a speech that would not end.&quot;</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Two</p><h2>Forty Winters of One Key</h2><div class="section-divider"></div></div>
+    <figure class="group-scene tilt-right reveal">
+      <img src="empty-stone-2.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Long ago at the bramble market, Bennel, an old grey badger in spectacles and a moss green cardigan, laying the one big brass market key on the speaking stone while the lane groups stand apart with their bowls of pebbles, nobody reaching for it">
+      <figcaption>Forty winters, one key, and nobody ready to carry it.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">Long ago, before the table, there was only the stone, and one key, and Bennel.</p>
+      <p>Bennel was a grey badger with spectacles and a moss green cardigan, and for forty winters he was the one who carried the market key. He opened the lanes before dawn. He knew which roof leaked, whose ladder was sound, how much lamp oil the long nights took, and which family quietly needed an extra sack of flour and would never say so. When two lanes quarreled, and lanes do, everyone went and stood by the stone and Bennel settled it, and mostly it stayed settled.</p>
+      <p>But forty winters is a long time to be the only one who knows where everything is. Bennel&#x27;s paws had gone stiff. The lanes had grown used to letting one badger remember for all of them, and used to grumbling about him while he did it. So one autumn morning Bennel laid the key on the stone himself, and said the Bazaars should choose who carried it next.</p>
+      <p>Every stall put one pebble in one bowl. Berry Lane, the biggest lane, got the most pebbles, and it was not nearly half. The weavers would not join them, because of the corner pitch. The river carriers would not join anyone who had ever been late with a boat. The pruners and the nest minders had not agreed about a bramble cane in living memory. By evening the key was still on the stone, the ladders had stopped being shared, and nobody in Bramble-Patch could gather enough neighbors to run the place.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Three</p><h2>The One Who Walked the Lanterns</h2><div class="section-divider"></div></div>
+    <figure class="group-scene reveal">
+      <img src="empty-stone-3.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Pell, a small river otter in an indigo hooded cloak, holding a lit lantern on a little wooden bridge at night and knocking gently at a bakery stall door, with the Lantern Posts glowing through the dark bramble lanes behind her">
+      <figcaption>She had no old quarrels. She had a lantern, and she knocked.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">The one who finally did something was almost a stranger.</p>
+      <p>Pell was a river otter who had come to Bramble-Patch only two seasons before, and her work was walking the Lantern Posts at night: trimming wicks, checking the little bridges, seeing travelers home through the dark lanes. She knew the Bazaars the way night workers know a place. She knew which baker cried over a broken oven door at three in the morning, and which carrier sang to his boat, and she had no old quarrels at all, because she had not been there long enough to collect any.</p>
+      <p>So Pell did the only thing she knew how to do. She walked her round, and she knocked. She told the night bakers the carriers could float flour in before the frost if someone asked them properly. She told the pruners the nest minders knew exactly which canes were empty, and told the nest minders the pruners were the reason the old arch had not fallen down. She asked nobody to give up their lane. She asked them to tend one list together: the Winter List, the lamp oil and flour and thatch and bridge planks the whole market needed before the cold.</p>
+      <p>It nearly fell apart twice. The weavers promised their ribbons on Tuesday and took them back on Wednesday, because Berry Lane had offered them the corner pitch at last. Two stalls slipped away in the night and would not meet anyone&#x27;s eyes at breakfast. Pell trimmed the lanterns, and knocked on the next door.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Four</p><h2>More Cups Upside Down</h2><div class="section-divider"></div></div>
+    <figure class="group-scene tilt-right reveal">
+      <img src="empty-stone-4.jpg?v=1" width="1600" height="1067" loading="lazy" alt="The stallholders gathered around the flat grey stone at dusk, the stone covered with little acorn cups standing right side up, lying on their sides, and upside down around the big brass key, while Pell speaks plainly beside it">
+      <figcaption>Twenty-four yes, eighteen no, and nineteen not ready.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">On the ninth day before the first frost, everyone came to the stone to count.</p>
+      <p>Pell&#x27;s plan was not a new key carrier. It was a table. Every lane would send one neighbor, the key would lie in the middle where everyone could see it, and the table would have until the first frost to agree the Winter List, all of it, the oil and the flour and the thatch and the planks. If the list was not agreed by the frost, the table would be taken apart, the key would go back on the stone, and the choosing would start over in the cold, with the stalls unready and everyone knowing it.</p>
+      <p>Each stall set one acorn cup on the stone. Right side up meant yes. On its side meant no. Upside down meant I am not ready to say.</p>
+      <p>Twenty-four cups stood right side up. Eighteen lay on their sides. Nineteen were upside down, which is a great many neighbors not ready to say. It was not a majority. It was barely a beginning. Berry Lane said so, loudly, and they were not wrong.</p>
+      <p>&quot;It is enough to start,&quot; Pell said, &quot;if the chairs stay out for everyone else. We have had years of being right at each other. I would like to try one season of mending.&quot;</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Five</p><h2>You Will Have to Carry Me Off</h2><div class="section-divider"></div></div>
+    <figure class="group-scene reveal">
+      <img src="empty-stone-5.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Bennel sitting firmly in a cushioned wooden chair, paws gripping the arms and trying not to look pleased, as bakers, carriers, pruners, and berry pickers carry him together toward the long table, with Pell walking ahead holding the Winter List">
+      <figcaption>You will have to carry me off, he said. So they carried him in.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">First, though, the old key had to be handed over properly, and Bennel was given one lamp of oil to say his goodbye from the stone.</p>
+      <p>The lamp burned down. Bennel kept talking.</p>
+      <p>He talked about the winter the river froze and the carriers walked the flour in on their backs. He talked about the roof over the seed store, which leaks in the third corner, not the second, whatever anyone tells you. He talked about the ladder with the lying rung, and the family at the end of Berry Lane who need the extra sack and will never say so, and the arch cane that must not be pruned until the wrens have gone. Someone refilled the lamp. Someone else, gently, said it was time to wrap up.</p>
+      <p>Bennel looked down at the whole market, and his spectacles had fogged, and he sat down on the stone, on purpose, like a sack of flour settling.</p>
+      <p>&quot;You will have to carry me off,&quot; he said.</p>
+      <p>There were no guards in Bramble-Patch. There had never been any. The lanes all started talking at once, which is what chaos sounds like in a market, and two weavers and a carrier were arguing about whose job carrying was when Pell did something nobody expected. She sat down on the ground, took out the Winter List, which was mostly empty, and started writing down everything Bennel said.</p>
+      <p>The seed store roof, third corner. The ladder. The extra sack. The wrens. One by one the lanes went quiet, because one by one, each of them heard their own name in the old badger&#x27;s memory. He was not holding on to the key. He was afraid that if he stopped talking, everything he knew would stop with him.</p>
+      <p>When he finally ran out of things, near midnight, Pell said, &quot;All right, then. We will carry you.&quot; And the bakers and the carriers and the pruners and two berry pickers lifted Bennel, chair and all, cushion and all, and carried him not out of the market, but to the new long table, and set him down in the middle of one long side, where he could see everyone and everyone could see him. Bennel held on to the chair arms the whole way, trying very hard not to look pleased.</p>
+    </div>
+  </article>
+
+  <article class="scene">
+    <div class="reveal"><p class="scene-label">Scene Six</p><h2>Everybody Took a Chair</h2><div class="section-divider"></div></div>
+    <figure class="group-scene tilt-right reveal">
+      <img src="empty-stone-6.jpg?v=1" width="1600" height="1067" loading="lazy" alt="Golden late light under the great bramble arch, the long table full of neighbors from every lane sharing supper around the empty stone and its key, as Brappie pulls out two chairs for Mr. Meow and Mrs. Meow and a few places stay kept for whoever is not ready yet">
+      <figcaption>Nobody took the stone. Everybody took a chair.</figcaption>
+    </figure>
+    <div class="prose reveal">
+      <p class="opener">The table had nine days, and a list that was no longer empty.</p>
+      <p>It was not smooth. Berry Lane sent nobody for three days, and their chair stayed out, and their share of supper stayed covered at their place, because Pell said a chair you have to earn back is not a chair, it is a debt. The weavers came back on the fourth day and did not apologize, and nobody made them, and their baskets turned out to be exactly what the seed store needed. The upside down cups came right side up one at a time, mostly after supper, mostly without speeches. Bennel sat in the middle of the long side and remembered things when asked, and learned, slowly, to let other people remember things too.</p>
+      <p>On the morning of the first frost, the Winter List was agreed, all of it, the oil and the flour and the thatch and the planks, with names beside every line and no name at the top. The key stayed where it lay, in the middle of the table, on the old stone they had built the table around. Whoever opened the lanes in the morning took it, and brought it back.</p>
+      <p>&quot;And that,&quot; Brappie said, in the late light, &quot;is why the stone is in the table, and why we keep more chairs than people.&quot; She pulled out two more chairs, one for a tabby with a backpack and one for a calico with a flower behind her ear, and Mr. Meow sat down very carefully, as if the chair might be somebody&#x27;s.</p>
+      <p>It was. That was the point. Nobody took the stone. Everybody took a chair.</p>
+    </div>
+    <p class="payoff reveal">Nobody took the stone. Everybody took a chair.</p>
+  </article>
+
+</main>
+
+<section class="section" id="development">
+  <div class="reveal"><p class="section-label">From the Storytellers' Shelf</p><h2 class="section-title">What This Exercise Was For</h2><div class="section-divider"></div><p class="section-desc">A character adventure is a story exercise, a way for the storytellers to learn who the Meori are and how a place in Purrnia might have learned its customs, by watching a tale get told. This one is proposed, not settled story. Noa and Brut decide what becomes part of Purrnia.</p></div>
+  <div class="satchel-list">
+    <div class="satchel-item reveal"><div class="s-icon">🪨</div><div><h4>What it was testing</h4><p>Whether an old tale can carry real disagreement, a narrow count, and a deadline at Purrnia's scale without making anyone a villain; whether a place with no rulers can be shown as a learned custom with a cost, instead of a claim on a page; and what Brappie is like as a teller, since the first exercise gave Cactus the weather and the cast should rotate. The answers the scenes gave: the machinery fits because a market already has lanes, a key, and a stores list. The custom lands when it is furniture, a stone in a table and chairs kept out, rather than a rule. And Brappie tells a story the way she works a market, by introductions first and a chair pulled out at the end. The long speech turned out to be the heart rather than the comedy break: the problem of a place with no guards, when someone simply will not move, is what brings the custom into being. Nobody is removed. The table moves.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🪑</div><div><h4>What worked</h4><p>Bennel's long speech being the Winter List itself, so the funniest scene is also the one that answers the deadline, and the old one is sympathetic for a concrete reason, the fear that what he knows stops with him, not by adjective. The acorn cups make the count visible in one picture, and nineteen neighbors not ready to say is the tale's truest number. "A chair you have to earn back is not a chair, it is a debt" gives the not-ready a custom instead of a scolding. The ending keeps its distance from the first exercise, too: supper is present, but the payoff is furniture, and the last action is sitting down carefully.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">🏮</div><div><h4>What didn't yet</h4><p>Pell risks reading as a perfect newcomer. She knocks, she writes, she is right every time, and a future tale should give her a failure that is hers, perhaps the night worker's habit of deciding things while everyone else is asleep. The weavers' return without apology is warm but easy, and Berry Lane never gets a scene from inside, so the largest lane is the closest thing to a foil and could flatten in other hands. Nine days and sixty-one cups are invented specifics that a later telling may want to keep or quietly drop. Brappie frames the tale but does not act in it; the test showed her voice, not her weather. And the tale leans on the Bazaars being the home of Friend Making, which the storytellers have not settled.</p></div></div>
+    <div class="satchel-item reveal"><div class="s-icon">✨</div><div><h4>Candidates flagged for Noa and Brut</h4><p>Proposed only, every one of them, the region pairing and the customs alike, waiting on the storytellers:</p><ul>
+      <li>The Empty Stone and the long table built around it at Bramble-Patch: the key lies in the middle where everyone can see it, whoever opens the lanes takes it and brings it back, and the table has no head.</li>
+      <li>More chairs than people, always: a place set and supper kept covered for every lane or neighbor not ready yet, and the saying that a chair you have to earn back is a debt, not a chair.</li>
+      <li>The carrying in: when someone's long work ends, they are carried, chair and all, to the table, not out of the market, and everything they know is written down first, however long it takes.</li>
+      <li>Acorn cups as how the Bazaars count: right side up, on its side, upside down for not ready to say, with the upside down cups counted out loud and respected.</li>
+      <li>The Winter List: one agreed list of oil, flour, thatch, and planks, names beside every line and no name at the top, settled before the first frost.</li>
+      <li>Bennel the grey badger and Pell the lantern-walking otter as figures in the Bazaars' remembered past, and the lanes themselves: Berry Lane, the weavers, the river carriers, the night bakers, the pruners, and the nest minders.</li>
+      <li>One lamp of oil as the measure of a goodbye speech, and the custom that if the speech runs past it, you start writing.</li>
+      <li>The pairing itself: this tale sets the Bramble-Patch Bazaars beside Friend Making, the pairing the Building Purrnia page currently shows. That is a candidate, not a ruling, and Hearthstone Commons could yet turn out to be this tale's home instead.</li>
+    </ul></div></div>
+  </div>
+  <div class="stitch"></div>
+  <p class="kb-note">Nothing here settles which region belongs with which way of living, what color any Glow is, or what the Purr can and cannot do. No magic solves anything in this tale. It was one long table, well remembered.</p>
+  <div class="back-link-wrap"><a class="back-link" href="building-purrnia.html">🐾 Back to Building Purrnia</a> <a class="back-link" href="cactus-adventure-01.html">🌵 Exercise One: Cactus and the Seasick Market</a></div>
+</section>
+
+<footer class="footer">
+  <div class="footer-logo"><span>🐾</span><span>Cubix Meow</span></div>
+  <p>Two cats. One world. Endless wonder.</p>
+  <p class="copyright">The world of Purrnia.<br>Made with love for cats and travel.</br> <a href="building-purrnia.html">Knowledge Base</a> - copyright 2026 Cubix Meow</p>
+</footer>
+
+<script>
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 50); }, { passive: true });
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => { navLinks.classList.toggle('open'); });
+const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
