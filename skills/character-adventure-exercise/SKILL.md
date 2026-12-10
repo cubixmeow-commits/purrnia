@@ -282,6 +282,13 @@ characters do not serve a schedule.
   one signature item) held across every scene. Visually check every
   final scene for plush consistency before it ships; if in doubt,
   regenerate.
+- **Adventure pages ship as PHP** (Noa, 2026-12-10). Mobile browsers
+  cache plain HTML hard, so every adventure page gets a no-cache PHP
+  wrapper beside the HTML (same name, `.php`, no-store headers,
+  streams the current HTML from disk, modeled on
+  `watermelonmowmoney/dashboard.php`). The `.php` link is the one
+  linked from Building Purrnia and shared; add both files to both
+  deployer allowlists.
 - Defer to the authors' explicit request, root `AGENTS.md`, and
   `taste.md` whenever this skill and they disagree.
 
