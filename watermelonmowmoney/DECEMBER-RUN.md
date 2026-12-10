@@ -36,3 +36,15 @@ One short exchange a day: what the account holds, what the rules say today, one 
 ## After Dec 30
 
 The strategy that survives this run becomes the three to four month season's system: same gates, same journal, size decided from the record, per the doctrine: plan, test small, get it stable, then scale.
+
+## Paycheck funding, from January 2027 (Noa, 2026-12-10)
+
+Noa's call, the morning the build-out completed: the strategy is fun, so scale it a little at every paycheck until the next raise makes TSP affordable again. Size picked the same morning: **$20 a paycheck, starting January**.
+
+- **December stays clean.** The December Run finishes at its $61.96 stake through Dec 30, so the first read is never muddied by deposits.
+- **Rhythm:** paychecks land biweekly on Tuesdays (Dec 1, 15, 29, then Jan 12). First contribution paycheck: **Tuesday, January 12, 2027**. A reminder fires on paycheck mornings; Noa deposits the $20 into the MCP account himself, and Muse deploys it once it has landed and settled.
+- **Each $20 is labeled 50/30/20 on arrival:** $10 core buys VOO right away; $6 picks cash waits for a clean dip or a drift qualifier; $4 high-risk cash waits for Test 7 to turn on or a written test to call for it. Cash waiting on a rule is the system working, not money idle.
+- **Contributions are tracked separately from returns.** Deposits never count as performance; the journal and dashboard always show total contributed next to account value, and the bankroll gate's net-deposits figure moves with each contribution.
+- **Scheduled contributions are the only household money that ever goes in.** No extra deposits after losses, no discretionary top-ups because something looks good. Loss-chasing refills stay banned; the floor and the daily loss cap still bind every order.
+- **The honest flag, recorded:** $20 a paycheck is almost exactly 1 percent TSP, and TSP matches the first 3 percent dollar for dollar, so TSP is the stronger wealth move. Noa's answer, 2026-12-10: the learning is worth more than the TSP right now, and he wants **5 percent TSP again, the full match, when he can afford it**. When the NPMHU arbitration award or the next raise lands, the TSP match gets first claim on the new money and this account gets what is comfortably left; the contribution size is revisited then, with the real numbers.
+- **Constitution:** `rules.json` is human-owned and still says household money never refills the stake. The amendment (a scheduled-contributions field, loss refills still banned) is drafted for Noa's hand or his explicit say-so, and it lands before the first January contribution deploys.
