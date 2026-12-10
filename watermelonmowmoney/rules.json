@@ -37,7 +37,16 @@
   },
   "stake_usd": {
     "value": 61.96,
-    "why": "The season bankroll. This is tuition money, and it is the whole stake. Household money never refills it. Set at $60 by Noa on 2026-12-08 for the December run, then confirmed exact the same evening from his Robinhood portfolio overview: $61.96 (see DECEMBER-RUN.md)."
+    "why": "The season bankroll. This is tuition money. Set at $60 by Noa on 2026-12-08 for the December run, then confirmed exact the same evening from his Robinhood portfolio overview: $61.96 (see DECEMBER-RUN.md). Amended 2026-12-10 by Noa's explicit say-so: household money may go in only as contributions under the contributions rule below, never as a refill after losses. December 2026 stays clean at this stake through Dec 30."
+  },
+  "contributions": {
+    "value": {
+      "scheduled_per_paycheck_usd": 20,
+      "scheduled_start": "2027-01-12",
+      "treat_swaps_allowed": true,
+      "loss_refills_allowed": false
+    },
+    "why": "Added 2026-12-10 by Noa's explicit say-so, the morning the December build-out completed. Scheduled: $20 every paycheck from Tuesday, January 12, 2027, labeled 50/30/20 on arrival, deployed only when the rules fire. Treat swaps: small extra deposits of money that would have been spent on treats anyway, in Noa's words 'a little at different points when I have a few extra dollars, instead of treats or whatever.' A treat swap is allowed only because the money was going to be spent; never because the account is down, never because a trade looks good, and never sized like anything but a treat. Loss-chasing refills and discretionary top-ups stay banned. Every contribution is tracked separately from returns, so deposits can never disguise performance. When the NPMHU arbitration award or the next raise lands, TSP goes back to 5 percent first and this contribution is revisited with the real numbers."
   },
   "sweep": {
     "value": {
