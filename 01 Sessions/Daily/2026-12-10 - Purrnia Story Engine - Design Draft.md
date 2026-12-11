@@ -268,3 +268,16 @@ build in January.
   Style grows later, on purpose.
 - It does not hide its work. Every stage writes its note down, so the
   authors can see where a story came from and where it went wrong.
+
+## Decisions, 2026-12-10 evening (Noa)
+
+- **A mix of both seed sources.** Real life events keep translating
+  into Purrnia, and the world also grows stories from itself. The mix
+  gets worked out as we go. Noa's words: "we will use the real life
+  events to build out Purrnia as we go."
+- **The cast comes from a picture.** Noa is sending a picture of about
+  fifteen plushies. Those plushies will be the characters we build.
+  Each one gets built out one at a time through the engine: character
+  analysis first, then stories, with real days supplying the events.
+  Character descriptions say what each one is; no forced traits, no
+  role titles. The authors name and rule on every character.
