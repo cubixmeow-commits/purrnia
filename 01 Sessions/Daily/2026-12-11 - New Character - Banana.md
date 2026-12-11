@@ -37,12 +37,13 @@ same style as `cactus.jpg`. Banana is on the development page
 ## What is established
 
 - The name is Banana.
+- Banana is a girl, she and her. Noa, same day: "The pink cheeks,
+  banana is a girl."
 - Banana was found in a spider monkey domain.
 - Banana was brought into the Purrnia family.
 - The backstory gets built later, by the authors.
 
-That is all. No traits have been assigned, and no role title. Pronouns
-have not been stated, so this note uses Banana's name.
+That is all. No traits have been assigned, and no role title.
 
 ## Identity reference
 
@@ -67,10 +68,9 @@ folded down with one flap in front, two round yellow feet, no arms.
   and who the spider monkeys are is for Noa and Brut to decide. It may
   be a land of its own or a corner of a land we already know. Nothing
   here settles it.
-- Who found Banana, and how Banana was brought home.
+- Who found Banana, and how she was brought home.
 - Where Banana lives now, and with whom.
-- Banana's daily ritual, neighbors, and what Banana does.
-- Pronouns, if the authors want to state them.
-- Whether Banana has a Glow, and its color.
+- Her daily ritual, her neighbors, and what she does.
+- Whether she has a Glow, and its color.
 - Promotion to `02 Story/Cast.md` once the sketch settles, the same
   open question Cactus carries.
