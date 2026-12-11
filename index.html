@@ -39,7 +39,8 @@
     .caretaker.peanut img { object-position:center 22%; }
     .caretaker h3 { font-family:'Playfair Display',serif; font-size:1.55rem; font-weight:600; margin-top:18px; }
     .caretaker .role { font-family:'Caveat',cursive; font-size:1.25rem; color:var(--warm-orange); margin-top:2px; }
-    .character-card { max-width:400px; margin:34px auto 0; }
+    .new-faces { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap:26px; max-width:980px; margin:34px auto 0; align-items:stretch; }
+    .character-card { width:100%; }
     .cast { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:20px; margin:34px auto 0; }
     .member { background:var(--card-bg); border:1px solid var(--border-soft); border-radius:20px; padding:24px 20px 20px; text-align:center; box-shadow:0 8px 24px rgba(139, 111, 78, 0.07); }
     .member img { width:132px; height:132px; border-radius:50%; object-fit:cover; border:3px solid var(--cream-deep); box-shadow:0 5px 14px rgba(139, 111, 78, 0.16); background:#fff; }
@@ -104,8 +105,9 @@
     </section>
 
     <section>
-      <h2>A New Face in Purrnia</h2>
+      <h2>New Faces in Purrnia</h2>
       <div class="section-sub">the world is still growing</div>
+      <div class="new-faces">
       <div class="caretaker character-card">
         <img src="cactus.jpg?v=3" alt="Cactus, a round green plush cactus wizard in a starry midnight-blue hat">
         <h3>Cactus</h3>
@@ -115,6 +117,15 @@
           his Glow slips out of his sleeping body and travels, visiting friends in their dreams, always by
           invitation, and home again by morning with the news. He is the first in Purrnia learning to use
           the gift on purpose, and he is learning it carefully.</p>
+      </div>
+      <div class="caretaker character-card">
+        <img src="banana.jpg?v=1" alt="Banana, a small banana plushie with pink cheeks, a short brown stem, and two round yellow feet">
+        <h3>Banana</h3>
+        <div class="role">new to the family</div>
+        <p>Banana is a small banana plushie with pink cheeks, a short brown stem, and two round yellow
+          feet. Her yellow peel folds down in front like a blanket. She was found in a spider monkey
+          domain and brought home to the Purrnia family. We are still getting to know her.</p>
+      </div>
       </div>
     </section>
 

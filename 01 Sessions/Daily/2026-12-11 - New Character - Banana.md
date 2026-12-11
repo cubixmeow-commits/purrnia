@@ -74,3 +74,14 @@ folded down with one flap in front, two round yellow feet, no arms.
 - Whether she has a Glow, and its color.
 - Promotion to `02 Story/Cast.md` once the sketch settles, the same
   open question Cactus carries.
+
+## The character home
+
+2026-12-11, Noa: "No, the other page with cactus, that's the page I
+want to add the characters and build from."
+
+The landing page character section (`index.html`, https://iainreid.dev/purrnia)
+is the character home going forward. Banana now stands there beside
+Cactus, and each future plushie gets added there as they arrive. The
+section is a wrapping card grid, so new characters join by adding one
+card, with no layout work needed as the cast grows.
