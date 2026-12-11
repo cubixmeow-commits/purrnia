@@ -26,14 +26,29 @@ Rules for every entry:
 - Every plushie gets one consistent reference crop, used for all later
   art of that character, the same discipline as the face-gate rule.
 
-## Plushie 1
+## Plushie 1: Banana
 
-- Reference crop: (filename, to fill in)
-- What the photo shows:
-- Distinguishing feature:
-- Name: (authors only)
-- Home land: (authors only)
-- Daily ritual: (authors only)
+Filled in 2026-12-11 from three photos Noa sent (front, side, and
+three-quarter). Full character note:
+`01 Sessions/Daily/2026-12-11 - New Character - Banana.md`.
+
+- Reference crop: no crop in this repo. The original photos show a
+  private room and a manufacturer tag, so they stay private at
+  `~/workspace/user/files/` (exact paths in the character note). The
+  public portrait made from them is `banana.jpg` at the repo root.
+- What the photo shows: a small soft banana plush, palm-sized. A creamy
+  white peeled banana top with a face: round black bead eyes, a small
+  stitched smile, and round pink embroidered cheeks. One short brown
+  stem on top. A bright yellow peel folded down around the lower body
+  like a blanket, with one peel flap in front. Two round yellow stuffed
+  feet sticking out at the bottom. No arms. A sitting shape.
+- Distinguishing feature: the yellow peel folded down in front, and no
+  arms at all.
+- Name: Banana (Noa, 2026-12-11).
+- Home land: open. Banana was found in a spider monkey domain and
+  brought into the Purrnia family. Where Banana lives now is for the
+  authors.
+- Daily ritual: (authors only, still blank)
 
 ## Plushie 2
 

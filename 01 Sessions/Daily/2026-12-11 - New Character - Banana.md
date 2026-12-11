@@ -1,0 +1,76 @@
+---
+type: session
+status: working
+date: 2026-12-11
+---
+
+# New Character: Banana
+
+Date: 2026-12-11. Source: Noa, sending three photos of the real plushie
+and creating the character directly. Status: **working** (author-created,
+initial sketch; not yet compiled into `02 Story/Cast.md`, the same way
+Cactus is recorded).
+
+Noa's words: "First plushie to add to the character list and development
+page, with cactus, banana, banana was found in a spider monkey domain
+and brought into the purrnia family, we can build out the backstory
+later."
+
+Banana is the first of the real plushie cast, slot one in the plushie
+cast catalog (`2026-12-10 - Plushie Cast Catalog - Template.md`). The
+catalog was built for a picture of about fifteen plushies. Banana came
+first, in three photos of Banana alone.
+
+## The character
+
+**Banana** is a small banana plushie. Banana has a creamy white peeled
+top with a face: round black bead eyes, a small stitched smile, and
+round pink embroidered cheeks. There is one short brown stem on top.
+Banana's bright yellow peel folds down around the lower body like a
+blanket, with one peel flap in front. Two round yellow stuffed feet
+stick out at the bottom. Banana has no arms. Banana sits.
+
+Portrait: `banana.jpg` at the repo root, made from Noa's photos in the
+same style as `cactus.jpg`. Banana is on the development page
+(Building Purrnia, the Whole Household) next to Cactus.
+
+## What is established
+
+- The name is Banana.
+- Banana was found in a spider monkey domain.
+- Banana was brought into the Purrnia family.
+- The backstory gets built later, by the authors.
+
+That is all. No traits have been assigned, and no role title. Pronouns
+have not been stated, so this note uses Banana's name.
+
+## Identity reference
+
+Noa's three original photos are the identity reference for all later
+art of Banana. They show a private room, a hand, and a manufacturer
+tag, and this repo is public, so the originals stay private and are
+never committed or published. They live at:
+
+- `~/workspace/user/files/DB34185D-D717-4DB3-B452-64750D3679C6-photo-17A0D0E1-45EC-4E19-AEF7-C50F0E8FA2A2.jpg` (front)
+- `~/workspace/user/files/4C5E5118-C37E-4153-8B73-16F178D1A8E4-photo-2F557CA5-D40F-46F3-8237-7527CCAE1795.jpg` (side)
+- `~/workspace/user/files/71FD5D38-407C-4C25-AB99-0BCE32483C96-photo-534BFCE4-8E3A-4611-9833-7EAFF35A36F4.jpg` (three-quarter)
+
+Public art of Banana carries no hand, no room, no tag, and no brand.
+Identity points that must hold in every image: cream face, black bead
+eyes, round pink cheeks, stitched smile, short brown stem, yellow peel
+folded down with one flap in front, two round yellow feet, no arms.
+
+## Open for the authors
+
+- **The spider monkey domain.** A place now exists in Purrnia because
+  Banana came from it. Where it is, what it is called, what it is like,
+  and who the spider monkeys are is for Noa and Brut to decide. It may
+  be a land of its own or a corner of a land we already know. Nothing
+  here settles it.
+- Who found Banana, and how Banana was brought home.
+- Where Banana lives now, and with whom.
+- Banana's daily ritual, neighbors, and what Banana does.
+- Pronouns, if the authors want to state them.
+- Whether Banana has a Glow, and its color.
+- Promotion to `02 Story/Cast.md` once the sketch settles, the same
+  open question Cactus carries.
