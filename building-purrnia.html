@@ -196,6 +196,21 @@
   .satchel-item h4 { font-family: 'Caveat', cursive; font-size: 21px; color: var(--text-warm); margin: 0 0 4px; }
   .satchel-item p { font-size: 13.5px; color: var(--text-muted); line-height: 1.65; margin: 0; }
   .stitch { max-width: 520px; margin: 34px auto 0; border-top: 2px dashed rgba(180,150,110,.4); }
+  .sprite-grid { max-width: 760px; margin: 48px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .sprite-card { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 20px; padding: 28px 20px 24px; text-align: center; }
+  .sprite-frame { width: 132px; height: 132px; margin: 0 auto 14px; border-radius: 50%; border: 3px solid var(--cream-deep); box-shadow: 0 8px 24px rgba(139, 111, 78, 0.07); overflow: hidden; background: var(--cream-deep); }
+  .sprite-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sprite-card h4 { font-family: 'Caveat', cursive; font-size: 24px; color: var(--text-warm); margin: 0 0 4px; }
+  .sprite-card p { font-size: 12.5px; color: var(--text-muted); line-height: 1.6; margin: 0; }
+  @keyframes spriteGhostFloat { 0%, 100% { transform: translateY(5px); } 50% { transform: translateY(-11px); } }
+  @keyframes spriteBananaWiggle { 0%, 100% { transform: rotate(0deg) translateY(0); } 25% { transform: rotate(-4deg) translateY(-3px); } 75% { transform: rotate(4deg) translateY(-3px); } }
+  @keyframes spriteCactusBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+  .sprite-ghost img { animation: spriteGhostFloat 4.8s ease-in-out infinite; }
+  .sprite-banana img { animation: spriteBananaWiggle 2.8s ease-in-out infinite; }
+  .sprite-cactus img { animation: spriteCactusBob 3.2s ease-in-out infinite; }
+  @media (max-width: 768px) { .sprite-frame { width: 96px; height: 96px; } .sprite-card { padding: 22px 12px 20px; } }
+  @media (max-width: 380px) { .sprite-grid { grid-template-columns: 1fr; } .sprite-frame { width: 120px; height: 120px; } }
+  @media (prefers-reduced-motion: reduce) { .sprite-frame img { animation: none; } }
 </style>
 </head>
 <body>
@@ -262,6 +277,16 @@
     <div class="location-card reveal"><div class="emoji">👻</div><h4>Ghost</h4><p>San Hambonio</p></div>
   </div>
   <p class="kb-note">Mr. Meow is an orange and white tabby who wears a small brown leather backpack. Mrs. Meow is a calico who wears a pink flower behind her ear. Angus is a Highland woolly who bakes Hearthbread in Purren Grove, Templeton is a golden hound who carries a sprout in a small pot, Maya is a snow pard in a teal scarf, Garro is a moss sloth with a cream bandage patch, Tony is a golden mane-cat who tends the Archives' shelves, and Brappie is a river bara in a striped woven market scarf. Cactus is a wizard Meori, round and green, prickly only on the outside: he can close his eyes and see distant places as they are, and on quiet nights his Glow slips out of his sleeping body and travels, visiting friends in their dreams, always by invitation, home by morning with the news. Banana is a small banana Meori with pink cheeks, a short brown stem, and two round yellow feet. Her yellow peel folds down in front like a blanket. She was found in a spider monkey domain and brought home to the Purrnia family. We are still getting to know her. Ghost is a small white ghost Meori. He has pink cheeks and a soft point on top of his head. The point leans to one side. He has two small arms and two round white feet. Ghost comes from San Hambonio. The neighbors love to tease him, because Ghost reacts in a very big way. His best friend is Templeton.</p>
+</section>
+
+<section class="section" id="sprite-test">
+  <div class="reveal"><p class="section-label">A Small Experiment</p><h2 class="section-title">Sprite Test</h2><div class="section-divider"></div><p class="section-desc">This section is an experiment. The storytellers are trying out small moving portraits, the way a sprite moves in a game, to see whether the Meori should move a little on the page. It is a test, proposed, not settled design.</p></div>
+  <div class="sprite-grid">
+    <div class="sprite-card reveal"><div class="sprite-frame sprite-cactus"><img src="cactus.jpg" alt="Cactus, a round green cactus Meori in a midnight-blue wizard hat with gold stars"></div><h4>Cactus</h4><p>Cactus bobs, slow and small. He is the wizard of the far seeing.</p></div>
+    <div class="sprite-card reveal"><div class="sprite-frame sprite-banana"><img src="banana.jpg" alt="Banana, a small banana Meori with pink cheeks, a short brown stem, and two round yellow feet"></div><h4>Banana</h4><p>Banana wiggles. She was found in a spider monkey domain and brought home to the family.</p></div>
+    <div class="sprite-card reveal"><div class="sprite-frame sprite-ghost"><img src="ghost.jpg" alt="Ghost, a small white ghost Meori with pink cheeks, a soft point on top of his head, and two round white feet"></div><h4>Ghost</h4><p>Ghost floats. He is from San Hambonio.</p></div>
+  </div>
+  <p class="kb-note">The movements are small on purpose. Ghost moves the most, because Ghost reacts in a very big way. If your device is set to reduced motion, the sprites sit still.</p>
 </section>
 
 <section class="section" id="adventures">
