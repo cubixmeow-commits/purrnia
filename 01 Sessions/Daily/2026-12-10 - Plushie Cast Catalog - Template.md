@@ -50,14 +50,29 @@ three-quarter). Full character note:
   authors.
 - Daily ritual: (authors only, still blank)
 
-## Plushie 2
+## Plushie 2: Ghost
 
-- Reference crop:
-- What the photo shows:
-- Distinguishing feature:
-- Name: (authors only)
-- Home land: (authors only)
-- Daily ritual: (authors only)
+Filled in 2026-12-11 from three photos Noa sent (side, three-quarter,
+and front). Full character note:
+`01 Sessions/Daily/2026-12-11 - New Character - Ghost.md`.
+
+- Reference crop: no crop in this repo. The original photos show a
+  private room and a hand, so they stay private at
+  `~/workspace/user/files/` (exact paths in the character note). The
+  public portrait made from them is `ghost.jpg` at the repo root.
+- What the photo shows: a small soft white ghost plush, palm-sized.
+  The body is made of white fluffy fabric and comes to a soft point at
+  the top. The point leans to one side. Two small stubby arms stick
+  out to the sides. Two round white stuffed feet sit at the bottom.
+  The face has round black bead eyes, a small stitched smile, and
+  round pink embroidered cheeks. A sitting shape.
+- Distinguishing feature: the soft point at the top, leaning to one
+  side, and the all white body.
+- Name: Ghost (Noa, 2026-12-11). He and him.
+- Home land: San Hambonio, a region of Purrnia (Noa, 2026-12-11).
+- Daily ritual: (authors only, still blank)
+- Social custom: the other residents of Purrnia love trolling Ghost
+  because of his over the top reactions (Noa, 2026-12-11).
 
 ## Plushie 3
 
