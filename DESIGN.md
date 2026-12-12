@@ -282,6 +282,12 @@ cards, the map), `xl` 24px (Building Purrnia's art card), `xxl` 28px
 - Neither page yet declares a `prefers-reduced-motion` rule. A reduced
   motion rule is adopted in principle in Do's and Don'ts below; adding it
   to the pages is the authors' call, recorded in "Open, for the authors."
+- Sprite test (2026-12-11, working, proposed): Building Purrnia carries a
+  Sprite Test section where the portraits of Cactus, Banana, and Ghost
+  loop small idle animations: a gentle bob, a wiggle, and a float. The
+  section honors `prefers-reduced-motion` by sitting still, which starts
+  open item 7 for that section only. If the authors settle sprites as a
+  pattern, their durations and amplitudes get tokens here.
 
 ## Voice & Content Strategy
 
