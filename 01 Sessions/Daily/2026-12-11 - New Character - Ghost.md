@@ -20,11 +20,11 @@ cast catalog (`2026-12-10 - Plushie Cast Catalog - Template.md`).
 
 ## The character
 
-**Ghost** is a small white ghost plushie. He has a rounded body made
-of soft white fluffy fabric. The top of his body comes to a soft point.
+**Ghost** is a small white ghost Meori. He is soft and white all
+over, and his body is rounded. The top of his body comes to a soft point.
 The point leans to one side, like the tip of a flame. He has two small
 stubby arms. The arms stick out to the sides. He has two round white
-stuffed feet at the bottom. His face has round black bead eyes, a small
+feet at the bottom. His face has round black bead eyes, a small
 stitched smile, and round pink embroidered cheeks. Ghost sits.
 
 Portrait: `ghost.jpg` at the repo root, made from Noa's photos in the
@@ -39,6 +39,9 @@ development page, Building Purrnia, in the Whole Household.
 - Ghost is from San Hambonio, a region of Purrnia.
 - The other residents of Purrnia love trolling Ghost because of his
   over the top reactions.
+- Ghost's best friend is Templeton. Noa, same day: "Ghosts best
+  friend is templeton." Templeton is the Golden Hound at the
+  Sun-Draped Terraces, in `02 Story/Cast.md`.
 - The teasing is a social custom in Purrnia. Neighbors tease Ghost.
   Ghost reacts big. Everybody enjoys it, including, as far as we know,
   Ghost. No specific incidents have been invented here. The custom is
@@ -71,6 +74,10 @@ the pink cheeks.
   looks like, what food and customs it has, and who else lives there
   are all for Noa and Brut to decide. Nothing here settles any of that.
 - Where in San Hambonio Ghost lives, and with whom.
+- **The friendship with Templeton crosses regions.** Ghost is from
+  San Hambonio and Templeton is at the Sun-Draped Terraces. How they
+  met, and how they visit each other across that distance, is open.
+  No history is invented here.
 - Ghost's daily ritual, his neighbors, and what he does.
 - Whether he has a Glow, and its color.
 - His backstory, beyond coming from San Hambonio.

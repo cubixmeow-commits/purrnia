@@ -18,7 +18,7 @@ The Meows have no home region.
 ## The Keepers
 
 - **Angus**, Highland Woolly, Hearthkeeper. Bakes Hearthbread. Contentment that has calcified into immobility. Home: Emberwood Thicket; Purren Grove is a town inside it (settled 2026-11-19; the brief's keeper list names Purren Grove, the older files Emberwood Thicket, and the two reconcile this way).
-- **Templeton**, Golden Hound, Cultivator, at Sun-Draped Terraces. Gives everything away. Must learn to receive.
+- **Templeton**, Golden Hound, Cultivator, at Sun-Draped Terraces. Gives everything away. Must learn to receive. His best friend is Ghost, a small white ghost Meori from San Hambonio (working; Noa, 2026-12-11).
 - **Maya**, Snow Pard, Seeker, at Chiming Canyons. Fear of missing things. Asking for help is her hardest act.
 - **Garro**, Moss Sloth, Mender, at the Tundra-Grove border. Absorbs others' pain. Must let someone mend him.
 - **Tony**, Mane-Cat, Keeper, at Glimmering Archives. Fears his stillness is avoidance. Stillness IS action.

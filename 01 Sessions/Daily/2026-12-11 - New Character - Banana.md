@@ -16,18 +16,18 @@ page, with cactus, banana, banana was found in a spider monkey domain
 and brought into the purrnia family, we can build out the backstory
 later."
 
-Banana is the first of the real plushie cast, slot one in the plushie
-cast catalog (`2026-12-10 - Plushie Cast Catalog - Template.md`). The
+Banana is the first character built from the real plushies at home,
+slot one in the plushie cast catalog (`2026-12-10 - Plushie Cast Catalog - Template.md`). The
 catalog was built for a picture of about fifteen plushies. Banana came
 first, in three photos of Banana alone.
 
 ## The character
 
-**Banana** is a small banana plushie. Banana has a creamy white peeled
+**Banana** is a small banana Meori. Banana has a creamy white peeled
 top with a face: round black bead eyes, a small stitched smile, and
 round pink embroidered cheeks. There is one short brown stem on top.
 Banana's bright yellow peel folds down around the lower body like a
-blanket, with one peel flap in front. Two round yellow stuffed feet
+blanket, with one peel flap in front. Two round yellow feet
 stick out at the bottom. Banana has no arms. Banana sits.
 
 Portrait: `banana.jpg` at the repo root, made from Noa's photos in the
@@ -82,6 +82,7 @@ want to add the characters and build from."
 
 The landing page character section (`index.html`, https://iainreid.dev/purrnia)
 is the character home going forward. Banana now stands there beside
-Cactus, and each future plushie gets added there as they arrive. The
+Cactus, and each future character built from a plushie gets added
+there as they arrive. The
 section is a wrapping card grid, so new characters join by adding one
 card, with no layout work needed as the cast grows.

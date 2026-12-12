@@ -15,6 +15,12 @@ arrives: crop one clean reference per plushie, fill in only what the photo
 shows, and leave everything else blank. Names, homes, daily rituals, and
 all character decisions stay with Noa and Brut.
 
+One distinction, stated once at the top (Noa, 2026-12-11): the
+plushies in this catalog are the physical toys in Noa and Brut's home.
+The characters built from them are Meori, the people of Purrnia, and
+world-facing text describes them as Meori, never as plushies. Plush is
+the art style. This catalog keeps its name because it catalogs the toys.
+
 Rules for every entry:
 
 - Photo only. What the plushie looks like: animal or shape, colors, size

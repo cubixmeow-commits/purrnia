@@ -28,3 +28,7 @@ How to use this file: read it before writing any Purrnia story, page, or caption
   - Stories end with a small clear action. Someone puts a lid on a tin. Someone falls asleep at a table. The meaning sits in what happened. The narrator does not underline it.
 
 - **Make notes like these as we go.** Noa, same day. This file is where they live.
+
+## 2026-12-11
+
+- **They are Meori, not plushies.** Noa: "they are Meori, not plushies." The characters are Meori, the people of Purrnia. The plushies are the real toys in Noa and Brut's home that the characters are built from, and plush is the art style: the Dec 10 all-plushies rule stands for how the art looks. But in the world, and in story and page language, they are Meori people, described as what they are. Do not call a character "a plushie" in world-facing text. This corrects the "plushie" wording used on the new pages on Dec 11.
