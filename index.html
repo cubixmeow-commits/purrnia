@@ -23,6 +23,32 @@
     body { background:var(--cream); font-family:'DM Sans',sans-serif; color:var(--text-warm); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
     @keyframes fadeSlideUp { from{opacity:0;transform:translateY(26px)} to{opacity:1;transform:translateY(0)} }
     @keyframes gentleBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    @keyframes spriteCactusBob { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
+    @keyframes spriteBananaWiggle { 0%,100%{transform:rotate(0deg) translateY(0)} 25%{transform:rotate(-4deg) translateY(-3px)} 75%{transform:rotate(4deg) translateY(-3px)} }
+    @keyframes spriteGhostFloat { 0%,100%{transform:translateY(5px)} 50%{transform:translateY(-11px)} }
+    @keyframes spriteBobSoft { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-4px)} }
+    @keyframes spriteBobTiny { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-2px)} }
+    @keyframes spriteSway { 0%,100%{transform:rotate(0deg) translateY(0)} 25%{transform:rotate(-2deg) translateY(-2px)} 75%{transform:rotate(2deg) translateY(-2px)} }
+    @keyframes spriteHappySway { 0%,100%{transform:rotate(0deg) translateY(0)} 25%{transform:rotate(-2.5deg) translateY(-3px)} 75%{transform:rotate(2.5deg) translateY(-3px)} }
+    @keyframes spriteSlowSway { 0%,100%{transform:rotate(-1.5deg)} 50%{transform:rotate(1.5deg)} }
+    .sprite-cactus { animation:spriteCactusBob 3.2s ease-in-out infinite; }
+    .sprite-banana { animation:spriteBananaWiggle 2.8s ease-in-out infinite; }
+    .sprite-ghost { animation:spriteGhostFloat 4.8s ease-in-out infinite; }
+    .sprite-watermelon { animation:spriteBobSoft 4.2s ease-in-out infinite; }
+    .sprite-peanut { animation:spriteBobTiny 4.8s ease-in-out infinite; }
+    .sprite-mr-meow { animation:spriteBobSoft 4.4s ease-in-out infinite; }
+    .sprite-mrs-meow { animation:spriteBobTiny 5.2s ease-in-out infinite; }
+    .sprite-angus { animation:spriteSway 4.6s ease-in-out infinite; }
+    .sprite-templeton { animation:spriteHappySway 3.6s ease-in-out infinite; }
+    .sprite-maya { animation:spriteBobSoft 5.0s ease-in-out infinite; }
+    .sprite-garro { animation:spriteSlowSway 5.5s ease-in-out infinite; }
+    .sprite-tony { animation:spriteBobTiny 5.4s ease-in-out infinite; }
+    .sprite-brappie { animation:spriteSway 3.9s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sprite-cactus, .sprite-banana, .sprite-ghost, .sprite-watermelon, .sprite-peanut,
+      .sprite-mr-meow, .sprite-mrs-meow, .sprite-angus, .sprite-templeton, .sprite-maya,
+      .sprite-garro, .sprite-tony, .sprite-brappie { animation:none; }
+    }
     .wrap { max-width:1060px; margin:0 auto; padding:0 24px; }
     header.hero { text-align:center; padding:30px 24px 30px; animation:fadeSlideUp .8s ease both; }
     .eyebrow { font-family:'Caveat',cursive; font-size:1.7rem; color:var(--warm-orange); }
@@ -90,13 +116,13 @@
       <div class="section-sub">every world needs someone to tend the grounds</div>
       <div class="caretakers">
         <div class="caretaker">
-          <img src="agent-mow.webp?v=3" alt="Watermelon Mow, a white cat with a watermelon-stained grin">
+          <img class="sprite-watermelon" src="agent-mow.webp?v=3" alt="Watermelon Mow, a white cat with a watermelon-stained grin">
           <h3>Watermelon Mow</h3>
           <p>Watermelon Mow keeps the world's memory: every region, keeper, and half-finished legend,
             written down and kept in order, so nothing the authors dream up is ever lost.</p>
         </div>
         <div class="caretaker peanut">
-          <img src="peanut-mow.jpg?v=1" alt="Peanut Mow, a small tan Jellycat plush cat with black ears">
+          <img class="sprite-peanut" src="peanut-mow.jpg?v=1" alt="Peanut Mow, a small tan Jellycat plush cat with black ears">
           <h3>Peanut Mow</h3>
           <p>Peanut Mow is a Jellycat of impeccable calm. She tends the warm side of the world:
             the hearth, the welcome, and the second pair of eyes on everything that matters.</p>
@@ -109,7 +135,7 @@
       <div class="section-sub">the world is still growing</div>
       <div class="new-faces">
       <div class="caretaker character-card">
-        <img src="cactus.jpg?v=3" alt="Cactus, a round green plush cactus wizard in a starry midnight-blue hat">
+        <img class="sprite-cactus" src="cactus.jpg?v=3" alt="Cactus, a round green plush cactus wizard in a starry midnight-blue hat">
         <h3>Cactus</h3>
         <div class="role">wizard of the far seeing</div>
         <p>Cactus is a wizard Meori, round and green, prickly only on the outside. His gift is the far
@@ -119,7 +145,7 @@
           the gift on purpose, and he is learning it carefully.</p>
       </div>
       <div class="caretaker character-card">
-        <img src="banana.jpg?v=1" alt="Banana, a small banana Meori with pink cheeks, a short brown stem, and two round yellow feet">
+        <img class="sprite-banana" src="banana.jpg?v=1" alt="Banana, a small banana Meori with pink cheeks, a short brown stem, and two round yellow feet">
         <h3>Banana</h3>
         <div class="role">new to the family</div>
         <p>Banana is a small banana Meori with pink cheeks, a short brown stem, and two round yellow
@@ -127,7 +153,7 @@
           domain and brought home to the Purrnia family. We are still getting to know her.</p>
       </div>
       <div class="caretaker character-card">
-        <img src="ghost.jpg?v=1" alt="Ghost, a small white ghost Meori with pink cheeks, a soft point on top of his head, and two round white feet">
+        <img class="sprite-ghost" src="ghost.jpg?v=1" alt="Ghost, a small white ghost Meori with pink cheeks, a soft point on top of his head, and two round white feet">
         <h3>Ghost</h3>
         <div class="role">from San Hambonio</div>
         <p>Ghost is a small white ghost Meori. He has pink cheeks and a soft point on top of his head.
@@ -143,42 +169,42 @@
       <div class="section-sub">the whole household</div>
       <div class="cast">
         <div class="member">
-          <img src="mr-meow.jpg?v=2" alt="Mr. Meow, a chubby orange and white tabby plush cat with a small leather backpack">
+          <img class="sprite-mr-meow" src="mr-meow.jpg?v=2" alt="Mr. Meow, a chubby orange and white tabby plush cat with a small leather backpack">
           <h3>Mr. Meow</h3>
           <p>An orange and white tabby cat with a small brown leather backpack. He wanders all of Purrnia and has no home region. The road is his address.</p>
         </div>
         <div class="member">
-          <img src="mrs-meow.jpg?v=1" alt="Mrs. Meow, a calico plush cat with a pink flower behind her ear">
+          <img class="sprite-mrs-meow" src="mrs-meow.jpg?v=1" alt="Mrs. Meow, a calico plush cat with a pink flower behind her ear">
           <h3>Mrs. Meow</h3>
           <p>A calico cat with a pink flower behind her ear. She travels the ring with Mr. Meow. Together they were the first to wander all of Purrnia.</p>
         </div>
         <div class="member">
-          <img src="angus.jpg?v=1" alt="Angus, a shaggy Highland woolly plush in a baker apron">
+          <img class="sprite-angus" src="angus.jpg?v=1" alt="Angus, a shaggy Highland woolly plush in a baker apron">
           <h3>Angus</h3>
           <p>A shaggy Highland Woolly who lives in Purren Grove, in Emberwood Thicket. He bakes the Hearthbread the town gathers for.</p>
         </div>
         <div class="member">
-          <img src="templeton.jpg?v=1" alt="Templeton, a golden hound plush in a straw hat holding a sprout">
+          <img class="sprite-templeton" src="templeton.jpg?v=1" alt="Templeton, a golden hound plush in a straw hat holding a sprout">
           <h3>Templeton</h3>
           <p>A golden hound of the Sun-Draped Terraces. He tends the terraced fields and grows much of what the region eats.</p>
         </div>
         <div class="member">
-          <img src="maya.jpg?v=1" alt="Maya, a snow leopard plush with a teal scarf">
+          <img class="sprite-maya" src="maya.jpg?v=1" alt="Maya, a snow leopard plush with a teal scarf">
           <h3>Maya</h3>
           <p>A snow pard who lives in the Chiming Canyons and ranges their high passes.</p>
         </div>
         <div class="member">
-          <img src="garro.jpg?v=1" alt="Garro, a moss-green sloth plush with a small bandage patch">
+          <img class="sprite-garro" src="garro.jpg?v=1" alt="Garro, a moss-green sloth plush with a small bandage patch">
           <h3>Garro</h3>
           <p>A moss sloth who lives where the Tundra meets the Grove. He mends what comes to him broken, things and people alike.</p>
         </div>
         <div class="member">
-          <img src="tony.jpg?v=1" alt="Tony, a lion-like mane-cat plush sitting very still">
+          <img class="sprite-tony" src="tony.jpg?v=1" alt="Tony, a lion-like mane-cat plush sitting very still">
           <h3>Tony</h3>
           <p>A mane-cat who lives in the Glimmering Archives, among the world's gathered stories and records.</p>
         </div>
         <div class="member">
-          <img src="brappie.jpg?v=1" alt="Brappie, a capybara plush in a striped market scarf">
+          <img class="sprite-brappie" src="brappie.jpg?v=1" alt="Brappie, a capybara plush in a striped market scarf">
           <h3>Brappie</h3>
           <p>A river bara of the Bramble-Patch Bazaars. Her days are spent among the market stalls and the river landings, where everyone passes through.</p>
         </div>

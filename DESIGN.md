@@ -110,6 +110,30 @@ motion:
   gentle-bounce:
     duration: 3200ms
     timingFunction: ease-in-out
+  sprite-cactus-bob:
+    duration: 3200ms
+    timingFunction: ease-in-out
+  sprite-banana-wiggle:
+    duration: 2800ms
+    timingFunction: ease-in-out
+  sprite-ghost-float:
+    duration: 4800ms
+    timingFunction: ease-in-out
+  sprite-bob-soft:
+    duration: "3600ms to 5000ms, set per character"
+    timingFunction: ease-in-out
+  sprite-bob-tiny:
+    duration: "4800ms to 5400ms, set per character"
+    timingFunction: ease-in-out
+  sprite-sway:
+    duration: "3900ms to 4600ms, set per character"
+    timingFunction: ease-in-out
+  sprite-happy-sway:
+    duration: 3600ms
+    timingFunction: ease-in-out
+  sprite-slow-sway:
+    duration: 5500ms
+    timingFunction: ease-in-out
 components:
   member-card:
     backgroundColor: "{colors.card-bg}"
@@ -279,15 +303,32 @@ cards, the map), `xl` 24px (Building Purrnia's art card), `xxl` 28px
   infinite; 2.5s on Building Purrnia's scroll indicator), and Building
   Purrnia's floating blobs, drifting paws, glow pulse, and shimmer
   keyframes, whose durations are set per element in the page.
-- Neither page yet declares a `prefers-reduced-motion` rule. A reduced
-  motion rule is adopted in principle in Do's and Don'ts below; adding it
-  to the pages is the authors' call, recorded in "Open, for the authors."
-- Sprite test (2026-12-11, working, proposed): Building Purrnia carries a
-  Sprite Test section where the portraits of Cactus, Banana, and Ghost
-  loop small idle animations: a gentle bob, a wiggle, and a float. The
-  section honors `prefers-reduced-motion` by sitting still, which starts
-  open item 7 for that section only. If the authors settle sprites as a
-  pattern, their durations and amplitudes get tokens here.
+- Reduced motion: the landing page declares a `prefers-reduced-motion`
+  rule that stills its portrait sprite animations, and Building Purrnia's
+  Sprite Test section stills its sprites the same way. The rest of both
+  pages' motion is not covered yet; see open item 7.
+- Portrait sprites (settled for the landing page, 2026-12-11, working):
+  every portrait on the landing page loops a small idle animation,
+  transform only, ease-in-out, infinite. Noa approved the Building
+  Purrnia test ("That looks very good") and directed it onto the landing
+  page for all the characters ("do that for all the plushies on the other
+  page, the simpler one, that's the one I want to use to build"), then
+  added the Caretakers by name ("Make peanut mow and watermelon mow move
+  for sure"). The pattern covers all thirteen portraits on the page, the
+  eleven Meori and the two Caretakers alike. Tokens in use, by character:
+  Cactus, sprite-cactus-bob, 3.2s, bob to -3px. Banana,
+  sprite-banana-wiggle, 2.8s, rotate to 4deg with a 3px lift. Ghost,
+  sprite-ghost-float, 4.8s, float from 5px to -11px, the biggest movement
+  on the page. Watermelon Mow, sprite-bob-soft, 4.2s, bob to -4px. Peanut
+  Mow, sprite-bob-tiny, 4.8s, bob to -2px. Mr. Meow, sprite-bob-soft,
+  4.4s. Mrs. Meow, sprite-bob-tiny, 5.2s, the calmest and smallest of the
+  cast. Angus, sprite-sway, 4.6s, rotate to 2deg with a 2px lift.
+  Templeton, sprite-happy-sway, 3.6s, rotate to 2.5deg with a 3px lift.
+  Maya, sprite-bob-soft, 5.0s. Garro, sprite-slow-sway, 5.5s, rotate to
+  1.5deg, the slowest. Tony, sprite-bob-tiny, 5.4s. Brappie, sprite-sway,
+  3.9s. Durations differ on purpose so the grids do not move in lockstep.
+  The Building Purrnia Sprite Test section stays in place as the test
+  that proved the pattern.
 
 ## Voice & Content Strategy
 
@@ -340,8 +381,9 @@ Do:
   design kit review.)
 - Honor `prefers-reduced-motion`: when a reader asks their device for
   reduced motion, entrances and loops settle. (Adopted 2026-12-11 from
-  the Google design kit review; the pages do not honor it yet, see
-  "Open, for the authors.")
+  the Google design kit review; the landing page's portrait sprites and
+  Building Purrnia's Sprite Test section honor it now, the rest is still
+  open, see "Open, for the authors.")
 - Draw every character in the plush art style, background figures
   included. One design per character, kept.
 
@@ -397,11 +439,13 @@ gap in the live CSS, recorded so it can be ruled on, not smoothed over.
    currently falls back to inherited color. What color was intended?
 6. **Section padding differs.** 44px top on the landing page; 80px top
    and 100px bottom on Building Purrnia.
-7. **Reduced motion is not honored yet.** Neither page declares a
-   `prefers-reduced-motion` rule, and Building Purrnia moves a lot:
-   floating blobs, drifting paws, pulsing glows, a bouncing scroll
-   indicator. Adopt the rule into the pages, and if so, which loops
-   settle first?
+7. **Reduced motion is partly honored.** The landing page now stills
+   its thirteen portrait sprite animations under
+   `prefers-reduced-motion`, and Building Purrnia's Sprite Test section
+   stills its three sprites. The rest is still open: Building Purrnia
+   moves a lot (floating blobs, drifting paws, pulsing glows, a bouncing
+   scroll indicator), and both pages run entrance animations that do not
+   settle. Which of those loops settle next is still the authors' call.
 8. **Which side wins, long term.** The Google spec says tokens win over
    pages. This file proposes the flag-it rule in "How this file is used"
    instead. The authors can overrule either way.
